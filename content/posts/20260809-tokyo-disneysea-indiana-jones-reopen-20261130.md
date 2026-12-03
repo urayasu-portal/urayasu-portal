@@ -1,7 +1,7 @@
 ---
 title: "【舞浜】ディズニーシー「インディ・ジョーンズ」11月30日再開"
 date: 2026-08-09T22:00:00+09:00
-lastmod: 2026-11-30T19:30:00+09:00
+lastmod: 2026-12-03T19:03:00+09:00
 slug: "tokyo-disneysea-indiana-jones-reopen-20261130"
 categories:
   - "ニュース"
@@ -11,7 +11,7 @@ tags:
   - "東京ディズニーリゾート"
   - "インディ・ジョーンズ"
   - "アトラクション"
-description: "東京ディズニーシーの「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」が11月30日、約15カ月ぶりに運営再開。映像・音響演出が刷新され、初日には約60人のゲストによる先行体験イベントも開催されました。"
+description: "東京ディズニーシーの「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」が11月30日、約15カ月ぶりに運営再開。映像・音響演出が刷新され、初日には約60人が先行体験。12月25日まで限定ドリンクも販売されます。"
 notableDate: "2026-11-30"
 draft: false
 ---
@@ -33,6 +33,10 @@ draft: false
 
 <p>Mrs. GREEN APPLEの若井滉斗さんもイベントに登場。久しぶりの運営再開をファンとともに祝いました。</p>
 
+<h2>12月25日まで限定ドリンクも</h2>
+
+<p>再開に合わせ、「若さの泉」をイメージした「ミスティッククリスタル・ドリンク（ピーチ＆マンゴー）」をロストリバーデルタのユカタン・ベースキャンプ・グリルで販売しています。価格は750円、販売期間は11月3日から12月25日までです。</p>
+
 <h2>冬のディズニーシーを訪れる方へ</h2>
 
 <p>長期間休止していた人気アトラクションの復活により、冬の東京ディズニーシーで楽しめる体験が増えました。</p>
@@ -47,6 +51,7 @@ draft: false
 <ul>
 <li><a href="https://www.olc.co.jp/ja/news/news_tdr/20260805_01/main/0/link/20260805_01.pdf" target="_blank" rel="noopener">オリエンタルランド｜2026年8月5日の運営再開発表</a></li>
 <li><a href="https://prtimes.jp/main/html/rd/p/000000200.000119340.html" target="_blank" rel="noopener">オリエンタルランド｜2026年11月30日の運営再開発表</a></li>
-<li><a href="https://www.tokyodisneyresort.jp/dream/event/indianajones2026/" target="_blank" rel="noopener">東京ディズニーリゾート｜運営再開に伴う期間限定体験</a></li>
+<li><a href="https://www.tokyodisneyresort.jp/dream/event/indianajones2026.html" target="_blank" rel="noopener">東京ディズニーリゾート｜運営再開に伴う期間限定体験</a></li>
 <li><a href="https://travel.watch.impress.co.jp/docs/news/2160292.html" target="_blank" rel="noopener">トラベル Watch｜運営再開初日の報道</a></li>
+<li><a href="https://urayasu.keizai.biz/headline/583/" target="_blank" rel="noopener">浦安経済新聞｜約15カ月ぶりの運営再開</a></li>
 </ul>
