@@ -32,6 +32,7 @@
   stub.addEventListener('compositionend', function () { composing = false; if (waiting) { waiting = false; start(); } });
   function start() {
     var q = stub.value, focused = document.activeElement === stub;
+    var startPos = stub.selectionStart, endPos = stub.selectionEnd, direction = stub.selectionDirection;
     box.innerHTML = '';
     new PagefindUI({
       element: '#sidebar-search',
@@ -45,8 +46,11 @@
     });
     var input = box.querySelector('input');
     if (!input) return;
-    if (focused) input.focus();
     if (q) { input.value = q; input.dispatchEvent(new Event('input', { bubbles: true })); }
+    if (focused) {
+      input.focus();
+      input.setSelectionRange(startPos, endPos, direction);
+    }
   }
   function load() {
     if (state || tries >= 3) return;
