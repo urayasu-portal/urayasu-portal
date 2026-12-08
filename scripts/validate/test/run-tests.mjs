@@ -397,6 +397,15 @@ t('開店・閉店の新規記事で shopStatus が無い → SHOPSTATUS_MISSING
   eq(codes(v(replaceLine(GOOD, 'date:', 'date: 2026-10-07T10:00:00+09:00'), ctx).warnings).includes('SHOPSTATUS_MISSING'), false); /* 開店・閉店以外 */
   eq(codes(R.validatePost(late, Object.assign({ isNew: false, skipBodyChecks: true, prevText: late }, ctx)).warnings).includes('SHOPSTATUS_MISSING'), false); /* 更新は対象外 */
 });
+t('11月以降の開店・閉店は、新規・更新とも最終原稿に有効な店舗区分が必要', () => {
+  const article = replaceLine(SHOP, 'date:', 'date: 2026-11-01T00:00:00+09:00');
+  const planned = article.replace('hideEventBox: true', 'shopStatus: "open_planned"\nhideEventBox: true');
+  for (const isNew of [true, false]) {
+    const ctx = { isNew, now: NOW, prevText: planned, skipBodyChecks: true };
+    eq(codes(R.validatePost(article, ctx).errors).includes('SHOPSTATUS_MISSING'), true);
+    eq(codes(R.validatePost(planned, ctx).errors).includes('SHOPSTATUS_MISSING'), false);
+  }
+});
 t('shopDate・shopUnconfirmed だけで shopStatus が無い → SHOP_FIELDS_WITHOUT_STATUS', () => {
   eq(swarn('shopDate: "2026-10"'), ['SHOP_FIELDS_WITHOUT_STATUS']);
   eq(swarn('shopUnconfirmed: true'), ['SHOP_FIELDS_WITHOUT_STATUS']);

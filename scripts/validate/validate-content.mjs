@@ -46,7 +46,6 @@ const STRICT_FROM = opt('--strict-from') || PC.STRICT_FROM;
 const EVENT_NAME = opt('--event') || process.env.GITHUB_EVENT_NAME || '';
 /* 新規記事（STRICT_FROM 以降）ではエラーに上げる post-rules.js の警告（P0-B）。値は文言の末尾に付ける注記 */
 const PROMOTE_IF_STRICT = {
-  SHOPSTATUS_MISSING: `（${STRICT_FROM} 以降の開店・閉店の記事は必須）`,
   SHOP_FIELDS_WITHOUT_STATUS: `（${STRICT_FROM} 以降の記事は必須）`,
   SHOP_CONFIRMED_FUTURE: `（${STRICT_FROM} 以降の記事はエラー）`
 };
@@ -151,7 +150,7 @@ for (const f of allMd) {
     continue;
   }
   stats.posts++;
-  const v = R.validatePost(text, { path: f.rel, isNew: true, now: NOW, skipBodyChecks: true, skipLastmodChecks: true });
+  const v = R.validatePost(text, { path: f.rel, isNew: true, strictFrom: STRICT_FROM, now: NOW, skipBodyChecks: true, skipLastmodChecks: true });
   const dp = fileInfo[f.rel].dp;
   const strict = PC.isStrict(dp, STRICT_FROM);
   if (strict) stats.strictPosts++;

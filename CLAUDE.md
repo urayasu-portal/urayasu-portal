@@ -12,17 +12,12 @@ lastmod: YYYY-MM-DD  # 例: 2026-06-13
 - `lastmod` だけを更新する
 - 複数ファイルを同一コミットで変更した場合、変更した全ファイルの `lastmod` を更新する
 
-## ビルド & デプロイ
+## 通常記事の投稿と公開
 
-```powershell
-cd "C:\Users\kadoh\OneDrive\ドキュメント\02-2 副業\urayasu-portal"
-cmd /c hugo --minify
-git add -A
-git commit -m "メッセージ"
-git push origin main
-```
-
-GitHub Actions が自動で GitHub Pages にデプロイする。
+1. 記事ブランチで `content/posts/` に掲載用のMarkdownを保存する。更新は元のファイルを使う。一括投稿は各記事のfrontmatterを確認する。
+2. `categories` に「開店・閉店」があれば、掲載用ファイル自体に本文の根拠に合う `shopStatus` を書く。出店予定で開店日不明なら `shopStatus: "open_planned"` とし、`shopDate` は省く。情報の確度は下記の店舗ルールに従う。
+3. リポジトリ直下で `node scripts/validate/validate-content.mjs` を実行する。エラーのファイルを直し、再検査する。PRの最新コミットで「PR check (build and validate, no deploy)」の `check` が成功したら、運営手順に沿ってマージする。PRの検査にはHugoの実URLとビルドログによる重複出力パスの検査も含まれる。
+4. 投稿ツールで直接送信する場合も、mainの投稿検査とビルドの両方が成功してから配備される。Actionsで `deploy` の成功と本番記事を確認する。
 
 ローカルの Hugo は本番と同じ **0.167.0 Extended**（winget の `Hugo.Hugo.Extended`、PATH 上）。
 
@@ -68,10 +63,10 @@ GitHub Actions が自動で GitHub Pages にデプロイする。
 
 - **slug は記事ごとに一意**。続報を別記事で出すときは slug を変える（目安: `<元の slug>-<YYYYMMDD>`）。同じ slug は後の記事が旧記事の URL を上書きし、旧記事が消える（2026-06〜10 に10本が消失）
 - 検証ルールの単一ソースは `static/tools/post-rules.js`（投稿ツールと CI が共通で使う）。ルールを変えたら `scripts/validate/test/run-tests.mjs` を通す
-- CI の `validate` ジョブは**公開を止めない**（**検知・通知だけ。公開停止は保証しない**）。新しい不備があるとこのジョブだけ失敗し、エラーの記事もそのまま本番に出る。通知は push したアカウントの GitHub 通知設定しだいで、届かないこともある（警告は通知されない）。既存の不備は `scripts/validate/known-issues.json` に記録し、解消したら行を消す
-- 公開前に止まるのは、投稿ツール（`post-rules.js` のルールだけ）・Hugo のビルド失敗（公開全体が止まる）・未来の `date`（その記事だけ）。日次 posts の追加検査（`scripts/validate/post-checks.mjs`、2026-11-01〜の記事が対象）は CI だけで動き、投稿ツールでは止まらない。仕組みごとの区別は README の「検知・通知と公開ブロックの区別」
+- `deploy` は同じ実行の `validate` と `build` の成功を待つ。検査に失敗すると本番は前回の成功版を維持する。ActionsのSummaryを確認して原因を修正する。
+- 投稿ツールは共有ルールで入力を検査する。全記事を使う追加検査はCIで実行する。
 - Hugo（0.167.0）と Pagefind（1.5.2）は `.github/workflows/hugo.yml` と `pr-check.yml` の `env` で固定（両方そろえる）。上げるときは `scripts/baseline/` で改修前後のビルド差分を確認する
-- Pull Request では `pr-check.yml` がビルドと検証だけを行う（デプロイしない）。本番公開は main への push のみ
+- Pull Request では `pr-check.yml` がビルドと検証だけを行う（デプロイしない）。本番公開はmainのpush・定期・手動実行が対象
 - 同じイベント・店舗の続報は、原則**既存記事を更新**する（2026-10 の衝突解消で、重複記事は最新記事へ統合する方針に決定）
 
 ### 日付・店舗情報の項目（2026-10 工程1a）
@@ -138,7 +133,7 @@ Event 構造化データ用の任意項目（PR 4。投稿ツールと CI が検
 
 - 予定日が過ぎても `shopStatus` を自動で `open`・`close` に変えない（開店・閉店を確認したら記事を更新する）。予定日を過ぎた予定は CI の Summary に「店舗の予定日経過・未確認」として一覧が出る（失敗にはしない）
 - `data/openclose.yaml` の新しい項目（PR 5）: `status`（上の10種類）・`date`（`shopDate` と同じ形式）・`unconfirmed`（真偽値）・`year`（"YYYY"。日付は不明だが状態変化の年が確認できるときだけ）・`count`（`false` で件数から外す）。`status` を書いた行は `date` だけを時期に使う（旧 `when` は使わない）。`year`・`count` は記事に `shopStatus` がある場合も効く。値は CI が検証する
-- `SHOPSTATUS_MISSING`（開店・閉店の新規記事に `shopStatus` が無い警告）の開始日 `SHOP_STATUS_FROM`（`static/tools/post-rules.js`）は、記事化プロンプト Stage C の運用開始日に合わせる（現在 `'2026-10-07'`＝v20261007 の切り替え日と一致）
+- `SHOPSTATUS_MISSING`（開店・閉店の記事の区分欠落。2026-11-01以降に掲載する記事ではエラー）の開始日 `SHOP_STATUS_FROM`（`static/tools/post-rules.js`）は、記事化プロンプト Stage C の運用開始日に合わせる（現在 `'2026-10-07'`＝v20261007 の切り替え日と一致）
 - 規則とエラーコードの一覧は [scripts/validate/README.md](scripts/validate/README.md)
 
 ## ファイル構成メモ
