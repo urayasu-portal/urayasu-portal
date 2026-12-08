@@ -2,6 +2,7 @@
 title: "【行徳】焼肉 城の跡地に「鳥キング」出店予定"
 date: 2026-12-07T19:58:00+09:00
 slug: "toriking-gyotoku-open"
+shopStatus: "open_planned"
 categories:
   - "開店・閉店"
 tags:
