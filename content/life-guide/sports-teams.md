@@ -1,7 +1,7 @@
 ---
 title: "浦安3大スポーツチーム観戦ガイド｜D-Rocks・ブリオベッカ・バルドラールの試合日程・会場・チケットまとめ"
 date: 2026-06-13
-lastmod: 2026-10-01
+lastmod: 2026-12-08
 factChecked: "2026-10-01"
 description: "浦安市を拠点に活動するラグビー・サッカー・フットサルのチームを、初めて観戦する人や子連れで行きたい人向けにわかりやすく整理しました。"
 categories: ["スポーツ"]
@@ -12,6 +12,8 @@ checkDate: "2026年6月"
 sources:
   - name: "浦安D-Rocks 公式サイト"
     url: "https://urayasu-d-rocks.com/"
+  - name: "浦安D-Rocks｜第10節〜第14節キックオフ時間決定（2026年12月7日）"
+    url: "https://urayasu-d-rocks.com/news/game/index_2119.html"
   - name: "ブリオベッカ浦安・市川 公式サイト"
     url: "https://briobecca.jp/"
   - name: "バルドラール浦安 公式サイト"
@@ -119,6 +121,23 @@ aliases:
   <div class="lg-art-col"><span class="lg-art-col-title">初観戦メモ</span><p>冬〜春の試合が中心。屋外会場の場合は、ブランケット、手袋、レインポンチョがあると安心です。</p></div>
 </div>
 <div class="lg-art-badges"><span class="lg-art-badge">迫力重視</span><span class="lg-art-badge">屋外観戦</span><span class="lg-art-badge">防寒対策</span><span class="lg-art-badge">公式日程確認</span></div>
+
+<h3>2026-27シーズン 第10〜14節の試合日程</h3>
+<p>2026年12月7日に浦安D-Rocksが第10〜14節のキックオフ時刻を発表しました。観戦を予定している方は、会場と開始時刻をご確認ください。</p>
+<div class="lg-art-table-wrap">
+<table class="lg-art-table">
+<thead><tr><th>節</th><th>開催日</th><th>開始時刻</th><th>対戦相手</th><th>会場</th></tr></thead>
+<tbody>
+<tr><td>第10節</td><td>2027年2月27日</td><td>14:30</td><td>トヨタヴェルブリッツ</td><td>パロマ瑞穂ラグビー場</td></tr>
+<tr><td>第11節</td><td>3月12日</td><td>19:00</td><td>横浜キヤノンイーグルス</td><td>秩父宮ラグビー場</td></tr>
+<tr><td>第12節</td><td>3月20日</td><td>13:00</td><td>東京サントリーサンゴリアス</td><td>味の素スタジアム</td></tr>
+<tr><td>第13節</td><td>3月27日</td><td>14:05</td><td>埼玉パナソニックワイルドナイツ</td><td>秩父宮ラグビー場</td></tr>
+<tr><td>第14節</td><td>4月3日</td><td>14:30</td><td>東芝ブレイブルーパス武蔵</td><td>東大阪市花園ラグビー場</td></tr>
+</tbody>
+</table>
+</div>
+<p>2026年12月8日確認。<a href="https://urayasu-d-rocks.com/news/game/index_2119.html" target="_blank" rel="noopener">浦安D-Rocksの公式発表</a>で最新の日程をご確認ください。</p>
+<p>国立競技場での1月22日・2月5日の試合については、<a href="/posts/urayasu-d-rocks-national-stadium-invitation/">無料招待・来場者プレゼント情報</a>もご覧ください。</p>
 
 <h3>ブリオベッカ浦安・市川観戦ガイド</h3>
 <p>ブリオベッカ浦安・市川は、浦安・市川エリアに根ざしたサッカークラブ。屋外でのんびり観戦しやすく、親子で地域スポーツに触れる入口としても向いています。</p>
