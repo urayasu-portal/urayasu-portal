@@ -367,7 +367,7 @@
   /* ───────────── 新しい日付・店舗情報の項目（工程1a PR 1a-2） ─────────────
    * 項目を受け入れて形式を検証する（表示での使い方は CLAUDE.md。eventKind・calendar は PR 3・4、shopStatus・shopDate・
    * shopUnconfirmed は PR 5 の開店・閉店年表・/daily/ が使う）。shopStatus は PR 5 で popup（期間限定出店）を加えて10種類。
-   * すべて任意項目。店舗の状態の食い違い・新規の開店・閉店記事の shopStatus 無しは、下の checkShopConsistency が警告する。
+   * 店舗区分を必須にするカテゴリ・対象日は下の checkShopConsistency が判定する。
    *
    * Hugo 0.167.0 で実際にビルドを止める値（2026-10-05 に確認）→ エラー: notableDates がリストでない（サイドバーの range）
    * ビルドは通るが、意図どおりに動かない値 → エラー: 語彙外の値、実在しない日付・年月、日付として読めない値、
@@ -378,7 +378,7 @@
   var NEW_FIELDS = ['eventKind', 'notableDate', 'notableDates', 'shopStatus', 'shopDate', 'shopUnconfirmed', 'calendar'];
 
   /* ---------- 店舗の状態の整合（工程1a PR 5） ----------
-   * 形式（語彙・shopDate・shopUnconfirmed）は上の checkNewFields がエラーにする。ここは食い違いの警告だけ（投稿・公開は止めない）。
+   * 形式（語彙・shopDate・shopUnconfirmed）は上の checkNewFields がエラーにする。店舗区分の欠落は厳格ルールの対象期間でエラー、それ以外の食い違いは警告。
    *   SHOPSTATUS_MISSING        : 「開店・閉店」カテゴリの新規記事で shopStatus が無い（SHOP_STATUS_FROM 以降の date の記事だけ。
    *                               それより前の既存記事は年表がタイトルなどから分類するので警告しない）
    *   SHOP_FIELDS_WITHOUT_STATUS: shopDate・shopUnconfirmed があるのに shopStatus が無い
@@ -388,15 +388,18 @@
    *   SHOP_UNCONFIRMED_FEATURE  : まとめ（feature）に shopUnconfirmed: true
    */
   var SHOP_STATUS_FROM = '2026-10-07';
+  var STRICT_POST_FROM = '2026-11-01';
   function jstToday(now) { return new Date(now + 9 * 3600 * 1000).toISOString().slice(0, 10); }
-  function checkShopConsistency(d, now, isNew, dp) {
+  function checkShopConsistency(d, now, isNew, dp, strictFrom) {
     var out = [];
     var cats = Array.isArray(d.categories) ? d.categories : (typeof d.categories === 'string' ? [d.categories] : []);
     var st = d.shopStatus;
     var postDay = dp && dp.ok ? dp.jst.y + '-' + pad2(dp.jst.m) + '-' + pad2(dp.jst.d) : '';
     if (st === undefined) {
-      if (isNew && cats.indexOf('開店・閉店') >= 0 && postDay >= SHOP_STATUS_FROM) {
-        out.push({ code: 'SHOPSTATUS_MISSING', msg: '開店・閉店の記事に shopStatus がありません（' + SHOP_STATUSES.join('／') + '）。年表の分類と件数に使います' });
+      strictFrom = strictFrom || STRICT_POST_FROM;
+      var required = postDay >= strictFrom && postDay >= SHOP_STATUS_FROM;
+      if (cats.indexOf('開店・閉店') >= 0 && (required || (isNew && postDay >= SHOP_STATUS_FROM))) {
+        out.push({ level: required ? 'error' : 'warning', code: 'SHOPSTATUS_MISSING', msg: '開店・閉店の記事に shopStatus がありません（' + SHOP_STATUSES.join('／') + '）。年表の分類と件数に使います' + (required ? '（' + strictFrom + ' 以降の開店・閉店の記事は必須）' : '') });
       }
       if (d.shopDate !== undefined || d.shopUnconfirmed !== undefined) {
         out.push({ code: 'SHOP_FIELDS_WITHOUT_STATUS', msg: 'shopDate・shopUnconfirmed があるのに shopStatus がありません。状態（' + SHOP_STATUSES.join('／') + '）を書いてください' });
@@ -663,8 +666,10 @@
         else add(x.level === 'error' ? errors : x.level === 'warning' ? warnings : info, x.code, x.msg);
       });
     });
-    /* 店舗の状態の食い違い（警告だけ。工程1a PR 5） */
-    checkShopConsistency(d, now, isNew, dp).forEach(function (x) { add(warnings, x.code, x.msg); });
+    /* 店舗区分の欠落・状態の食い違い */
+    checkShopConsistency(d, now, isNew, dp, ctx.strictFrom).forEach(function (x) {
+      add(x.level === 'error' ? errors : warnings, x.code, x.msg);
+    });
 
     /* lastmod（CLAUDE.md の運用ルール） */
     var hasLastmod = d.lastmod !== undefined && d.lastmod !== '';
@@ -740,6 +745,7 @@
     EVENT_KINDS: EVENT_KINDS,
     SHOP_STATUSES: SHOP_STATUSES,
     SHOP_STATUS_FROM: SHOP_STATUS_FROM,
+    STRICT_POST_FROM: STRICT_POST_FROM,
     checkShopConsistency: checkShopConsistency,
     NEW_FIELDS: NEW_FIELDS,
     EVENT_TEXT_FIELDS: EVENT_TEXT_FIELDS,
