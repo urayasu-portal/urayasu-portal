@@ -23,7 +23,7 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const R = require(path.resolve(HERE, '../../static/tools/post-rules.js'));
 
 /* 新規記事の厳格ルールの開始日（date の日本時間の日付）。記事化プロンプト側を変える場合もこの日付は動かさない */
-export const STRICT_FROM = '2026-11-01';
+export const STRICT_FROM = R.STRICT_POST_FROM;
 /* 開催日と記事の date の食い違い（年・月の誤入力の疑い）の閾値 */
 export const EVENT_PAST_DAYS = 30;
 export const EVENT_FUTURE_DAYS = 365;

@@ -87,11 +87,11 @@ Event 構造化データは `eventLocation` が書かれた記事にだけ出し
 
 ### 店舗の状態の整合（工程1a PR 5）
 
-形式（語彙・`shopDate`・`shopUnconfirmed`）のエラーは上の表のとおり。食い違いは警告だけ（投稿・公開は止めない）。日付は日本時間。
+形式（語彙・`shopDate`・`shopUnconfirmed`）のエラーは上の表のとおり。区分欠落は下表の開始日に応じてエラーまたは警告になる。他の食い違いはCIの追加検査も参照。日付は日本時間。
 
 | コード | 内容 |
 |---|---|
-| `SHOPSTATUS_MISSING` | 「開店・閉店」カテゴリの新規記事に `shopStatus` が無い。`date` が `SHOP_STATUS_FROM`（2026-10-07）以降の記事だけ（それより前の既存記事は年表が yaml・タイトルから分類するので警告しない）。更新は対象外 |
+| `SHOPSTATUS_MISSING` | 「開店・閉店」で区分が欠落。2026-11-01以降の記事は新規・更新ともエラー。10/7〜10/31の新規記事は警告。 |
 | `SHOP_FIELDS_WITHOUT_STATUS` | `shopDate`・`shopUnconfirmed` があるのに `shopStatus` が無い |
 | `SHOP_CONFIRMED_FUTURE` | `open`・`close`（確認済み）なのに `shopDate` が未来（年月は翌月以降）。予定なら `open_planned`・`close_planned` |
 | `SHOP_PLANNED_PASSED` | `open_planned`・`close_planned` の予定日を過ぎた（日付は翌日から、年月はその月が終わってから）。CI では Summary の「店舗の予定日経過・未確認」に一覧で出す |
@@ -101,8 +101,8 @@ Event 構造化データは `eventLocation` が書かれた記事にだけ出し
 
 ### 日次 posts の追加検査（P0-B、2026-11-01）
 
-記事は別環境から main へ直接 push されるため、品質の確認は CI だけが頼り（pre-commit フックは投稿元で動かない）。
-`static/tools/post-rules.js` が見ていない項目を `scripts/validate/post-checks.mjs`（CI 専用）に追加した。post-rules.js は `static/` 配下で公開サイトにも出力されるため変更していない（投稿ツールの挙動・公開サイトは不変）。同じ不備を二重に報告しないよう、既存ルールにある検査は足していない。
+投稿元の環境にかかわらず、本番ワークフローが同じ検査を実行する。
+`static/tools/post-rules.js` が見ていない項目を `scripts/validate/post-checks.mjs`（CI 専用）に追加した。同じ不備を二重に報告しないよう、既存ルールにある検査は足していない。
 
 **既存記事の扱い（legacy 例外）**: 新規記事向けのルールは、`date`（日本時間の日付）が `STRICT_FROM`（**2026-11-01**）以降の記事だけに適用する。それより前の記事には出さない（内部リンク切れ・期限切れだけは警告）。`date` が読めない記事は新規扱い。
 差分（このコミットで変わった記事）ではなく日付で区別しているのは、`validate` ジョブが浅い clone で動き、ワークフローを変えずに確実な差分が取れないため。既存記事を後から書き換えた場合は厳格ルールの対象にならない（下表の「全記事」の項目は対象）。
@@ -116,7 +116,7 @@ Event 構造化データは `eventLocation` が書かれた記事にだけ出し
 | エラー（既存は警告） | `EXPIRYDATE_PASSED` | 全記事 | `expiryDate` を過ぎて公開されない（`buildExpired` なし） |
 | エラー | `DESCRIPTION_MISSING` | 新規 | `description` が無い・空 |
 | エラー | `TAGS_MISSING`・`TAGS_FORMAT` | 新規（ja） | `tags` が無い・空・リストでない（guide_map.yaml のガイドカード連携のため） |
-| エラー | `SHOPSTATUS_MISSING`・`SHOP_FIELDS_WITHOUT_STATUS`・`SHOP_CONFIRMED_FUTURE` | 新規 | post-rules.js の警告を**エラーに昇格**（同じコード・同じ文言＋注記）。2026-10-07〜10-31 の記事は従来どおり警告。`SHOP_PLANNED_PASSED`（時間の経過で必ず起きる）は昇格しない |
+| エラー | `SHOP_FIELDS_WITHOUT_STATUS`・`SHOP_CONFIRMED_FUTURE` | 新規 | post-rules.js の警告を**エラーに昇格**（同じコード・同じ文言＋注記）。2026-10-07〜10-31 の記事は従来どおり警告。`SHOP_PLANNED_PASSED`（時間の経過で必ず起きる）は昇格しない |
 | エラー | `LASTMOD_FORMAT`・`LASTMOD_BEFORE_DATE` | 新規 | `lastmod` が読めない・`date` より前の日 |
 | 警告 | `LASTMOD_FUTURE` | 新規 | `lastmod` が今日（日本時間）より先 |
 | 警告 | `EVENTKIND_WITHOUT_DATE` | 新規 | `eventKind` があるのに `eventDate`・`eventDates` が無い（`eventKind` の値の検査は post-rules.js の `EVENTKIND_INVALID`） |
@@ -137,28 +137,19 @@ Event 構造化データは `eventLocation` が書かれた記事にだけ出し
 - **警告に下げる**: `pull_request`（マージ時刻が未定）・`schedule`・`workflow_dispatch`（予約投稿の当日の再ビルドで誤ってエラーにしないため）
 - 2026-11-01 時点で該当する既存記事は 0 本
 
-## CI の動き（公開は止めない）
+## 公開前の検査
 
-### 「検知・通知」と「公開ブロック」の区別
+通常記事は記事ブランチからPRを作り、最新コミットの `check` 成功を確認してマージする。投稿ツールからの直接送信、予約記事の定期ビルド、手動実行も、公式サイトへの配備は同じ実行の `validate` と `build` の成功が条件になる。不備がある場合は同じ回の他の記事も修正後の配備を待つ。本番は直前の成功版を維持する。
 
-**CI の検証（`validate` ジョブ）は「検知・通知」だけで、公開は止めない。** エラーの記事も、そのまま本番に出る。
+1. 投稿ツールは共有ルールで入力を検査する。2026-11-01以降の「開店・閉店」の `shopStatus` 欠落は、新規・更新とも送信前にエラーになる。
+2. PRの `check` はHugoの生成結果を含めて記事データを検査する。直接mainに入れた場合も、本番の `validate` で全記事を検査する。
+3. `validate` の新しいエラー・URL衝突・重複出力パスは配備を止める。既知の許容済み事項や警告だけなら配備できる。
 
-| 仕組み | 種類 | 止まるもの | 対象 |
-|---|---|---|---|
-| `validate` ジョブのエラー（このディレクトリのルール全部。P0-B の追加検査を含む） | **検知・通知** | 何も止めない。`validate` ジョブが失敗するだけ | main への push・schedule・手動実行 |
-| `validate` ジョブの警告（`SIMILAR_POST` 等） | 検知のみ | 何も止めない。失敗にもならない（Summary と注釈に出るだけ） | 同上 |
-| `pr-check.yml` の検証 | 検知（マージ前） | PR の check が失敗する。マージは止めない（必須チェックの設定なし） | Pull Request だけ。日次 posts は main へ直接コミットされるため**通らない** |
-| 投稿ツール（`static/tools/post-tool.html`）のエラー | **公開ブロック**（`post-rules.js` のルールだけ） | ツールからの投稿（GitHub API で main へ直接コミット） | 投稿ツールを使った投稿だけ（日次 posts の大半。単一ファイルの `feat: …` コミット）。git で直接 push した記事には効かない。**P0-B の追加検査（`post-checks.mjs`）はツールに入っていないので、ツールでは止まらない** |
-| Hugo のビルド失敗（frontmatter の破損など） | 公開ブロック（意図したものではない） | **その回の公開全体**。本番は前回の内容のまま | 全記事 |
-| `date` が未来（buildFuture なし） | 公開されない（Hugo の仕様） | その記事だけ | 全記事。`DATE_NOT_PUBLISHED` はこれを**知らせる**だけで、止めているのは Hugo |
-
-- `validate` ジョブは `build`／`deploy` と**独立**している（`needs` に入れていない）。不備があっても公開は従来どおり進む
-- 新しい不備があると `validate` ジョブだけが失敗し、ワークフローの実行が「失敗」になる。Actions の実行結果ページ（Summary）に一覧が出る
 - **通知は GitHub の通知設定しだい**: GitHub は、失敗したワークフローを起動したアカウント（日次 posts では push したアカウント）に通知する。メール・Web のどちらに届くか、届くかどうかは、そのアカウントの Settings → Notifications → Actions の設定による（このリポジトリからは確認できない）。届かない設定だと、Actions の画面を見るまで誰も気づかない
 - 予約投稿は失敗にせず、Summary に「予約投稿」として一覧表示する（当日の未来時刻は `DATE_NOT_PUBLISHED` として失敗。上の「日次 posts の追加検査」）
 - 追加検査の警告は、Summary の「記事の注意」と Actions の注釈（warning）に出す（失敗にはしない）。警告は通知が届かないので、Summary を見ないと気づかない
 - frontmatter が壊れて Hugo 自体が失敗した場合（これは以前から公開が止まる）も、`validate` は frontmatter から推定した範囲で検査を続け、壊れているファイルを示す
-- 重大なエラーだけを公開前に止める仕組みは**未実装**（後続の課題。下の「将来の選択肢」）
+- エラーのある記事だけを配備から除く方式は未実装（後続の課題。下の「将来の選択肢」）
 
 ### 失敗したときの対応
 
@@ -166,7 +157,7 @@ Event 構造化データは `eventLocation` が書かれた記事にだけ出し
 2. 「新しい不備」「新しい URL 衝突」に出ているファイルを直す
    - URL 衝突: **後から追加した記事**（一覧で「（新たに追加）」と表示）の `slug` を変える。続報なら `<元の slug>-<YYYYMMDD>` が目安
    - ほかの不備: メッセージどおりに frontmatter を直す
-3. 直したコミットを push すると再検証される。公開済みの内容に問題があった場合はその後のビルドで反映される
+3. 修正した版を再検査し、mainの該当実行で validate・build・deploy の成功と本番記事を確認する
 
 ### 重複・類似の判定が誤検知だったとき
 
@@ -219,7 +210,7 @@ HUGO=/path/to/hugo ELECTRON_RUN_AS_NODE=1 "/c/Users/kadoh/AppData/Local/Programs
 
 | 方式 | 内容 | 副作用 |
 |---|---|---|
-| 現在：通知のみ | 不備があっても公開し、validate だけ失敗 | 不正な記事も一旦公開される（投稿ツールでは事前にブロック。git で直接 push した記事は止まらない） |
-| 公開前ブロック | `build` に `needs: validate` を足す | 不備が1件でもあるとその後の全記事が公開されない |
+| 通知のみ（旧方式） | 不備があっても公開し、validate だけ失敗 | 不正な記事も一旦公開される（投稿ツールでは事前にブロック。git で直接 push した記事は止まらない） |
+| 現在：公開前ブロック | `deploy` が `validate` と `build` の成功を待つ | 不備が1件でもあるとその後の全記事が公開されない |
 | 重大エラーの記事だけ公開から外す（後続課題・未実装） | ビルド前に、重大エラーのある**新規記事だけ**をそのビルドから外し、ほかの記事は公開する。公開済みの記事は外さない | 外した記事は直すまで公開されない。設計は別課題（2026-11-01 時点で未着手） |
 | PR 経由の投稿 | 投稿ツールが main ではなくブランチ＋PR を作る | 運用手順が変わる・マージ作業が必要 |

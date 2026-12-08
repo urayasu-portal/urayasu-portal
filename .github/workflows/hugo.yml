@@ -40,10 +40,7 @@ env:
   NODE_VERSION: '22'
 
 jobs:
-  # 記事データの検証（scripts/validate/）。公開は止めない設計：
-  #   build / deploy はこのジョブを待たない（needs に入れていない）。新しい不備があるとこのジョブだけが失敗し、
-  #   GitHub から失敗通知が届く（Actions の結果画面に不備の一覧が出る）。既存の不備は known-issues.json で区別している。
-  #   不正な記事を公開前に止めたくなったら、build に `needs: validate` を足す（運営判断。公開が止まる副作用あり）。
+  # 記事検査とビルドを並行実行し、両方に成功した版を公開する。
   validate:
     runs-on: ubuntu-latest
     steps:
@@ -123,7 +120,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    needs: build
+    needs: [validate, build]
 
     steps:
       - name: Deploy to GitHub Pages
