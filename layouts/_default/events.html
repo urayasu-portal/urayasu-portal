@@ -63,7 +63,8 @@
 
 
   {{- if or $ongoing $upcoming }}
-  <div class="ev-filter" role="group" aria-label="開催日で絞り込む" hidden>
+  <noscript><p>開催中・開催予定の区分は{{ (time.AsTime $today).Format "2006年1月2日" }}（日本時間）時点です。各イベントの開催日をご確認ください。</p></noscript>
+  <div class="ev-filter" data-as-of="{{ $today }}" role="group" aria-label="開催日で絞り込む" hidden>
     <button type="button" class="ev-filter-btn" data-when="all" aria-pressed="true">すべて</button>
     <button type="button" class="ev-filter-btn" data-when="today" aria-pressed="false">今日</button>
     <button type="button" class="ev-filter-btn" data-when="weekend" aria-pressed="false">今週末</button>
@@ -126,7 +127,7 @@
 {{- range $i, $e := first 30 $listed }}
   {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "url" (absURL $e.href) "name" $e.title) }}
 {{- end }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" .Title "itemListElement" $items | jsonify | safeJS }}</script>
+<script id="ev-items" type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" .Title "itemListElement" $items | jsonify | safeJS }}</script>
 {{- end }}
 {{- end }}
 

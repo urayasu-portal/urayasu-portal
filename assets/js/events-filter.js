@@ -57,6 +57,128 @@ var EvFilter = (function () {
     return (d.getUTCMonth() + 1) + '/' + d.getUTCDate() + '(' + WDAYS[d.getUTCDay()] + ')';
   }
 
+  /* 再配備前のHTMLを読んだ時だけ、Hugo の event-calendar-status と同じ基準で再分類。
+     span は開始日順。会期が重なれば開催中のうち終了日が近い方を採る。 */
+  function current(spans, open, today) {
+    var rest = spans.filter(function (s) { return open || s.end >= today; });
+    if (!rest.length) return null;
+    var slot = rest[0];
+    rest.forEach(function (s) {
+      if (s.start <= today && s.end < slot.end) slot = s;
+    });
+    var now = slot.start <= today;
+    return { slot: slot, rest: rest, now: now,
+      key: now ? '0|' + (open ? '9999-12-31' : slot.end) + '|' + slot.start : '1|' + slot.start };
+  }
+
+  function node(tag, cls, text) {
+    var el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text) el.textContent = text;
+    return el;
+  }
+
+  function updateDates(row, info, open, today) {
+    var date = row.querySelector('.ev-date'), title = row.querySelector('.ev-title');
+    var badge = title.querySelector('.ev-now'), slot = info.slot;
+    if (badge && !info.now) badge.remove();
+    if (!badge && info.now) title.prepend(node('span', 'ev-now', '開催中'));
+    if (open) return;
+    function day(s, year) {
+      var d = toDate(s);
+      date.append((s.slice(0, 4) !== year ? s.slice(0, 4) + '/' : '') +
+        (d.getUTCMonth() + 1) + '/' + d.getUTCDate(), node('span', 'ev-wd', '(' + WDAYS[d.getUTCDay()] + ')'));
+    }
+    date.textContent = '';
+    day(slot.start, slot.start.slice(0, 4));
+    if (slot.start !== slot.end) {
+      date.append(node('span', 'ev-tilde', '〜'));
+      day(slot.end, slot.start.slice(0, 4));
+    }
+    var summary = row.querySelector('.ev-sched');
+    if (!summary) return;
+    summary.textContent = '今後の日程：';
+    var year = today.slice(0, 4), rest = info.rest;
+    function stamp(s, sameMonth) {
+      var d = toDate(s), t = node('time');
+      t.dateTime = s;
+      t.textContent = (s.slice(0, 4) === year ? '' : s.slice(0, 4) + '年') +
+        (sameMonth ? '' : (d.getUTCMonth() + 1) + '月') + d.getUTCDate() + '日(' + WDAYS[d.getUTCDay()] + ')';
+      year = s.slice(0, 4);
+      summary.append(t);
+    }
+    rest.slice(0, rest.length > 3 ? 1 : 3).forEach(function (s, i) {
+      if (i) summary.append('・');
+      stamp(s.start, false);
+      if (s.end !== s.start) {
+        summary.append('〜');
+        stamp(s.end, s.start.slice(0, 7) === s.end.slice(0, 7));
+      }
+    });
+    if (rest.length > 3) summary.append('ほか全' + rest.length + '日程');
+  }
+
+  function refresh(today) {
+    var active = [], ended = [], previous = '', group, focused = document.activeElement;
+    var past = document.querySelector('.ev-past-list');
+    rows.forEach(function (row) {
+      var spans = parseSpans(row.dataset.spans), open = row.hasAttribute('data-open');
+      var info = current(spans, open, today);
+      var title = row.querySelector('.ev-title').cloneNode(true);
+      title.querySelectorAll('.ev-now, .ev-kind').forEach(function (el) { el.remove(); });
+      var name = title.textContent.trim();
+      if (info) {
+        updateDates(row, info, open, today);
+        active.push({ row: row, name: name, info: info });
+      } else if (spans.length) {
+        var d = toDate(spans[0].start), body = node('span', 'ev-body');
+        body.append(title);
+        row.replaceChildren(node('span', 'ev-date', d.getUTCFullYear() + '/' + (d.getUTCMonth() + 1) + '/' + d.getUTCDate()), body);
+        row.classList.add('is-past');
+        row.removeAttribute('data-spans');
+        row.hidden = false;
+        ended.push({ row: row, last: spans.map(function (s) { return s.end; }).sort().pop() });
+      }
+    });
+    if (ended.length) {
+      if (!past) {
+        var details = node('details', 'ev-past');
+        past = node('div', 'ev-past-list');
+        details.append(node('summary', '', '終了したイベントを見る（直近30件）'), past);
+        list.after(details);
+      }
+      ended.sort(function (a, b) { return a.last.localeCompare(b.last); });
+      ended.forEach(function (x) { past.prepend(x.row); });
+      while (past.childElementCount > 30) past.lastElementChild.remove();
+    }
+    active.sort(function (a, b) { return a.info.key.localeCompare(b.info.key); });
+    list.textContent = '';
+    active.forEach(function (x) {
+      var s = x.info.slot.start, heading = x.info.now ? '開催中' : s.slice(0, 4) + '年' + Number(s.slice(5, 7)) + '月';
+      if (heading !== previous) {
+        group = node('div', 'ev-group');
+        list.append(node('h2', 'ev-month', heading), group);
+        previous = heading;
+      }
+      group.append(x.row);
+    });
+    rows = list.querySelectorAll('.ev-row');
+    if (!rows.length) {
+      list.append(node('p', 'ev-empty', '現在、開催予定として掲載中のイベントはありません。'));
+      document.querySelector('.ev-filter').hidden = true;
+    }
+    if (list.contains(focused)) focused.focus({ preventScroll: true });
+    var script = document.getElementById('ev-items');
+    if (script) {
+      var data = JSON.parse(script.textContent);
+      data.itemListElement = active.slice(0, 30).map(function (x, i) {
+        return { '@type': 'ListItem', position: i + 1, url: x.row.href, name: x.name };
+      });
+      if (active.length) script.textContent = JSON.stringify(data);
+      else script.remove();
+    }
+  }
+
   var NAMES = { today: '今日', weekend: '今週末', month: '今月' };
   var rows, list, buttons, status, empty;
 
@@ -81,8 +203,8 @@ var EvFilter = (function () {
     if (r) {
       status.textContent = NAMES[when] + '（' + label(r[0]) + (r[1] !== r[0] ? '〜' + label(r[1]) : '') + '）に開催：' + n + '件';
     }
-    status.hidden = !r;
-    empty.hidden = !(r && n === 0);
+    status.hidden = !r || rows.length === 0;
+    empty.hidden = !rows.length || !(r && n === 0);
     if (!byUser) return;
     var q = new URLSearchParams(location.search);
     if (when === 'all') q.delete('when'); else q.set('when', when);
@@ -104,14 +226,28 @@ var EvFilter = (function () {
     var when = new URLSearchParams(location.search).get('when');
     if (WHENS.indexOf(when) < 0) when = 'all';
     box.hidden = false;
+    var day = box.dataset.asOf, timer;
+    function sync() {
+      var now = new Date(), today = jstToday(now);
+      if (day && today > day) {
+        refresh(today);
+        day = today;
+        apply(when, false);
+      }
+      clearTimeout(timer);
+      timer = setTimeout(sync, Date.parse(addDays(today, 1) + 'T00:00:00+09:00') - now.getTime() + 50);
+    }
     apply(when, false);
+    sync();
+    window.addEventListener('pageshow', sync);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) sync(); });
     document.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('.ev-filter-btn, .ev-filter-reset') : null;
-      if (b) apply(b.getAttribute('data-when'), true);
+      if (b) { when = b.getAttribute('data-when'); apply(when, true); }
     });
   }
 
-  return { WHENS: WHENS, jstToday: jstToday, range: range, parseSpans: parseSpans, matches: matches, init: init };
+  return { WHENS: WHENS, jstToday: jstToday, range: range, parseSpans: parseSpans, matches: matches, current: current, init: init };
 })();
 
 if (typeof document !== 'undefined') {

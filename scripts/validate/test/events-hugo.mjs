@@ -140,6 +140,18 @@ check('開催予定の並び: 次回の開催日順', (e) => {
 // ---- 開催日の絞り込み（工程5B-1） ----
 // 判定の関数（assets/js/events-filter.js）をページなしで読み込む。document が無いので画面の処理は動かない
 const F = (() => { const ctx = {}; vm.createContext(ctx); vm.runInContext(FILTER_JS, ctx); return ctx.EvFilter; })();
+check('再配備前の日本時間0時：単日終了・次回繰越・期間・重複・終了日未定', (e) => {
+  const today = '2026-12-13';
+  const ended = '2026-12-12/2026-12-12';
+  const state = (s, open = false) => F.current(F.parseSpans(s), open, today);
+  if (state(ended) !== null) e.push('終了日を過ぎた単日が残る');
+  const multi = state(ended + ' 2026-12-19/2026-12-20');
+  if (multi.now || multi.slot.start !== '2026-12-19' || multi.rest.length !== 1) e.push('次回日程');
+  const overlapping = state('2026-12-01/2027-01-01 2026-12-13/2026-12-13');
+  if (!overlapping.now || overlapping.slot.end !== today) e.push('開催中の終了順');
+  if (!state(ended, true).now || state('2026-12-14/2026-12-14', true).now) e.push('終了日未定');
+  if (!state('2026-12-01/2026-12-13').now) e.push('期間最終日');
+});
 const attrOf = (slug, name) => (new RegExp(' ' + name + '="([^"]*)"').exec(rowAttr[slug] || '') || [])[1];
 // data-spans は event-dates の groups と同じ（日付順・連続する単日は1期間）。終わった日程も含める（判定は JS で行う）
 const SPANS = {
