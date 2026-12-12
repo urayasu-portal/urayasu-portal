@@ -3,7 +3,7 @@ title: "【浦安】舎鈴 新浦安店の求人情報、別店舗の新規出�
 date: 2026-10-31T09:22:00+09:00
 slug: "sharin-shinurayasu-new-store-2026"
 categories:
-  - "開店・閉店"
+  - "ニュース"
 tags:
   - "浦安"
   - "新浦安"
@@ -27,7 +27,7 @@ sources:
   - name: "Indeed｜当初確認したオープニングスタッフ求人"
     url: "https://jp.indeed.com/viewjob?jk=46dfc521f173cb03"
 draft: false
-lastmod: 2026-12-09T19:51:00+09:00
+lastmod: 2026-12-13T08:56:00+09:00
 ---
 
 <p>つけめん店「舎鈴（しゃりん）」の「新浦安店」について、2026年12月のオープニングスタッフ募集が求人サイトに掲載されています。</p>
