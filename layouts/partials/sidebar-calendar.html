@@ -10,7 +10,8 @@
 <div class="sidebar-widget">
   <div class="widget-title"><i class="ti ti-search" aria-hidden="true"></i> 記事を検索</div>
   <div class="widget-body">
-    <div id="sidebar-search"></div>
+    {{- $related := partialCached "sidebar-related.html" site site.Language.Lang }}
+    <div id="sidebar-search"{{ if $related }} data-related="{{ $related | jsonify }}"{{ end }}></div>
   </div>
 </div>
 {{- /* Pagefind UI は検索欄を操作したときに読み込む（工程7C-B2a）。
@@ -41,7 +42,7 @@
       resetStyles: false,
       translations: {
         placeholder: 'キーワードを入力…',
-        zero_results: '「[QUERY]」の検索結果はありません',
+        zero_results: 'キーワードに一致する自動検索結果はありません',
       }
     });
     var input = box.querySelector('input');
@@ -52,9 +53,23 @@
       input.setSelectionRange(startPos, endPos, direction);
     }
   }
+  {{- if $related }}
+  // 補足JSの取得中に日本語変換を開始・確定した場合も状態を引き継ぐ。
+  box.addEventListener('compositionstart', function () { box.dataset.composing = '1'; }, true);
+  box.addEventListener('compositionend', function () { delete box.dataset.composing; }, true);
+  {{- end }}
   function load() {
     if (state || tries >= 3) return;
     state = 1;
+    {{- if $related }}
+    {{- with resources.Get "js/sidebar-related.js" | minify | fingerprint }}
+    if (!tries) {
+      var related = document.createElement('script');
+      related.src = {{ .RelPermalink }};
+      document.head.appendChild(related);
+    }
+    {{- end }}
+    {{- end }}
     tries++;
     var s = document.createElement('script');
     s.src = '/pagefind/pagefind-ui.js';
