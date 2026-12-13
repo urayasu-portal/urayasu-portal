@@ -1,0 +1,16 @@
+{{- /* 日本語サイドバーだけ。記事が未公開・日程不明・終了の場合は追加しない。 */ -}}
+{{- $related := slice -}}
+{{- $today := partial "date-jst.html" now -}}
+{{- range hugo.Data.sidebar_related -}}
+  {{- $terms := .terms -}}
+  {{- range .posts -}}
+    {{- with site.GetPage (printf "/posts/%s" .) -}}
+      {{- $ev := partialCached "event-dates.html" . .RelPermalink -}}
+      {{- if and $ev.start $ev.end (not $ev.invalid) (ge $ev.end $today) -}}
+        {{- $related = $related | append (dict "terms" $terms "start" $ev.start "end" $ev.end "href" .RelPermalink "title" .Title) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $related -}}
+

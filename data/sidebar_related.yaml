@@ -1,0 +1,7 @@
+# 検索語と記事の組。掲載期間は各記事の eventDate から取得する。
+# 期間終了後の行は削除可。検索結果や索引には影響しない。
+- terms: [スクラッチ, スクラッチカード]
+  posts:
+    - 20261208-mona-shinurayasu-gourmet-scratch-202612
+    - 20261031-urayasu-scratch-chance-2026
+
