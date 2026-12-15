@@ -1,0 +1,41 @@
+---
+title: "【浦安】モナ新浦安で1月2日に獅子舞、新春抽選は12月21日分から対象"
+date: 2026-12-15T19:33:00+09:00
+slug: "mona-shinurayasu-new-year-2027"
+categories:
+  - "イベント"
+tags:
+  - "新浦安駅"
+  - "MONA新浦安"
+  - "獅子舞"
+  - "新春"
+  - "抽選会"
+description: "新浦安駅直結のMONA新浦安で1月2日に獅子舞が館内を回ります。新春大抽選会は1月2〜4日。12月21日から対象店舗で買い物をした紙のレシートを合算でき、税込2,000円ごとに1回抽選に参加できます。"
+draft: false
+cover:
+  image: "/images/posts/mona-shinurayasu-common.jpg"
+  alt: "モナ新浦安の共通イメージ画像"
+eventDate: "2027-01-02/2027-01-04"
+eventKind: "event"
+hideEventBox: true
+eventLocation: "MONA新浦安"
+notableDate: "2026-12-21"
+checkDate: "2026-12"
+sources:
+  - name: "MONA新浦安・新春大抽選会"
+    url: "https://www.e-mona.jp/event/item_eventnews.jsp?id=137"
+  - name: "MONA新浦安・獅子舞練り歩き"
+    url: "https://www.e-mona.jp/event/item_eventnews.jsp?id=138"
+---
+
+<p>MONA新浦安で2027年1月2日（土）、獅子舞が新年の館内を練り歩きます。同日から4日（月）までは「新春大抽選会」も開催。年内は12月21日（月）の買い物から抽選の対象になるので、紙のレシートを取っておきましょう。</p>
+<p>※アイキャッチ画像はAI生成によるモナ新浦安の共通イメージです。</p>
+<h2>獅子舞は2日に3回、観覧無料</h2>
+<p>獅子舞の開始は午前11時、午後1時、午後3時です。無料で見られ、お菓子の配布もあります。お菓子は数に限りがあります。</p>
+<h2>抽選のレシートは別の日の買い物も合算可能</h2>
+<p>12月21日〜1月4日の対象店舗のレシートは、税込2,000円ごとに抽選1回分です。例えば12月の3,200円と1月の800円を合わせると2回分。MONA新浦安のLINE友だち画面を見せると、さらに1回抽選できます。</p>
+<p>1人が1回並んで引けるのは最大20回です。電子レシート、プリペイドカードへの入金、金券類やたばこの購入などは対象外です。</p>
+<h2>新浦安駅直結、会場はA館1階</h2>
+<p>抽選会場はA館1階のスパイラルコートです。同館の<a href="/posts/mona-shinurayasu-dinosaur-land-20261219/">12月19・20日の水晶さがし</a>に出かけた日の買い物は、レシート対象期間の前に当たります。</p>
+{{< map q="MONA新浦安 A館 浦安市入船" >}}
+<p>一部の店舗は対象外です。<a href="https://www.e-mona.jp/event/item_eventnews.jsp?id=137" target="_blank" rel="noopener">抽選会の対象外店舗一覧</a>と<a href="https://www.e-mona.jp/event/item_eventnews.jsp?id=138" target="_blank" rel="noopener">獅子舞の案内</a>をご確認ください。</p>
