@@ -25,11 +25,24 @@ lastmod: YYYY-MM-DD  # 例: 2026-06-13
 - Windows PowerShell 5.1: このWindowsローカル環境では、PowerShell 5.1 から `hugo` を直接実行すると Windows error 5（アクセスが拒否されました）になる（原因は未特定）。`cmd /c hugo --minify` のように `cmd /c` を付けて実行する
 - Claude（プレビュー）・Node から呼ぶテスト・`.claude/launch.json`: PATH 上の Hugo 0.167.0 を使うので追加の設定は不要
 
+## 新規記事のアイキャッチ画像
+
+記事化時は [記事化プロンプト v20261215](https://github.com/urayasu-portal/urayasu-research/blob/main/config/article-writing-prompt.md) 第6節を読み、選定結果を完成した記事の frontmatter に記載する。[共通画像一覧](docs/editorial/eyecatch-images.md) には実在する画像パスとサイズをまとめている。
+
+- 基本は記事内容に適切なリソース元の利用可能な画像、指定されたテーマの共通画像、既存カテゴリ表示の順で選ぶ。
+- ブリオベッカ、バルドラール男女トップチーム、D-Rocksの試合結果はチームロゴを最優先する。バルドラールのトップチーム以外は従来のスポーツ用画像を使う。公式イベントのお知らせは適切な公式告知画像を使える。
+- 特定の施設の記事は施設画像、施設に限定しない地域記事は該当エリア画像を使う。ランド・シーの記事は該当パーク、両パークやリゾート全体の記事はリゾート共通画像を使う。
+- 個別画像・共通画像・ロゴの指定は `cover.image` に `/images/posts/ファイル名` を書く。新規記事には意図しない `cover.thumb`・`cover.bodyImage`・`cover.catimg`・`cover.relative: true`・別画像の `images` を残さない。カテゴリー既定を使う場合は従来方式に従う。
+- 今回登録した13枚の共通画像を使う新規記事は、本文冒頭に「※アイキャッチは施設・エリアを紹介するイメージ画像です（AI生成）。」など、対象に合う短い注記を1回入れる。`cover.caption` は現行画面で表示されないので、注記をこの項目だけに置かない。
+- 新しいリソース元の画像は本文と併せて登録する。既に登録されている共通画像・ロゴは同じファイルを再利用する。画像登録時は約200KBを目安に圧縮し、構図と縦横比を保つ。
+- ①リサーチで画像候補を確認し、②記事化で選定と記事ファイルへの指定、③投稿で必要画像の登録と公開後の表示確認を行う。投稿時は記事一覧・本文・OGPの参照先を確認する。
+- このルールの適用を理由に既存記事の画像や `cover` 設定を変更しない。既存記事の画像差し替えには別途の個別指示を用いる。
+
 ## posts（トピックス）の公開ルール
 
 ### `date` の設定（最重要）
 
-`date` が **push 時点より未来だと、その記事はビルドから落ちて公開されない**（`--buildFuture` を付けていないため）。記事化プロンプト側と以下のルールで揃えている（現行の記事化プロンプトは **v20261007**「②_記事化プロンプト_v20261007.md」＝Stage C、2026-10-07〜。リポジトリ外で運営者が管理。旧 v20261005β-StageB・v20260907 は標準ではない。開催日の書式と検証は `scripts/validate/README.md`）。
+`date` が **push 時点より未来だと、その記事はビルドから落ちて公開されない**（`--buildFuture` を付けていないため）。記事化プロンプト側と以下のルールで揃えている（現行の記事化プロンプトは **v20261215**。正本は [urayasu-research/config/article-writing-prompt.md](https://github.com/urayasu-portal/urayasu-research/blob/main/config/article-writing-prompt.md)。v20261007 の Stage C 日付・店舗ルールを継承し、画像選定を改訂した。旧版より正本を優先する。開催日の書式と検証は `scripts/validate/README.md`）。
 
 | ケース | `date` |
 |---|---|
@@ -71,7 +84,7 @@ lastmod: YYYY-MM-DD  # 例: 2026-06-13
 
 ### 日付・店舗情報の項目（2026-10 工程1a）
 
-**現行の運用は記事化プロンプト v20261007（Stage C、2026-10-07〜）。** イベント系の日付のルール（PR 4 で確定。Stage B から変更なし）:
+**現行の運用は記事化プロンプト v20261215。日付・店舗フィールドは v20261007 の Stage C を継承する。** イベント系の日付のルール（PR 4 で確定。Stage B から変更なし）:
 
 - `eventDate`・`eventDates` は、**読者が実際に行ける催し・試合・フェアの日程**
 - `eventKind` は `event`（催し・講座）／`match`（試合・大会）／`fair`（期間限定フェア・販売）
@@ -284,3 +297,4 @@ og:image の優先順位: `cover.image` frontmatter → `images:` frontmatter �
 - Travelpayouts Drive・ValueCommerce LinkSwitch のスクリプトは全ページ共通（`extend_head.html`）。下の「広告を置かない」ページでは `data/affiliate_script_policy.yaml` の `no_affiliate_scripts` で読み込みを止めている（リンクの自動書き換えを防ぐため）。該当するガイドを新設したら一覧に追加する
 - **子育て・介護・急病・防災には広告を置かない**（信頼が資産。将来も置かない）
 - Google AdSense の広告コードは全ページ共通（`extend_head.html`）。上記のページは `data/ad_policy.yaml` の `no_adsense` で除外している。該当するガイドを新設したら一覧に追加する
+
