@@ -11,14 +11,13 @@ tags:
   - "ヨアジョン"
   - "韓国スイーツ"
   - "期間限定ショップ"
-description: "韓国発のヨーグルトアイス専門店「YOAJUNG（ヨアジョン）」が、12月16日から2027年1月31日まで舞浜のイクスピアリに期間限定出店します。冬限定のいちごコンボ2種類や販売価格、出店場所を紹介します。"
+description: "韓国発のヨーグルトアイス専門店「ヨアジョン」が12月16日、舞浜のイクスピアリ1階に再出店しました。場所はザ・コートヤードのフードセレクションで、2027年1月31日まで。冬限定のいちごコンボ2種類も登場します。"
 shopStatus: "popup"
 shopDate: "2026-12-16"
-eventDate: "2026-12-16/2027-01-31"
-eventKind: "fair"
-hideEventBox: true
 checkDate: "2026-12"
 sources:
+  - name: "イクスピアリ｜ヨアジョン"
+    url: "https://www.ikspiari.com/gourmet/shops/f033/index.html"
   - name: "イクスピアリ｜ヨアジョン"
     url: "https://ikspiari.com/gourmet/shops/f033/index.html"
   - name: "株式会社B.N｜YOAJUNGのイクスピアリ期間限定出店（PR TIMES）"
@@ -26,10 +25,13 @@ sources:
   - name: "YOAJUNG JAPAN｜公式Instagram"
     url: "https://www.instagram.com/yoajung_jpn_official/"
 draft: false
+lastmod: 2026-12-16T20:23:00+09:00
 ---
-<p>韓国発のフローズンヨーグルト専門ブランド「YOAJUNG（ヨアジョン）」が、2026年12月16日（水）から舞浜のイクスピアリに期間限定で出店します。</p>
+<p>韓国発のフローズンヨーグルト専門ブランド「YOAJUNG（ヨアジョン）」が、12月16日（水）に舞浜のイクスピアリ1階で期間限定の出店を始めました。</p>
 
-<p>今年春に続く出店で、今回は定番メニューに加えて、いちごを使った冬限定の商品2種類が登場します。</p>
+{{< note >}}【2026年12月16日追記】出店期間は2027年1月31日（日）まで。売り場はザ・コートヤードのフードセレクションです。{{< /note >}}
+
+<p>春に続く今回は、定番メニューに加えて、いちごを使った冬限定のコンボ2種類を販売します。</p>
 
 <h2>冬限定のいちごコンボ2種類</h2>
 
@@ -57,10 +59,10 @@ draft: false
 
 <h2>年末年始の舞浜で楽しめる韓国スイーツ</h2>
 
-<p>同じ売り場では12月15日まで、ハワイの揚げ菓子マラサダを販売する「Meg’s Kitchen」が<a href="/posts/ikspiari-sweets-popup-20261201/">期間限定出店</a>しています。翌16日からはヨアジョンが登場し、年末年始にかけて異なるスイーツを楽しめます。</p>
+<p>同じ売り場では12月15日まで、マラサダを販売する<a href="/posts/ikspiari-sweets-popup-20261201/">Meg’s Kitchenが出店</a>していました。ヨアジョンはその翌日から、年末年始をまたいで営業する予定です。</p>
 
-<p>JR舞浜駅南口からすぐのイクスピアリ。買い物や映画鑑賞、東京ディズニーリゾートへのお出かけに合わせて立ち寄ってみてはいかがでしょうか。</p>
+<p>同じ16日から、<a href="/posts/ikspiari-christmas-popup-shops-202612/">ルタオやHINEMOSが出店する2階</a>でも期間限定ショップが増えています。ヨアジョンを目当てに訪れる方は1階へ。</p>
 
 {{< map q="イクスピアリ 浦安市舞浜1-4" >}}
 
-{{< warn >}}来店前には、<a href="https://ikspiari.com/gourmet/shops/f033/index.html" target="_blank" rel="noopener">施設公式サイト</a>で最新の営業時間をご確認ください。{{< /warn >}}
+{{< warn >}}営業時間は店舗によって異なります。来店前に<a href="https://www.ikspiari.com/gourmet/shops/f033/index.html" target="_blank" rel="noopener">ヨアジョンの店舗案内</a>から最新の営業時間をご確認ください。{{< /warn >}}
