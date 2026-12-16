@@ -1,7 +1,7 @@
 ---
 title: "浦安・舞浜クリスマスガイド2026｜ホテルのケーキ予約・ディナー・無料イルミネーションまとめ"
 date: 2026-10-09T09:50:00+09:00
-lastmod: 2026-11-23T19:00:58+09:00
+lastmod: 2026-12-17
 factChecked: "2026-10-09"
 slug: "maihama-christmas"
 tags:
@@ -223,34 +223,7 @@ faq:
 
 ヒルトンのスイーツビュッフェはライブステーションでジンジャーブレッドハウスを提供する4部制（各120分）で、14:30・15:00の回は公式サイトのオンライン事前決済で15%引き（毎日50名限定）になります。舞浜ビューホテルのアフタヌーンティーは1日20食限定で、スパークリングワイン1杯付き（5,300円）も選べます。グランドニッコーのアフタヌーンティーは1日30食限定です。
 
-<div class="affiliate-box">
-  <p style="margin:0 0 6px;"><span class="pr-note">PR</span><strong>スイーツビュッフェ・アフタヌーンティーの予約プラン</strong></p>
-  <div class="aff-plan">
-    <p class="aff-plan-name">ヒルトン東京ベイ「Dream Santa Story」</p>
-    <p class="aff-plan-meta">11/7〜12/20の土日祝・大人5,000円。14:30・15:00の回を選ぶなら、公式サイトの事前決済（15%引き）がお得です</p>
-    <div class="aff-plan-links">
-      <a class="aff-btn" href="https://www.ozmall.co.jp/restaurant/2054/plan/794611/" target="_blank" rel="sponsored nofollow noopener" data-aff="1" data-asp="www.ozmall.co.jp" data-cta-pos="xmas-sweets"><i class="ti ti-calendar-event" aria-hidden="true"></i> 予約プランを見る</a>
-      <a class="aff-sub" href="https://tokyobay.hiltonjapan.co.jp/restaurants/lp/sweetsbuffet-christmas" target="_blank" rel="noopener" data-nodal>ホテル公式サイトで詳細を見る</a>
-    </div>
-  </div>
-  <div class="aff-plan">
-    <p class="aff-plan-name">舞浜ビューホテル by HULIC「Snow Globe Christmas」</p>
-    <p class="aff-plan-meta">11/1〜12/25（12/12・13を除く）・4,700円・コーヒーや紅茶などのソフトドリンク飲み放題付き。前日15時までの予約制</p>
-    <div class="aff-plan-links">
-      <a class="aff-btn" href="https://www.ozmall.co.jp/restaurant/11303/plan/796665/" target="_blank" rel="sponsored nofollow noopener" data-aff="1" data-asp="www.ozmall.co.jp" data-cta-pos="xmas-sweets"><i class="ti ti-calendar-event" aria-hidden="true"></i> 予約プランを見る</a>
-      <a class="aff-sub" href="https://www.viewhotels.co.jp/maihama/news/2026/snowglobechristmas.html" target="_blank" rel="noopener" data-nodal>ホテル公式サイトで詳細を見る</a>
-    </div>
-  </div>
-  <div class="aff-plan">
-    <p class="aff-plan-name">グランドニッコー東京ベイ 舞浜 クリスマスアフタヌーンティー</p>
-    <p class="aff-plan-meta">11/13〜12/13の金土日祝。公式の予約は4,200円（コーヒーまたは紅茶付き）。予約サイトのプランはオリジナルのノンアルコールカクテル付きで4,700円です</p>
-    <div class="aff-plan-links">
-      <a class="aff-btn" href="https://www.ozmall.co.jp/restaurant/7369/plan/798406/" target="_blank" rel="sponsored nofollow noopener" data-aff="1" data-asp="www.ozmall.co.jp" data-cta-pos="xmas-sweets"><i class="ti ti-calendar-event" aria-hidden="true"></i> カクテル付きプランを見る</a>
-      <a class="aff-sub" href="https://www.tablecheck.com/ja/tokyobay-grandnikko-lejardin/reserve/message" target="_blank" rel="noopener" data-nodal>公式の予約ページ（4,200円）</a>
-    </div>
-  </div>
-  <p style="margin:8px 0 0;font-size:11px;color:var(--up-muted);">※「予約プランを見る」「カクテル付きプランを見る」は広告（アフィリエイト）リンクです。料金・空席・販売状況は変わることがあるため、予約画面の表示をご確認ください。</p>
-</div>
+予約・詳細は各ホテルの公式サイトへ：<a href="https://tokyobay.hiltonjapan.co.jp/restaurants/lp/sweetsbuffet-christmas" target="_blank" rel="noopener">ヒルトン東京ベイ「Dream Santa Story」</a>（14:30・15:00の回は公式の事前決済が15%引き）／<a href="https://www.viewhotels.co.jp/maihama/news/2026/snowglobechristmas.html" target="_blank" rel="noopener">舞浜ビューホテル「Snow Globe Christmas」</a>（前日15時までの予約制）
 
 ### ディナービュッフェ
 
@@ -492,7 +465,7 @@ faq:
 - [グランドニッコー東京ベイ 舞浜 クリスマスアフタヌーンティー（オークラ ニッコー ホテルマネジメント プレスリリース）](https://prtimes.jp/main/html/rd/p/000004412.000002213.html)
 - [ホテルオークラ東京ベイ クリスマスレストラン](https://www.okuratokyobay.net/lp/christmas/restaurant/)
 - [オリエンタルホテル 東京ベイ クリスマスケーキ](https://www.oriental-hotel.co.jp/news/detail.php?id=664)
-- [ピュアホワイトクリスマスコンサート17（うらやす財団）](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006233.html)
+- ピュアホワイトクリスマスコンサート17（うらやす財団）
 - [新浦安駅前イルミネーション（浦安市）](https://www.city.urayasu.lg.jp/events/shogai/shogai/1049155.html)
 
 {{< map q="イクスピアリ 千葉県浦安市舞浜1-4" >}}

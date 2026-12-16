@@ -12,7 +12,7 @@ badge: "휴식일"
 checkDate: "2026년 7월"
 sources:
   - name: "우라야스시 공식 웹사이트 – 교통공원"
-    url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/1005633.html"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/kotsu/index.html"
   - name: "우라야스시 공식 웹사이트 – 탈것 광장"
     url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/kotsu/1005852.html"
 tags:

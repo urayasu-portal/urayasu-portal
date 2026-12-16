@@ -1854,6 +1854,60 @@ family-packing（ja）は factChecked・lastmod を 2026-10-21 に。対象外�
 
 ---
 
+## 2026-12-17（第46回・8/24付の残り9ファイル／オズモール停止で予約ボタンを撤去／旧社名「東京ベイシティバス」を一掃）
+
+第45回（8fe1bbbf）から main は341コミット進んだが、固定記事の変更は18ファイル（追加2・変更16）のみ。機械スキャンは scan.ps1 を失ったため Perl で書き直した版（期日超過・日付直書き・ローテーション）で実施。
+
+| 項目 | 結果 |
+|---|---|
+| 1 期日超過の予定 | 3件。libraries-public-facilities（当代島 2028年再開）は誤検出。miracosta のテルメ・ヴェネツィア休止（「予定です」のまま期間入り）、shin-urayasu-gourmet（zh-tw）の田所商店「9月下旬（預定）」の2件を訂正 |
+| 2 閉店施設への参照 | 0件（238施設） |
+| 3 内部リンク404 | 0件 |
+| 4 日付直書き | 0件（comfort-suites ko の既知の誤検出のみ） |
+| 5 ローテーション | 固定記事471件中、閾値超え108件・未設定0件。最古は 8/24 付11件・8/29 付17件・9/01 付72件 |
+| 6 駐車料金 | 不一致0件（225ファイル・許可リスト26件） |
+| 7 外部リンク | 546URL。200が434件、000が66件（TDR の WAF が大半）、403 は WAF（JR13・メトロ9・Marriott5・Hilton4・Hyatt3 ほか）。実害は下表 |
+
+### 照合（ローテーション）
+
+| 記事 | 照合内容 | 結果 |
+|---|---|---|
+| hotels/budget（5言語） | 各ホテルの最安価格・駅からの距離・設備を CSV（価格列・設備列）と突合。ko/zh/zh-tw は ja/en より古い構成だが、載っている数値（コインランドリー200円・駐車場190台・駐車料金900〜1,630円 等）は CSV と一致 | 一致 |
+| bayhotel-urayasu（ja/zh/zh-tw） | 住所・電話・30㎡・最大4名・IN15:00/OUT10:00・料金目安14,000円〜は CSV と一致。真向かいの「トライアル西友浦安店」は 2026-07-10 開店・**24時間・年中無休**（流通ニュース／Impress Watch の開店記事） | 一致。ただし ja の「東京ベイシティ交通」は下記で訂正 |
+| hotel-daigo-urayasu（ja） | 年中均一料金・31室・和室・無料駐車場8台・IN16:00/OUT10:00 は CSV と一致。パークへのバスは fact 参照（9系統・約20分・210円）で正しい | 一致。CSV のアクセス列だけ古い（下記） |
+
+### 訂正（ユーザー承認済み）
+
+| 記事 | 誤り | 修正 |
+|---|---|---|
+| shin-urayasu-gourmet（zh-tw） | 「2026年9月下旬（預定）」田所商店 新浦安店が開幕予定 | 公式（misoya.net）で **9/28 開店**を確認。「2026年9月28日／在鐵鋼通り2-1-9開幕」に |
+| miracosta（5言語） | テルメ・ヴェネツィアの改修休止（2026/11/4〜2027/2/19、TDR 公式で期間変更なし）を「休止予定」と書いていた | 「休止中」に。zh-tw の公式リンクが簡体字ページ（/sc/）だったので /tc/ に |
+| ホテル記事 ja 8件（bayhotel・comfort-suites・hiyori・hoshinoresorts-1955・ibis-styles・lagent・mitsui-garden-prana・mystays-shin-urayasu）と翻訳6件（bayhotel en・comfort-suites en/zh・mystays en/zh/zh-tw） | 路線バスを旧社名「東京ベイシティバス／東京ベイシティ交通」で表記。運行は京成バス千葉ウエスト（千鳥営業所）に移管済み（docs/urayasu-station-bus-noriba-plan.md でも旧社名のまま書かない方針） | 「京成バス千葉ウエスト」に。訳はバス乗り場記事に合わせて en Keiseibus Chiba West／zh 京成巴士千叶西／zh-tw 京成巴士千葉西 |
+| bayhotel-urayasu（en） | 「~25-30 min (Y240)」 | ja と同じ fact 参照（route 9・~20 min・¥210）に |
+| hotel-database-full.csv | 旧社名10か所（tdl-hotel・miracosta・ambassador・hoshinoresorts・mystays・hiyori・bayhotel）。醍醐・BAYHOTEL・ビューフォートの「パークへのアクセス」列が「約25〜30分（240円）」 | 旧社名を置換。アクセス列は「浦安駅入口バス停から9系統（舞浜線）で舞浜駅へ約20分（210円）」に。build-hotels／build-hotels-map／build-hotel-survival 再実行（出力の yaml は差分なし＝これらの列は表示に使われていない） |
+| maihama-christmas（ja）・posts/20261014-grand-nikko-maihama-christmas-afternoon-tea-2026 | **オズモールが不正アクセスで 2026-12-11 からサービス停止中**（第2報）。予約プランのアフィリエイトボタン4件（ヒルトン・舞浜ビュー・グランドニッコー×2）がお知らせページに着地 | ガイドは PR ボックスごと外し、開催中の2軒（ヒルトン〜12/20・舞浜ビュー〜12/25）の公式リンクを1行で案内。終了したグランドニッコー（〜12/13）は載せない。ニュース記事は予約ボックス全体を削除（本文は対象外のため触らない） |
+
+### 外部リンクの修正
+
+| 記事 | 内容 | 対応 |
+|---|---|---|
+| life-guide/parks-playgrounds・urayasu-traffic-park（5言語）・life-guide-database.csv | 市公式の交通公園ページ（shisetsu/kouen/1005633.html）が404 | 「交通公園の施設」ページ（shisetsu/kouen/kotsu/index.html）に差し替え（本文が交通公園の5広場であることを確認） |
+| taxi-guide（5言語） | らくらく介護タクシーのサイト（kaigotaxi-rakuraku.com）が DNS 不在 | 事業者は市の福祉タクシー協力機関一覧（2026年10月30日更新）に電話番号つきで掲載が続くため、リンクだけ外して名称・電話は残す |
+| maihama-christmas（5言語） | ピュアホワイトクリスマスコンサート17（12/13開催済み）のうらやす財団ページが削除され404 | リンクを外して名称を残す |
+| maihama-halloween（ja/en/zh-tw） | オリエンタルホテル「パンプキンゲート」・舞浜ビュー「Maihama Halloween Stories」・ファーストリゾートのハロウィンプランのページが終了後に削除され404 | リンクを外して名称を残す |
+
+factChecked を 2026-12-17 に更新：budget（5言語）・bayhotel-urayasu（ja/zh/zh-tw）・hotel-daigo-urayasu（ja）の9ファイル。bayhotel ja は lastmod も。内容を直したその他の記事（miracosta 5・shin-urayasu-gourmet zh-tw・maihama-christmas ja・旧社名の13ファイル）は記事全体を照合していないため **lastmod のみ**（第27回の運用）。リンクだけを外した記事は日付を動かしていない。`hugo --minify` exit 0、生成HTMLで各修正の表示・ozmall／旧URLの残存0件・内部リンク404 0件を確認。
+
+### 持ち越し
+
+- 要確認：ハイアット リージェンシー東京ベイ公式（hyattregencytokyobay.jp）が接続タイムアウト（DNS は解決・hyatt.com は429）。築地本願寺公式（tsukijihongwanji.jp）が503。いずれも一時障害の可能性があるため次回再確認
+- 要確認：オズモールの再開状況（再開しても、クリスマスのプランは期間が終わるため戻さない。来季の導線を作るときに判断）
+- 生活ガイドの施設台帳：seiyu-urayasu-ekimae は「西友浦安店」のまま（現名称はトライアル西友浦安店・24時間は継続）。セリア・ノジマの改装後の営業時間も要確認のまま
+- 次回ローテーション：where-to-stay（zh/zh-tw）、続いて 8/29 付17件・9/01 付72件
+- 要確認（第41回から）：星野1955の館内ローソンの営業時間（kids zh/zh-tw の「24時間」）
+
+---
+
 ## 2026-08-01（臨時・生活ガイド掲載施設の実在確認）
 
 通常のローテーションとは別に、**life-guide 全23記事に固有名で登場する施設・店舗の「実在するか」**だけを対象にした特別監査。記事本文をタグ除去して全件抽出→公式一次情報で照合。

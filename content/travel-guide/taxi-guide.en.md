@@ -270,7 +270,7 @@ Urayasu City's official website publishes a list of welfare taxi operators, incl
 
 | Operator | Location | Phone | Wheelchair | Stretcher |
 |---|---|---|:---:|:---:|
-| <a href="http://kaigotaxi-rakuraku.com/" target="_blank" rel="noopener">Rakuraku Kaigo Taxi</a> | Urayasu-shi Tomigaoka | 090-8687-2843 | ○ | ○ |
+| Rakuraku Kaigo Taxi | Urayasu-shi Tomigaoka | 090-8687-2843 | ○ | ○ |
 | <a href="https://marinaze.com/" target="_blank" rel="noopener">Marinaze Kaigo Taxi</a> | Urayasu-shi Nekozane | 090-2625-0119 | ○ | ○ |
 | Daigo Care Taxi | Urayasu-shi Nekozane | 090-1664-0557 | ○ | — |
 | <a href="https://www.respaitcare.com/" target="_blank" rel="noopener">Goodo Kaisha Respite</a> | Urayasu-shi Kitaei | 047-727-4479 | ○ | ○ |

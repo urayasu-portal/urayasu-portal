@@ -12,7 +12,7 @@ badge: "休息日"
 checkDate: "2026年7月"
 sources:
   - name: "浦安市官方網站 – 交通公園"
-    url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/1005633.html"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/kotsu/index.html"
   - name: "浦安市官方網站 – 乘物廣場"
     url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/kotsu/1005852.html"
 tags:

@@ -2,7 +2,7 @@
 title: "Tokyo DisneySea Hotel MiraCosta | The Only Hotel Located Inside TDS"
 date: 2026-06-17T10:00:00+09:00
 factChecked: "2026-09-30"
-lastmod: 2026-10-04
+lastmod: 2026-12-17
 description: "Local review of Tokyo DisneySea Hotel MiraCosta. The only hotel physically inside Tokyo DisneySea, with harbor-view rooms, Happy Entry early admission, and Spa & Pool Terme Venezia. The most exclusive Disney Hotel experience — and what to be aware of."
 tags:
   - Hotel
@@ -88,7 +88,7 @@ Hotel guests may enter the park 5–15 minutes before general admission (it vari
 "Oceano" on the 1F: Japanese and Western buffet (6:30–10:00), 286 seats. Breakfast overlooking the harbor offers a truly immersive atmosphere. "Silk Road Garden" is also available.
 
 **Spa & Pool "Terme Venezia"**
-In lieu of a large public bath, this paid spa and pool for hotel guests offers a warm-water pool and spa. The pricing is a little complex, so please check the details on the [official facilities page](https://www.tokyodisneyresort.jp/en/hotel/dhm/facility.html). Note that **Terme Venezia will be closed for renovation from Wed, Nov 4, 2026 to Fri, Feb 19, 2027** (the poolside bar "Hippocampi" is closed for the same period).
+In lieu of a large public bath, this paid spa and pool for hotel guests offers a warm-water pool and spa. The pricing is a little complex, so please check the details on the [official facilities page](https://www.tokyodisneyresort.jp/en/hotel/dhm/facility.html). Note that **Terme Venezia is closed for renovation from Wed, Nov 4, 2026 to Fri, Feb 19, 2027** (the poolside bar "Hippocampi" is closed for the same period).
 
 **Coin Laundry**
 No coin laundry available. Paid laundry service is available.

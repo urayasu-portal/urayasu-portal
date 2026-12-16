@@ -267,7 +267,7 @@ UD（通用設計）計程車是為輪椅使用者、長者和嬰兒車使用者
 
 | 營運商 | 地址 | 電話 | 輪椅 | 擔架 |
 |---|---|---|:---:|:---:|
-| <a href="http://kaigotaxi-rakuraku.com/" target="_blank" rel="noopener">輕鬆照護計程車</a> | 浦安市富岡 | 090-8687-2843 | ○ | ○ |
+| 輕鬆照護計程車 | 浦安市富岡 | 090-8687-2843 | ○ | ○ |
 | <a href="https://marinaze.com/" target="_blank" rel="noopener">Marinaze照護計程車</a> | 浦安市貓實 | 090-2625-0119 | ○ | ○ |
 | 醍醐照護計程車 | 浦安市貓實 | 090-1664-0557 | ○ | — |
 | <a href="https://www.respaitcare.com/" target="_blank" rel="noopener">喘息照護有限公司</a> | 浦安市北榮 | 047-727-4479 | ○ | ○ |

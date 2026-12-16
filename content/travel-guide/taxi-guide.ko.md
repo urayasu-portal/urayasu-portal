@@ -267,7 +267,7 @@ UD(유니버설 디자인) 택시는 휠체어 이용자, 고령자, 유모차 �
 
 | 운영사 | 주소 | 전화 | 휠체어 | 들것 |
 |---|---|---|:---:|:---:|
-| <a href="http://kaigotaxi-rakuraku.com/" target="_blank" rel="noopener">라쿠라쿠 케어 택시</a> | 우라야스시 도미오카 | 090-8687-2843 | ○ | ○ |
+| 라쿠라쿠 케어 택시 | 우라야스시 도미오카 | 090-8687-2843 | ○ | ○ |
 | <a href="https://marinaze.com/" target="_blank" rel="noopener">Marinaze 케어 택시</a> | 우라야스시 네코자네 | 090-2625-0119 | ○ | ○ |
 | 다이고 케어 택시 | 우라야스시 네코자네 | 090-1664-0557 | ○ | — |
 | <a href="https://www.respaitcare.com/" target="_blank" rel="noopener">레스파이트 케어</a> | 우라야스시 기타자카에 | 047-727-4479 | ○ | ○ |

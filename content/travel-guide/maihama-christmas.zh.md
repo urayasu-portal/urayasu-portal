@@ -384,7 +384,7 @@ faq:
 - [东京湾舞滨格兰日航酒店 圣诞下午茶（大仓日航酒店管理公司新闻稿，日文）](https://prtimes.jp/main/html/rd/p/000004412.000002213.html)
 - [东京湾大仓酒店 圣诞餐厅（日文）](https://www.okuratokyobay.net/lp/christmas/restaurant/)
 - [东京湾东方酒店 圣诞蛋糕（日文）](https://www.oriental-hotel.co.jp/news/detail.php?id=664)
-- [Pure White Christmas Concert 17（浦安财团，日文）](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006233.html)
+- Pure White Christmas Concert 17（浦安财团，日文）
 - [新浦安站前灯饰（浦安市，日文）](https://www.city.urayasu.lg.jp/events/shogai/shogai/1049155.html)
 
 {{< map q="イクスピアリ 千葉県浦安市舞浜1-4" >}}

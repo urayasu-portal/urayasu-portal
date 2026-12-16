@@ -220,7 +220,7 @@ TDR公式スペースにはオールジェンダー・バリアフリー対応�
 ## 公式情報・参考リンク
 
 - [「ディズニー・ハロウィーン」での仮装（東京ディズニーリゾート公式）](https://www.tokyodisneyresort.jp/dream/event/costumes2026.html)
-- [オリエンタルホテル 東京ベイ「パンプキンゲート」](https://www.oriental-hotels.com/news/2140/)
+- オリエンタルホテル 東京ベイ「パンプキンゲート」
 - <a href="https://www.jalan.net/yad312544/topics/" data-nodal>オリエンタルホテル東京ベイ 宿泊施設からのお知らせ（じゃらん）</a>
 
 {{< map q="イクスピアリ 千葉県浦安市舞浜1-4" >}}

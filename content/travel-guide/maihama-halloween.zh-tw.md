@@ -527,13 +527,13 @@ faq:
   <li><a href="https://www.tokyodisneyresort.jp/tdr/resortline/ticket.html" target="_blank" rel="noopener">迪士尼度假區線 車票說明（同官方）</a></li>
   <li><a href="https://www.officialhotel.jp/plan2" target="_blank" rel="noopener">東京迪士尼度假區官方飯店 住宿方案</a></li>
   <li><a href="https://my-spa.jp/event/halloween-costume-plan2026/" target="_blank" rel="noopener">SPA &amp; HOTEL 舞濱Eurasia「萬聖節換裝方案2026」</a></li>
-  <li><a href="https://www.viewhotels.co.jp/maihama/news/2026/maihama_halloween_stories.html" target="_blank" rel="noopener">舞濱view hotel by HULIC「Maihama Halloween Stories」</a></li>
+  <li>舞濱view hotel by HULIC「Maihama Halloween Stories」</li>
   <li><a href="https://www.okuratokyobay.net/restaurant/fair/" target="_blank" rel="noopener">東京灣大倉飯店 餐廳活動一覽</a></li>
   <li><a href="https://tokyobay.hiltonjapan.co.jp/restaurants/lp/sweetsbuffet-halloween" target="_blank" rel="noopener">東京灣希爾頓飯店「Gothic Palace」</a></li>
-  <li><a href="https://www.maihamahotel-firstresort.jp/stay-plan/halloween-spooky-night-plan-2026/" target="_blank" rel="noopener">東京灣舞濱飯店First Resort 萬聖節住宿方案</a></li>
+  <li>東京灣舞濱飯店First Resort 萬聖節住宿方案</li>
   <li><a href="https://hoshinoresorts.com/ja/hotels/1955tokyobay/sp/halloween1955/" target="_blank" rel="noopener">1955 東京灣 by 星野集團「OLDIES HALLOWEEN NIGHT」</a></li>
   <li><a href="https://prtimes.jp/main/html/rd/p/000000288.000015667.html" target="_blank" rel="noopener">東京灣喜來登大飯店「Halloween Sweets &amp; Bakery」（日文）</a></li>
-  <li><a href="https://www.oriental-hotels.com/news/2140/" target="_blank" rel="noopener">東京灣東方飯店「Pumpkin Gate」（日文）</a></li>
+  <li>東京灣東方飯店「Pumpkin Gate」（日文）</li>
   <li><a href="https://www.jalan.net/yad312544/topics/" target="_blank" rel="noopener" data-nodal>東京灣東方飯店 Jalan住宿設施公告（日文）</a></li>
 </ul>
 

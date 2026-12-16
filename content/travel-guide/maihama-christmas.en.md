@@ -389,7 +389,7 @@ Yes. For Christmas, six Official Hotels including Hilton Tokyo Bay are included.
 - [Grand Nikko Tokyo Bay Maihama Christmas afternoon tea, Okura Nikko Hotel Management press release (Japanese)](https://prtimes.jp/main/html/rd/p/000004412.000002213.html)
 - [Hotel Okura Tokyo Bay Christmas restaurants (Japanese)](https://www.okuratokyobay.net/lp/christmas/restaurant/)
 - [Oriental Hotel Tokyo Bay Christmas cakes (Japanese)](https://www.oriental-hotel.co.jp/news/detail.php?id=664)
-- [Pure White Christmas Concert 17 (Urayasu Foundation, Japanese)](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006233.html)
+- Pure White Christmas Concert 17 (Urayasu Foundation, Japanese)
 - [Shin-Urayasu Station illumination (Urayasu City, Japanese)](https://www.city.urayasu.lg.jp/events/shogai/shogai/1049155.html)
 
 {{< map q="イクスピアリ 千葉県浦安市舞浜1-4" >}}

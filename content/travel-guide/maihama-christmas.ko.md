@@ -384,7 +384,7 @@ faq:
 - [그랜드 니코 도쿄 베이 마이하마 크리스마스 애프터눈 티(오쿠라 니코 호텔 매니지먼트 보도자료, 일본어)](https://prtimes.jp/main/html/rd/p/000004412.000002213.html)
 - [호텔 오쿠라 도쿄 베이 크리스마스 레스토랑(일본어)](https://www.okuratokyobay.net/lp/christmas/restaurant/)
 - [오리엔탈 호텔 도쿄 베이 크리스마스 케이크(일본어)](https://www.oriental-hotel.co.jp/news/detail.php?id=664)
-- [퓨어 화이트 크리스마스 콘서트 17(우라야스 재단, 일본어)](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006233.html)
+- 퓨어 화이트 크리스마스 콘서트 17(우라야스 재단, 일본어)
 - [신우라야스역 앞 일루미네이션(우라야스시, 일본어)](https://www.city.urayasu.lg.jp/events/shogai/shogai/1049155.html)
 
 {{< map q="イクスピアリ 千葉県浦安市舞浜1-4" >}}

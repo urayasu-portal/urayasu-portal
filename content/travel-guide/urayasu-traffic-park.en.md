@@ -10,7 +10,7 @@ hideEventBox: true
 checkDate: "July 2026"
 sources:
   - name: "Urayasu City Official Website – Traffic Park"
-    url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/1005633.html"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/kotsu/index.html"
   - name: "Urayasu City Official Website – Vehicle Plaza"
     url: "https://www.city.urayasu.lg.jp/shisetsu/kouen/kotsu/1005852.html"
 tags: ["rest-day", "with-kids", "free", "shin-urayasu"]

@@ -389,7 +389,7 @@ faq:
 - [東京灣舞濱格蘭日航飯店 聖誕下午茶（大倉日航飯店管理公司新聞稿，日文）](https://prtimes.jp/main/html/rd/p/000004412.000002213.html)
 - [東京灣大倉飯店 聖誕餐廳（日文）](https://www.okuratokyobay.net/lp/christmas/restaurant/)
 - [東京灣東方飯店 聖誕蛋糕（日文）](https://www.oriental-hotel.co.jp/news/detail.php?id=664)
-- [Pure White Christmas Concert 17（浦安財團，日文）](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006233.html)
+- Pure White Christmas Concert 17（浦安財團，日文）
 - [新浦安站前燈飾（浦安市，日文）](https://www.city.urayasu.lg.jp/events/shogai/shogai/1049155.html)
 
 {{< map q="イクスピアリ 千葉県浦安市舞浜1-4" >}}

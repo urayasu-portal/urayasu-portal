@@ -300,7 +300,7 @@ UDタクシーは車いす利用者・高齢者・ベビーカー利用者にも
 
 | 事業者 | 所在地 | 電話番号 | 車いす | ストレッチャー |
 |---|---|---|:---:|:---:|
-| <a href="http://kaigotaxi-rakuraku.com/" target="_blank" rel="noopener">らくらく介護タクシー</a> | 浦安市富岡 | 090-8687-2843 | ○ | ○ |
+| らくらく介護タクシー | 浦安市富岡 | 090-8687-2843 | ○ | ○ |
 | <a href="https://marinaze.com/" target="_blank" rel="noopener">マリナーゼ介護タクシー</a> | 浦安市猫実 | 090-2625-0119 | ○ | ○ |
 | ダイゴケアタクシー | 浦安市猫実 | 090-1664-0557 | ○ | — |
 | <a href="https://www.respaitcare.com/" target="_blank" rel="noopener">合同会社レスパイト</a> | 浦安市北栄 | 047-727-4479 | ○ | ○ |

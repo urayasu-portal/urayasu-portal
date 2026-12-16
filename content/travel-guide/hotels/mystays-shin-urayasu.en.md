@@ -2,7 +2,7 @@
 title: "MyStays Hotel Shin-Urayasu Conference Center | 24-Hour Coin Laundry ¥200, Conference Center, Budget Price in Shin-Urayasu"
 date: 2026-06-17T10:00:00+09:00
 factChecked: "2026-10-02"
-lastmod: 2026-10-02
+lastmod: 2026-12-17
 description: "Local review of MyStays Hotel Shin-Urayasu Conference Center. 175 rooms. 24-hour coin laundry (just ¥200 wash/dry cycle — cheapest in the area). Conference center on site. Evening-only TDR shuttle (3 departures approx. 21:00–22:00, shared with MyStays properties). No in-house convenience store. Price range ¥7,500+."
 tags:
   - Hotel
@@ -48,10 +48,10 @@ MyStays Hotel Shin-Urayasu Conference Center is a 175-room business hotel in the
 ## Access
 
 ### To Tokyo Disneyland
-Free shuttle has only ~3 evening departures; for the outbound trip, Tokyo Baycity Bus or taxi is practical.
+Free shuttle has only ~3 evening departures; for the outbound trip, a Keiseibus Chiba West local bus or a taxi is practical.
 
 ### To Tokyo DisneySea
-Free shuttle has only ~3 evening departures; for the outbound trip, Tokyo Baycity Bus or taxi is practical.
+Free shuttle has only ~3 evening departures; for the outbound trip, a Keiseibus Chiba West local bus or a taxi is practical.
 
 ### To JR Station
 About 10–15 min on foot from Shin-Urayasu Station. Local bus also available (confirm stop from official website).

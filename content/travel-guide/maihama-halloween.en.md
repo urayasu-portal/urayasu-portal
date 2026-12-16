@@ -527,13 +527,13 @@ The costume-changing services, hotel packages and seasonal menus listed below we
   <li><a href="https://www.tokyodisneyresort.jp/tdr/resortline/ticket.html" target="_blank" rel="noopener">Disney Resort Line tickets (official)</a></li>
   <li><a href="https://www.officialhotel.jp/plan2" target="_blank" rel="noopener">Tokyo Disney Resort Official Hotels stay plans</a></li>
   <li><a href="https://my-spa.jp/event/halloween-costume-plan2026/" target="_blank" rel="noopener">SPA &amp; HOTEL Maihama Eurasia Halloween Costume-Change Plan 2026</a></li>
-  <li><a href="https://www.viewhotels.co.jp/maihama/news/2026/maihama_halloween_stories.html" target="_blank" rel="noopener">Maihama View Hotel by HULIC "Maihama Halloween Stories"</a></li>
+  <li>Maihama View Hotel by HULIC "Maihama Halloween Stories"</li>
   <li><a href="https://www.okuratokyobay.net/restaurant/fair/" target="_blank" rel="noopener">Hotel Okura Tokyo Bay restaurant fairs</a></li>
   <li><a href="https://tokyobay.hiltonjapan.co.jp/restaurants/lp/sweetsbuffet-halloween" target="_blank" rel="noopener">Hilton Tokyo Bay "Gothic Palace"</a></li>
-  <li><a href="https://www.maihamahotel-firstresort.jp/stay-plan/halloween-spooky-night-plan-2026/" target="_blank" rel="noopener">Tokyo Bay Maihama Hotel First Resort Halloween stay plan</a></li>
+  <li>Tokyo Bay Maihama Hotel First Resort Halloween stay plan</li>
   <li><a href="https://hoshinoresorts.com/ja/hotels/1955tokyobay/sp/halloween1955/" target="_blank" rel="noopener">1955 Tokyo Bay by Hoshino Resorts "OLDIES HALLOWEEN NIGHT"</a></li>
   <li><a href="https://prtimes.jp/main/html/rd/p/000000288.000015667.html" target="_blank" rel="noopener">Sheraton Grande Tokyo Bay Hotel "Halloween Sweets &amp; Bakery" (Japanese)</a></li>
-  <li><a href="https://www.oriental-hotels.com/news/2140/" target="_blank" rel="noopener">Oriental Hotel Tokyo Bay "Pumpkin Gate" (Japanese)</a></li>
+  <li>Oriental Hotel Tokyo Bay "Pumpkin Gate" (Japanese)</li>
   <li><a href="https://www.jalan.net/yad312544/topics/" target="_blank" rel="noopener" data-nodal>Oriental Hotel Tokyo Bay notices on Jalan (Japanese)</a></li>
 </ul>
 

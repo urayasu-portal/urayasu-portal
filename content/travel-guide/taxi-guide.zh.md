@@ -267,7 +267,7 @@ UD（通用设计）出租车是为轮椅使用者、老年人和婴儿车使用
 
 | 运营商 | 地址 | 电话 | 轮椅 | 担架 |
 |---|---|---|:---:|:---:|
-| <a href="http://kaigotaxi-rakuraku.com/" target="_blank" rel="noopener">轻松护理出租车</a> | 浦安市富冈 | 090-8687-2843 | ○ | ○ |
+| 轻松护理出租车 | 浦安市富冈 | 090-8687-2843 | ○ | ○ |
 | <a href="https://marinaze.com/" target="_blank" rel="noopener">Marinaze护理出租车</a> | 浦安市猫実 | 090-2625-0119 | ○ | ○ |
 | 醍醐护理出租车 | 浦安市猫実 | 090-1664-0557 | ○ | — |
 | <a href="https://www.respaitcare.com/" target="_blank" rel="noopener">喘息护理有限公司</a> | 浦安市北栄 | 047-727-4479 | ○ | ○ |
