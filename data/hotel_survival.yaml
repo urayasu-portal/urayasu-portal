@@ -2225,19 +2225,19 @@ hotels:
         url: "https://www.kusuri-no-fukutaro.co.jp/"
       - role: "supermarket"
         in_building: false
-        name: "西友浦安店"
-        name_en: "Seiyu (near BAYHOTEL Urayasu)"
-        hours: "24時間（食品1-2F。6F専門店は時間変動）"
-        hours_en: "24h（Food1-2F。6Fspecialty shops hours vary）"
-        hours_zh: "24小时（食品1-2F。6F专门店 时间变动）"
-        hours_ko: "24시간（식품1-2F。6F전문점 시간 변동）"
-        hours_zhtw: "24小時（食品1-2F。6F專門店 時間變動）"
+        name: "トライアル西友浦安店"
+        name_en: "Trial Seiyu Urayasu"
+        hours: "24時間"
+        hours_en: "24h"
+        hours_zh: "24小时"
+        hours_ko: "24시간"
+        hours_zhtw: "24小時"
         is_24h: true
         walk_min: 2
         lat: 35.6657368
         lng: 139.8944772
         address: "千葉県浦安市北栄1-14-1"
-        url: "https://www.seiyu.co.jp/shop/%E8%A5%BF%E5%8F%8B%E6%B5%A6%E5%AE%89%E5%BA%97/"
+        url: "https://www.trial-net.co.jp/shops/819/"
       - role: "laundry"
         in_building: false
         name: "wash+ 北栄2丁目店"
@@ -2303,19 +2303,19 @@ hotels:
         url: "https://www.kusuri-no-fukutaro.co.jp/"
       - role: "supermarket"
         in_building: false
-        name: "西友浦安店"
-        name_en: "Seiyu (near BAYHOTEL Urayasu)"
-        hours: "24時間（食品1-2F。6F専門店は時間変動）"
-        hours_en: "24h（Food1-2F。6Fspecialty shops hours vary）"
-        hours_zh: "24小时（食品1-2F。6F专门店 时间变动）"
-        hours_ko: "24시간（식품1-2F。6F전문점 시간 변동）"
-        hours_zhtw: "24小時（食品1-2F。6F專門店 時間變動）"
+        name: "トライアル西友浦安店"
+        name_en: "Trial Seiyu Urayasu"
+        hours: "24時間"
+        hours_en: "24h"
+        hours_zh: "24小时"
+        hours_ko: "24시간"
+        hours_zhtw: "24小時"
         is_24h: true
         walk_min: 1
         lat: 35.6657368
         lng: 139.8944772
         address: "千葉県浦安市北栄1-14-1"
-        url: "https://www.seiyu.co.jp/shop/%E8%A5%BF%E5%8F%8B%E6%B5%A6%E5%AE%89%E5%BA%97/"
+        url: "https://www.trial-net.co.jp/shops/819/"
       - role: "laundry"
         in_building: false
         name: "wash+ 北栄2丁目店"

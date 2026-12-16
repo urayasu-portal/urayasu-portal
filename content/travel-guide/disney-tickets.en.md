@@ -1,7 +1,7 @@
 ---
 title: "How to Buy Tokyo Disneyland & DisneySea Tickets | Prices, Sold-Out Days & Where to Buy"
 date: 2026-07-06T10:00:00+09:00
-lastmod: 2026-10-20
+lastmod: 2026-12-17
 factChecked: "2026-08-29"
 slug: "disney-tickets"
 badge: "Tickets"
@@ -19,7 +19,7 @@ faq:
   - q: "Where should I buy Tokyo Disneyland or DisneySea tickets?"
     a: "The official Tokyo Disney Resort website and app sell tickets at list price. Travel booking sites such as Trip.com may also sell date-specified e-tickets, with support in your language and alternative payment methods — an option if your overseas credit card is rejected on the official site. Terms and availability vary by seller, so check the product page before you buy. Avoid unofficial resale — tickets are date- and person-controlled."
   - q: "Do Tokyo Disney tickets sell out?"
-    a: "Yes. Weekends, Japanese school holidays, Halloween and the Christmas season regularly sell out in advance. Tickets go on sale about two months ahead; buy as soon as your dates are fixed. If online tickets are sold out, guests on eligible hotel plans (Disney, Official, Partner and Good Neighbor hotels) may still be able to buy tickets at the hotel."
+    a: "Yes. Weekends, Japanese school holidays, Halloween and the Christmas season regularly sell out in advance. Tickets go on sale about two months ahead; buy as soon as your dates are fixed. If tickets sell out online, hotel sales may still be available depending on the hotel category, advance requests and your booking."
   - q: "Do I have to choose between Disneyland and DisneySea in advance?"
     a: "Yes. One-day tickets are park-specific: you choose Tokyo Disneyland or Tokyo DisneySea when you buy, for a specific date. There is no park-hopping on a standard 1-day ticket, so decide your park first."
 ---
@@ -83,7 +83,11 @@ Trip.com covers both parks with instant e-ticket delivery. According to the offi
 <img src="/images/travel-guide/disney-tickets-hotel-desk.jpg" alt="A family at a hotel front desk being shown park ticket options by a staff member." loading="lazy" style="width:100%;display:block;border-radius:8px">
 </figure>
 
-Guests staying at **Disney Hotels, Official Hotels, Partner Hotels or Good Neighbor Hotels on eligible ticket-included or ticket-purchase plans can buy park tickets at the hotel even on days when online sales are sold out.** On peak dates this is the single most reliable route — and one more reason hotel choice matters. Details in our [hotel categories guide](/en/travel-guide/hotels/types/).
+Even when the official website sells out, you may be able to buy tickets at your hotel. The rules depend on the [hotel category](/en/travel-guide/hotels/types/).
+
+- **Disney Hotels** sell tickets to their guests.
+- **Official Hotels** require guests to request tickets from the hotel in advance.
+- **Partner Hotels and Good Neighbor Hotels** require a booking that includes tickets or the right to purchase them.
 
 ### 4. Same-day at the park — the last resort
 
@@ -109,7 +113,7 @@ When capacity allows, same-day tickets exist, but on the exact days you'd want t
 <img src="/images/travel-guide/disney-tickets-entry-gate.jpg" alt="A guest holding a smartphone QR code to the scanner at a park entrance turnstile, with family waiting behind." loading="lazy" style="width:100%;display:block;border-radius:8px">
 </figure>
 
-**Disney Premier Access (DPA)** is a paid per-attraction time slot (roughly ¥1,500–2,500 per ride per person, as of our research) bought **in the official app on the day, inside the park**. Popular attractions' DPA slots can sell out in the morning. Free passes for some attractions and shows have also existed depending on the season — check the app on the day.
+**Disney Premier Access (DPA)** lets you reserve a time slot for an attraction. As of December 2026, it costs ¥1,000–2,500 per person per ride. Buy it **in the official app on the day, inside the park**. Popular attractions' DPA slots can sell out in the morning. Free passes for some attractions and shows have also existed depending on the season — check the app on the day.
 
 Practical notes for overseas visitors:
 
@@ -124,7 +128,7 @@ Practical notes for overseas visitors:
 1. **Fix your dates → buy tickets immediately** (about two months out), park-specified.
 2. **Official site first**; if your card is rejected, a **booking site such as Trip.com** is another option (check each seller's terms).
 3. Traveling on a peak date that's already sold out? **An eligible hotel ticket plan** may still get you in — check [hotel categories](/en/travel-guide/hotels/types/) and plans.
-4. On the day: official app for DPA, and arrive early. Staying at a [Disney Hotel](/en/travel-guide/hotels/happy-entry/) buys you 15 extra minutes.
+4. On the day: official app for DPA, and arrive early. With [Happy Entry](/en/travel-guide/hotels/happy-entry/), eligible guests enter 15 minutes early at Disneyland or 5–15 minutes early at DisneySea.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Disney Ambassador Hotel | Chef Mickey Character Dining, Close to Ikspiari — A Hollywood-Themed Disney Hotel"
 date: 2026-06-17T10:00:00+09:00
 factChecked: "2026-09-30"
-lastmod: 2026-09-30
+lastmod: 2026-12-17
 description: "Local review of Disney Ambassador Hotel. Exclusive character dining 'Chef Mickey' (Mickey Mouse at breakfast), proximity to Ikspiari, family rooms for up to 5 adults, and Happy Entry early admission. A 1930s Hollywood Art Deco Disney Hotel — with honest notes on what to expect."
 tags:
   - Hotel
@@ -76,7 +76,7 @@ From Maihama Station, about 15 minutes to Tokyo Station on the JR Keiyo Line.
 {{< hotel-survival >}}
 
 **Character Dining "Chef Mickey" (the defining attraction)**
-Mickey Mouse and friends appear at this breakfast buffet (6:30–10:00). Hotel guests have priority seating. Character appearances vary by time period — confirm the schedule on the official website. (July–September 2026: Stitch scheduled to appear.)
+The breakfast buffet runs from 7:30 to 10:00 a.m. Only Disney Ambassador Hotel guests can attend, and breakfast is unavailable on check-in day. Character appearances vary by season.
 
 **Guest Rooms**
 Art Deco 1930s Hollywood interiors across 503 rooms. Standard, character, connecting, and suite options. Family rooms (97 m²) accommodate 5–6 adults and up to 4 children sharing.

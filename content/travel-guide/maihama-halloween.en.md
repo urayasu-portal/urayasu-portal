@@ -1,7 +1,7 @@
 ---
 title: "Halloween in Urayasu & Maihama 2026 | Costume Rules, Where to Change, Hotel Events & Sweets"
 date: 2026-08-30T06:00:00+09:00
-lastmod: 2026-11-28
+lastmod: 2026-12-17
 factChecked: "2026-09-25"
 slug: "maihama-halloween"
 badge: "Halloween"
@@ -227,7 +227,7 @@ The costume-changing services, hotel packages and seasonal menus listed below we
 
 <p>The hotel additionally sells a <strong>limited-availability room plan with check-in from 7:00 a.m. and check-out at noon the following day</strong> (room only), designed for guests who want to get ready at the hotel before heading to the parks. The booking site only lets you select an estimated check-in time from 10:00 onwards, but the hotel states that arrival from 7:00 is in fact available.</p>
 
-<p>A guest participation event is also planned, though no details had been announced as of September 8, 2026. See our <a href="/en/travel-guide/hotels/comfort-suites-tokyo-bay/">Comfort Suites Tokyo Bay hotel guide</a> for more.</p>
+<p>See our <a href="/en/travel-guide/hotels/comfort-suites-tokyo-bay/">Comfort Suites Tokyo Bay hotel guide</a>.</p>
 
 <h3>Costume rules worth knowing before you go</h3>
 

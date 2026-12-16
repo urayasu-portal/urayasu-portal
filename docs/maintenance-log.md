@@ -1908,6 +1908,50 @@ factChecked を 2026-12-17 に更新：budget（5言語）・bayhotel-urayasu（
 
 ---
 
+## 2026-12-17（第47回・シェフ・ミッキーの朝食、早期入園、チケット、浦安駅前の店舗）
+
+基準は第46回 ce253e08。公開固定記事471件（下書き pre-trip-checklist.md を除外）。ユーザー承認済みの6項目を修正。
+
+| 機械スキャン | 結果 |
+|---|---|
+| 期日超過 | アンバサダーのスティッチ出演予定が外国語4版に残存。ハロウィン英語・繁体字は終了案内付き。変なホテルは変更済みの記述、当代島は2028年、葛西は確認時点、スポーツは発表日 |
+| 施設 | 238施設、要対応0 |
+| 内部リンク | hugo --minify 終了0。14,876パス、6,254種類、404なし。area-posts の urlize は潜在課題 |
+| 本文の日付 | 0。comfort-suites 韓国語の1件は誤検出 |
+| ローテーション | 90日・180日基準で99件（料金・時刻等の語句で分類）。未設定0。8/24が2、8/29が17、9/1が72、以降8 |
+| 駐車料金 | 225ファイル、不一致0、許可リスト26 |
+| 外部 | 抽出した534 URLは全てcurl終了6。実行環境のDNS制限で一括判定不可。リンクの削除なし |
+
+### 照合した記事と訂正結果
+
+ローテーション10件は where-to-stay（簡体・繁体）、disney-tickets（5言語）、happy-entry（英・韓・繁体）。共通情報は他言語も確認。東京駅日本橋口から浦安市内ホテルへの佐川当日便は13時まで、チケット販売は原則2カ月前で一致。
+
+| 対象 | 結果・対応 |
+|---|---|
+| where-to-stay 2版のFAQ、disney-tickets 5版のまとめ | 一律15分をランド15分、シー5〜15分に訂正。一般入園開始が基準 |
+| disney-tickets | アトラクションDPAは12月時点1,000〜2,500円。ホテル購入条件を区分別に整理 |
+| happy-entry・travel_facts | チェックイン日を除く滞在日とチェックアウト日。公式は2027年4月まで公表。ランド1/12の一部宿泊者のみ対象外、シーなし。共通表示25ファイルを更新。利用日は5言語のガイドに追記 |
+| ambassador-hotel・ホテルCSV | 朝食7:30〜10:00、当該ホテル宿泊者限定、チェックイン日除外。7/1〜9/14限定の出演予告削除 |
+| facility-database | トライアル西友浦安店 24時間・047-354-2611、ノジマ トライアル西友浦安店 3階・通常10〜20時 |
+| maihama-halloween | 英・繁体の参加企画の予告を削除。ホテルガイドへのリンクは維持 |
+
+根拠：[早期入園](https://www.tokyodisneyresort.jp/hotel/topics/info/happy_entry.html)、[朝食](https://www.tokyodisneyresort.jp/hotel/dah/restaurant/chef.html)、[DPA](https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess)、[提携ホテル](https://www.tokyodisneyresort.jp/hotel/hotel_privilege.html)、[佐川](https://www.sagawa-exp.co.jp/hands-freetravel/servicecenter/tokyo_station.html)、[トライアル](https://www.trial-net.co.jp/shops/819/)、[ノジマ](https://www.nojima.co.jp/shop/chiba/seiyuurayasu/)
+
+### 更新件数と検証
+
+- 記事全体の照合には至っていないため、factChecked 更新0件。本文またはFAQを修正した19ファイルは lastmod のみを2026-12-17に更新。初回公開日を維持。ニュース変更なし。
+- ホテルCSV 1行と施設台帳2行を更新。両CSVのUTF-8 BOM・CRLFを確認。build-hotels、build-hotels-map、build-hotel-survival は全て終了0。生成物は hotel_survival.yaml の2ホテル分のみ変更。
+- hugo --minify 終了0。生成HTMLで朝食・チケット・早期入園・FAQ・季節予告を確認。対象外日25ページに2027年4月と1月12日が反映。ホテル醍醐とBAYHOTELの計10ページで新URLと旧URLの消失を確認。再検査は内部リンク6,254種類・404なし、施設238件・要対応なし。
+
+### 持ち越し
+
+- 次回は where-to-stay（簡体・繁体）から未照合部分を優先し、8/29付の残りへ。
+- 外部URLの一括再検査。ハイアットはブラウザでもタイムアウト。築地本願寺は限定公開を確認。オズモール第2報が表示され、予約導線は戻さない。
+- セリア改装後の名称・営業時間、星野1955のローソン単独の24時間営業、早期入園記事の宿泊価格目安は要確認。
+- ハッピーエントリーは次に2027年5月以降を確認。
+
+---
+
 ## 2026-08-01（臨時・生活ガイド掲載施設の実在確認）
 
 通常のローテーションとは別に、**life-guide 全23記事に固有名で登場する施設・店舗の「実在するか」**だけを対象にした特別監査。記事本文をタグ除去して全件抽出→公式一次情報で照合。

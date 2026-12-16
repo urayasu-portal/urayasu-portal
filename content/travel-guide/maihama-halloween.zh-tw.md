@@ -1,7 +1,7 @@
 ---
 title: "2026浦安·舞濱萬聖節攻略｜變裝期間·換裝地點·飯店企劃與限定甜點"
 date: 2026-08-30T06:00:00+09:00
-lastmod: 2026-11-28
+lastmod: 2026-12-17
 factChecked: "2026-09-25"
 slug: "maihama-halloween"
 badge: "萬聖節"
@@ -227,7 +227,7 @@ faq:
 
 <p>此外還販售<strong>早上7點可入住、隔天12點退房的限量房間方案</strong>（純住宿）。這是設想在飯店整理好裝扮後再前往樂園的內容。訂房網站上雖然只能選擇10:00以後的預定入住時間，但官方明確說明實際上7:00起即可利用。</p>
 
-<p>另有住宿者可參加的企劃，但截至2026年9月8日尚未公布詳情。詳情亦可參閱<a href="/zh-tw/travel-guide/hotels/comfort-suites-tokyo-bay/">Comfort Suites東京灣住宿指南</a>。</p>
+<p>另請參閱<a href="/zh-tw/travel-guide/hotels/comfort-suites-tokyo-bay/">Comfort Suites東京灣住宿指南</a>。</p>
 
 <h3>變裝規則的重點</h3>
 
