@@ -1,7 +1,7 @@
 ---
 title: "浦安市の子ども向け屋内・公共の遊び場まとめ｜雨の日・暑い日にも使える親子のおでかけガイド"
 date: 2026-06-07T10:00:00+09:00
-lastmod: 2026-09-01
+lastmod: 2026-12-17T21:28:00+09:00
 factChecked: "2026-09-01"
 categories:
   - "子育て・教育"
@@ -13,8 +13,8 @@ tags:
   - 雨の日
   - キッズスポーツ
 summary: true
-description: "浦安市内の子ども向け屋内・公共の遊び場を、施設タイプ・年齢別・エリア別に整理。児童センターや子育て支援センターなど、無料で使える施設を比較しながら探せます。"
-checkDate: "2026年6月"
+description: "浦安市内の児童センターやつどいの広場など、親子で遊べる屋内施設を年齢とエリア別に紹介します。北栄の浦安駅前こども・青少年プラザは浦安駅から徒歩3分。未就学児と保護者は9時から13時、小学生は14時から17時に利用できます。"
+checkDate: "2026-12"
 sources:
   - name: "浦安市公式サイト 子育て・青少年施設"
     url: "https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/index.html"
@@ -22,6 +22,10 @@ sources:
     url: "https://www.city.urayasu.lg.jp/kodomo/kosodate/ikuji/1000812.html"
   - name: "浦安市公式サイト キッズスポーツルーム"
     url: "https://www.city.urayasu.lg.jp/shisetsu/sports/etc/1025717.html"
+  - name: "浦安駅付近の子育て支援施設について"
+    url: "https://www.city.urayasu.lg.jp/shisei/kocho/iken/hoikuen/1049338.html"
+  - name: "浦安駅前こども・青少年プラザ"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1049564.html"
 faq:
   - q: "浦安市の児童センターは何歳まで利用できますか？"
     a: "18歳未満（高校生年代まで）が利用できます。未就学のお子さんは保護者の付き添いが必要です。市内には東野児童センターと高洲児童センターの2館があります。"
@@ -76,9 +80,9 @@ aliases:
 <p>浦安市内を3エリアに分けて主な施設を整理しました。東京メトロ東西線で行きやすい葛西・行徳の周辺施設は<a href="#around">ページ下部</a>でご紹介します。</p>
 
 <div class="lg-art-cards">
-  <div class="lg-art-card"><div class="lg-art-card-title">浦安駅周辺（元町）</div><p class="lg-art-card-desc">猫実・堀江・当代島・北栄・弁天</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>浦安市子育て支援センター（猫実）</li><li>堀江つどいの広場（堀江）</li><li>浦安駅前・弁天・愛和元町の地域子育て支援センター</li></ul></div>
+  <div class="lg-art-card"><div class="lg-art-card-title">浦安駅周辺（元町）</div><p class="lg-art-card-desc">猫実・堀江・当代島・北栄・弁天</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>浦安駅前こども・青少年プラザ（北栄）</li><li>浦安市子育て支援センター（猫実）</li><li>堀江つどいの広場（堀江）</li><li>浦安駅前・弁天・愛和元町の地域子育て支援センター</li></ul></div>
   <div class="lg-art-card"><div class="lg-art-card-title">新浦安・高洲（新町）</div><p class="lg-art-card-desc">高洲・明海・入船</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>高洲児童センター（高洲）</li><li>明海つどいの広場（明海）</li><li>高洲・海園の街・入船北・ポピンズ新浦安の地域子育て支援センター</li></ul></div>
-  <div class="lg-art-card"><div class="lg-art-card-title">東野・富士見（中町周辺）</div><p class="lg-art-card-desc">東野・富士見</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>東野児童センター（東野・総合福祉センター内）</li><li>浦安駅前こども・青少年プラザ（東野）</li><li>しおかぜ保育園の地域子育て支援センター（富士見）</li></ul></div>
+  <div class="lg-art-card"><div class="lg-art-card-title">東野・富士見（中町周辺）</div><p class="lg-art-card-desc">東野・富士見</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>東野児童センター（東野・総合福祉センター内）</li><li>しおかぜ保育園の地域子育て支援センター（富士見）</li></ul></div>
 </div>
 
 <h2 id="map">地図で探す</h2>
@@ -103,7 +107,7 @@ aliases:
 <tr><td>児童センター</td><td>0〜18歳＋保護者</td><td>遊戯室で体を動かす・工作・卓球など。小学生も放課後に利用できる</td><td>無料</td><td>不要</td></tr>
 <tr><td>子育て支援センター</td><td>0歳〜未就学＋保護者</td><td>親子交流・育児相談・わらべ歌などの催し</td><td>無料</td><td>原則不要</td></tr>
 <tr><td>つどいの広場</td><td>0〜3歳＋保護者</td><td>少人数でゆったり遊ぶ・保護者同士の交流</td><td>無料</td><td>原則不要</td></tr>
-<tr><td>こども・青少年プラザ</td><td>未就学〜おおむね22歳</td><td>未就学の親子から中高生まで世代別に過ごせる</td><td>無料</td><td>登録制（小学生以上）</td></tr>
+<tr><td>こども・青少年プラザ</td><td>未就学〜おおむね22歳</td><td>未就学の親子から中高生まで世代別に過ごせる</td><td>無料</td><td>小学生は初回に登録申請書を提出</td></tr>
 <tr><td>体を動かす屋内施設（運動公園内）</td><td>0歳〜未就学＋保護者</td><td>固定遊具・ソフト遊具でサーキット運動。総合体育館の設備も</td><td>低料金</td><td>当日先着</td></tr>
 </tbody>
 </table>
@@ -176,18 +180,29 @@ aliases:
   </div>
 </div>
 
-<h3>こども・青少年プラザ（未就学〜中高生まで）</h3>
+<h3>こども・青少年プラザ（未就学児と保護者〜おおむね22歳）</h3>
 
 <div class="lg-art-cards">
   <div class="lg-art-card">
     <div class="lg-art-card-title"><i class="ti ti-users-group" aria-hidden="true"></i> 浦安駅前こども・青少年プラザ</div>
-    <p class="lg-art-card-desc">東野・浦安駅前｜無料</p>
-    <p class="lg-art-card-desc">未就学の親子から小学生・中高生まで、世代に分けて過ごせる施設。未就学児と保護者は午前9時〜午後1時、小学生以上は初回に登録のうえ利用します。対象は市内在住・在勤・在学のおおむね22歳までです。</p>
-    <ul class="lg-art-card-meta"><li><b>所在地</b><span>浦安市東野一丁目</span></li><li><b>対象</b><span>未就学〜おおむね22歳（市内在住・在勤・在学）</span></li><li><b>料金</b><span>無料</span></li></ul>
-    <div class="lg-art-badges"><span class="lg-art-badge is-teal">雨の日OK</span><span class="lg-art-badge">未就学〜中高生</span></div>
+    <p class="lg-art-card-desc">北栄・浦安駅から徒歩3分｜利用無料</p>
+    <p class="lg-art-card-desc">東京メトロ東西線の浦安駅から徒歩3分、「浦安駅入口」バス停の前にあります。1階の入り口で靴を脱ぎ、2階で受け付けます。東野の総合福祉センター内にある東野児童センターとは別の施設です。</p>
+    <ul class="lg-art-card-meta"><li><b>所在地</b><span>浦安市北栄1-1-16 2階</span></li><li><b>対象</b><span>市内在住・在勤・在学のおおむね22歳以下の方。未就学児は保護者同伴</span></li><li><b>料金</b><span>無料（行事によって材料費などが必要）</span></li></ul>
+    <div class="lg-art-badges"><span class="lg-art-badge is-teal">雨の日OK</span><span class="lg-art-badge">未就学〜おおむね22歳</span></div>
     <div style="margin-top:10px"><a class="lg-art-btn" href="{{< relref "posts/浦安駅前に子どもと若者の居場所「こども・青少.md" >}}"><i class="ti ti-article" aria-hidden="true"></i> 施設の紹介記事</a></div>
   </div>
 </div>
+<table>
+<tr><th>利用する人</th><th>利用時間</th></tr>
+<tr><td>未就学児と保護者</td><td>9時〜13時</td></tr>
+<tr><td>小学生</td><td>14時〜17時</td></tr>
+<tr><td>中学生</td><td>14時〜19時</td></tr>
+<tr><td>15歳（中学生を除く）〜おおむね22歳</td><td>14時〜20時30分</td></tr>
+</table>
+
+<p>休館日は日曜・祝日と年末年始です。小学生は初回に登録申請書を提出します。用紙は<a href="https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1049564.html" target="_blank" rel="noopener">市の施設案内</a>からダウンロードできます。バスで訪れる方は<a href="/life-guide/urayasu-station-bus-noriba/">浦安駅のバス乗り場ガイド</a>もご覧ください。</p>
+
+{{< map q="浦安駅前こども・青少年プラザ 千葉県浦安市北栄1-1-16" >}}
 
 <h3>体を動かす屋内施設（運動公園内）</h3>
 
