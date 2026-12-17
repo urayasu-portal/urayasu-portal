@@ -1,7 +1,7 @@
 ---
 title: "How to Buy Tokyo Disneyland & DisneySea Tickets | Prices, Sold-Out Days & Where to Buy"
 date: 2026-07-06T10:00:00+09:00
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 factChecked: "2026-08-29"
 slug: "disney-tickets"
 badge: "Tickets"
@@ -53,11 +53,13 @@ Three rules define the Tokyo Disney ticket system:
 | Child | 4–11 |
 | Free | 3 and under |
 
-As of our latest check (July 2026), a 1-Day Passport for an adult runs roughly **¥8,400–12,400 depending on the date** (a tiered system, with the highest tiers applying to dates from October 2026), with junior and child tickets progressively cheaper. Evening-entry tickets (from mid-afternoon on weekends/holidays, or from 17:00 on weekdays) cost less — a realistic option for a second, shorter park day. Check current prices on the official site or a reseller's product page.
+A standard 1-Day Passport is valid for one park on a specific date. On December 18, 2026, the official site listed prices **from ¥8,900 for adults, ¥7,400 for juniors and ¥5,300 for children**. Check the [official calendar](https://www.tokyodisneyresort.jp/en/ticket/index.html) for your visit date.
+
+Evening-entry tickets (from mid-afternoon on weekends/holidays, or from 17:00 on weekdays) cost less — a realistic option for a second, shorter park day.
 
 ---
 
-## Where to buy: the four main routes
+## Where to buy tickets and how to book on the day
 
 ### 1. Official website & app — list price
 
@@ -89,9 +91,9 @@ Even when the official website sells out, you may be able to buy tickets at your
 - **Official Hotels** require guests to request tickets from the hotel in advance.
 - **Partner Hotels and Good Neighbor Hotels** require a booking that includes tickets or the right to purchase them.
 
-### 4. Same-day at the park — the last resort
+### 4. Buying online on the day of your visit
 
-When capacity allows, same-day tickets exist, but on the exact days you'd want them (weekends, holidays, event seasons) they usually don't. Do not build a plan around buying at the gate.
+**Neither park sells tickets at the entrance.** Check the official website or app for same-day availability. If tickets are available, buy them online.
 
 ---
 
@@ -119,7 +121,7 @@ Practical notes for overseas visitors:
 
 - **Set up the official Tokyo Disney Resort app before your trip** if it is available in your region's app store, and make sure you can link your tickets to it.
 - If you cannot use the app, your QR ticket still gets you in — but in-app features like DPA are hard to use, which makes **arriving before opening** even more valuable.
-- Guests of Disney Hotels get **[Happy Entry](/en/travel-guide/hotels/happy-entry/)** (entry before official opening — 15 min at TDL, 5–15 min at TDS during construction) — a hotel perk, not a ticket type. Don't confuse the two.
+- Guests of Disney Hotels get **[Happy Entry](/en/travel-guide/hotels/happy-entry/)** (entry before the general public — 15 min at TDL, 5–15 min at TDS during construction) — a hotel perk, not a ticket type. Don't confuse the two.
 
 ---
 
@@ -128,7 +130,7 @@ Practical notes for overseas visitors:
 1. **Fix your dates → buy tickets immediately** (about two months out), park-specified.
 2. **Official site first**; if your card is rejected, a **booking site such as Trip.com** is another option (check each seller's terms).
 3. Traveling on a peak date that's already sold out? **An eligible hotel ticket plan** may still get you in — check [hotel categories](/en/travel-guide/hotels/types/) and plans.
-4. On the day: official app for DPA, and arrive early. With [Happy Entry](/en/travel-guide/hotels/happy-entry/), eligible guests enter 15 minutes early at Disneyland or 5–15 minutes early at DisneySea.
+4. On the day: official app for DPA, and arrive early. With [Happy Entry](/en/travel-guide/hotels/happy-entry/), eligible guests enter before the general public, 15 minutes earlier at Disneyland or 5–15 minutes earlier at DisneySea.
 
 ---
 
