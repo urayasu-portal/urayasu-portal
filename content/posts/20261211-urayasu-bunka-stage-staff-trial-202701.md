@@ -1,7 +1,7 @@
 ---
-title: "【浦安市】文化会館の舞台・音響・照明体験講座、申し込みは終了"
+title: "【浦安市】文化会館の舞台・音響・照明体験講座は1月23・24日"
 date: 2026-12-11T18:49:00+09:00
-lastmod: 2026-12-13
+lastmod: 2026-12-19T06:21:00+09:00
 slug: "urayasu-bunka-stage-staff-trial-202701"
 categories:
   - "イベント"
@@ -12,7 +12,7 @@ tags:
   - "音響"
   - "照明"
   - "体験講座"
-description: "浦安市文化会館で2027年1月23日・24日、舞台・音響・照明の技術を学ぶ体験講座が開催されます。コンサートの準備から本番までを体験する全2回の講座で、18歳以上が対象。参加費は500円。申し込みはすでに終了しました。"
+description: "浦安市文化会館で2027年1月23日・24日、舞台・音響・照明の技術を学ぶ体験講座が開催されます。コンサートの準備から本番までを体験する全2回の講座で、18歳以上が対象。参加費は500円。申込期限は1月17日21時で、定員になり次第締め切ります。"
 eventDate: "2027-01-23/2027-01-24"
 eventKind: "event"
 eventLocation: "浦安市文化会館 小ホール"
@@ -27,7 +27,7 @@ sources:
     url: "https://urayasu.keizai.biz/headline/592/"
 draft: false
 ---
-<p><strong>この講座の申し込みは終了しました。</strong>12月13日、浦安市文化会館の<a href="https://forms.cloud.microsoft/r/qShr1ivJ6N?origin=lprLink" target="_blank" rel="noopener">専用フォーム</a>で受付終了の表示を確認しました。</p>
+<p><strong>申込期限は2027年1月17日（日）21時です。</strong>先着12人で、定員に達し次第締め切ります。12月13日には受付終了の表示がありましたが、12月19日朝は浦安市文化会館の<a href="https://forms.cloud.microsoft/r/qShr1ivJ6N?origin=lprLink" target="_blank" rel="noopener">専用フォーム</a>に氏名などの入力欄が表示されました。残席は文化会館（047-353-1121）へご確認ください。</p>
 
 <p>浦安市文化会館で、2027年1月23日（土）・24日（日）に舞台技術の体験講座「舞台技術STAFF Trial」が開催されます。</p>
 
@@ -48,7 +48,7 @@ draft: false
 <tr><th>対象</th><td>18歳以上、高校生不可</td></tr>
 <tr><th>定員</th><td>12人（先着順）</td></tr>
 <tr><th>参加費</th><td>500円</td></tr>
-<tr><th>申し込み</th><td>受付終了</td></tr>
+<tr><th>申し込み</th><td>1月17日（日）21:00まで。定員に達し次第締切</td></tr>
 <tr><th>問い合わせ</th><td>浦安市文化会館（047-353-1121）</td></tr>
 </tbody>
 </table>
@@ -63,6 +63,6 @@ draft: false
 
 {{< map q="浦安市文化会館" >}}
 
-<p><a href="https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006290.html" target="_blank" rel="noopener">文化会館の募集案内</a>では、申込期限を2027年1月17日とし、定員に達した時点で締め切るとしていました。専用フォームでの受付はすでに終了しています。</p>
+<p><a href="https://www.urayasu-zaidan.or.jp/urayasu-bunka/1001543/1006290.html" target="_blank" rel="noopener">文化会館の募集案内</a>と申込フォームによると、参加の可否はメールで通知されます。申し込みから1週間以内に連絡がない場合は文化会館（047-353-1121）へお問い合わせください。</p>
 
 <p>市内のその他の講座や催しは<a href="/events/">イベントカレンダー</a>でもご確認いただけます。</p>
