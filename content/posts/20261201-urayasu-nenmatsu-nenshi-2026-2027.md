@@ -1,7 +1,7 @@
 ---
 title: "浦安市の年末年始（2026〜2027年）ごみ収集日・市役所と図書館の休み・電車とバス"
 date: 2026-12-01T18:25:39+09:00
-lastmod: 2026-12-17T22:59:00+09:00
+lastmod: 2026-12-19T06:13:00+09:00
 slug: "urayasu-nenmatsu-nenshi-2026-2027"
 categories: ["ニュース"]
 tags: ["ごみ", "年末年始", "浦安市"]
@@ -24,8 +24,8 @@ sources:
     url: "https://www.atre.co.jp/storage/pdf/news/tnp1261203174041.pdf"
   - name: "MONA新浦安｜2027年1月第1日曜日最大10%還元キャンペーンについて"
     url: "https://www.e-mona.jp/event/item_eventnews.jsp?id=183"
-  - name: "ニューコースト新浦安｜2026年度 年末年始営業時間のご案内"
-    url: "https://www.newcoast.jp/event/20261210268/"
+  - name: "ニューコースト新浦安｜営業時間・休館日"
+    url: "https://www.newcoast.jp/access/"
   - name: "浦安市・年末年始の公共施設などのお休み"
     url: "https://www.city.urayasu.lg.jp/shisetsu/shikanren/shiyakusho/1017076.html"
   - name: "浦安市・図書館の貸し出し拡大"
@@ -140,7 +140,7 @@ draft: false
 - **粗大ごみの戸別収集**は予約制です。電話は粗大ごみ受付センター（047-305-4000）で、平日午前9時〜午後5時。年内の申し込み・収集は12月28日（月）まで、年始は1月4日（月）からです。予約状況によっては、年内に申し込んでも収集は年明けになります。 [市の粗大ごみ申込案内](https://www.city.urayasu.lg.jp/todokede/gomi/dashikata/sodai/1000381.html)
 - **クリーンセンターへの直接持ち込み**は事前の電話予約が不要です。市内在住を確認できるものを持参してください。家庭ごみは12月29日（火）・30日（水）は午前9時〜11時、12月31日（木）〜1月3日（日）は休止。1月4日（月）は午前9時〜11時と午後1時〜4時です。 [市の持ち込み案内](https://www.city.urayasu.lg.jp/todokede/gomi/clean/1000392.html)
 
-12月1日、[広報うらやすの粗大ごみ・直接搬入の案内][trashnotice]で確認。分別や予約方法を詳しく調べるときは[浦安ぽーたるのごみ・資源物ガイド](/life-guide/trash-recycling/)へ。
+[広報うらやす12月1日号の収集表][trashnotice]と[市の粗大ごみ・直接搬入の案内](https://www.city.urayasu.lg.jp/todokede/gomi/dashikata/1016542.html)を12月19日に再確認しました。分別や予約方法を詳しく調べるときは[浦安ぽーたるのごみ・資源物ガイド](/life-guide/trash-recycling/)へ。
 
 ## 窓口と施設
 
@@ -192,15 +192,15 @@ draft: false
 
 **中央・堀江・富岡・美浜・日の出・高洲の6館**は、12月27日（日）が年内最終、1月4日（月）が年始再開です。27日は開館しますが、日曜日は貸室の当日予約を受け付けません。利用したい方は前日までに予約・支払いを済ませてください。**当代島公民館**は改修休館中で、市は2028年1月の開館を予定しています。 [市の貸室予約方法](https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1048002.html)・[当代島公民館の休館告知](https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1049003.html)
 
-確認日　2026年11月21日。令和8年度の館別休館表（PDF）　[中央][k1]・[堀江][k2]・[富岡][k3]・[美浜][k4]・[日の出][k5]・[高洲][k6]。
+確認日　2026年11月21日。堀江の休館表は12月19日に再確認しました。令和8年度の館別休館表（PDF）　[中央][k1]・[堀江][k2]・[富岡][k3]・[美浜][k4]・[日の出][k5]・[高洲][k6]。
 
 ### スポーツ施設
 
 総合体育館・屋内水泳プール・中央武道館は、3館とも**12月28日（月）まで、1月5日（火）から**です。翌日の**1月6日（水）は総合体育館と屋内水泳プールが休館**します。中央武道館は6日も開いています。 [総合体育館の休館日][arena]・[屋内水泳プールの休館日][pool]・[中央武道館の休館日][budo]
 
-屋外のブリオベッカ浦安競技場は12月29日（火）〜1月3日（日）が休場です。陸上トラックの個人使用は**12月26日（土）午前9時〜午後3時、28日（月）午前9時〜午後5時**。27日（日）は終日利用できません。28日午後5時以降は前日までの団体予約の有無で決まるため、施設にご確認ください。1月の個人使用枠は12月1日時点で当年の発表を確認できず。[12月の個人使用予定（PDF）][trackdec]・ [競技場の利用案内](https://www.urayasu-zaidan.or.jp/rikujyo/1001475.html)・[陸上トラックの個人使用予定][track]
+屋外のブリオベッカ浦安競技場は12月29日（火）〜1月3日（日）が休場です。陸上トラックの個人使用は**12月26日（土）午前9時〜午後3時、28日（月）午前9時〜午後5時**。27日（日）は終日利用できません。28日午後5時以降は前日までの団体予約の有無で決まるため、施設にご確認ください。1月の個人使用枠は、12月19日時点で施設の予定表に掲載されていません。[12月の個人使用予定（PDF）][trackdec]・ [競技場の利用案内](https://www.urayasu-zaidan.or.jp/rikujyo/1001475.html)・[陸上トラックの個人使用予定][track]
 
-屋内3施設は11月21日、競技場は12月1日確認。
+屋内3施設は11月21日、競技場の12月分は12月1日確認。
 
 ### 交通公園・郷土博物館・うらっこ広場
 
@@ -279,18 +279,18 @@ JRは11月21日、東京メトロは12月1日、京成とおさんぽバスの�
 
 ### ニューコースト新浦安
 
-ニューコースト新浦安は12月10日、年末年始の営業時間を発表しました。**2027年1月1日（金・祝）と2日（土）は休館、1月4日（月）から通常営業**です。
+ニューコースト新浦安の12月10日付の案内によると、**2027年1月1日（金・祝）と2日（土）は休館、1月4日（月）から通常営業**です。
 
 | 日程 | 営業状況 |
 |---|---|
-| 12月29日（火）〜31日（木） | 年末営業。店舗別の営業時間を公式案内で確認 |
+| 12月29日（火）〜31日（木） | 年末営業。営業時間は各店舗にご確認ください |
 | 1月1日（金・祝）・2日（土） | 全館休業 |
-| 1月3日（日） | 年始営業。店舗別の営業時間を公式案内で確認 |
+| 1月3日（日） | 年始営業。営業時間は各店舗にご確認ください |
 | 1月4日（月）以降 | 通常営業 |
 
 年末年始にヤオコーで食材を購入したり、調剤薬局やクリニックを利用したりする方は、事前に個別店舗の営業日程をご確認ください。通常時はスーパー9:00〜21:30、専門店10:00〜21:00、レストラン11:00〜22:00（一部店舗を除く）です。
 
-2026年12月10日確認。[ニューコースト新浦安公式・年末年始の営業時間](https://www.newcoast.jp/event/20261210268/)／[施設の通常営業時間・休館日](https://www.newcoast.jp/access/)
+12月10日の年末年始の案内は、12月19日時点で掲載を確認できませんでした。元日・1月2日の休館は[施設の営業時間・休館日](https://www.newcoast.jp/access/)でも確認できます。各店の電話番号は[フロア別のショップ案内](https://www.newcoast.jp/shop/floor/1f/)でご確認ください。（2026年12月19日確認）
 
 行き方や通常営業の詳細は[ニューコースト新浦安施設ガイド](/posts/newcoast-shinurayasu-guide/)もご覧ください。
 
@@ -305,7 +305,7 @@ JRは11月21日、東京メトロは12月1日、京成とおさんぽバスの�
 [atre-holidays]: https://www.atre.co.jp/shin_urayasu/news/8054/
 [atre-hours]: https://www.atre.co.jp/storage/pdf/news/tnp1261203174041.pdf
 
-[trashnotice]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/008/549/koho_1303_8.pdf
+[trashnotice]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/048/232/koho_1303_8.pdf
 [libnotice]: https://www.city.urayasu.lg.jp/shisetsu/bunka/toshokan/1049640.html
 [trackdec]: https://www.urayasu-zaidan.or.jp/_res/projects/default_project/_page_/001/002/148/2026.12.pdf
 [trash]: https://www.city.urayasu.lg.jp/todokede/gomi/dashikata/1009097/index.html
@@ -331,7 +331,7 @@ JRは11月21日、東京メトロは12月1日、京成とおさんぽバスの�
 [holiday]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/002/768/kaisyaku.pdf#page=57
 [trafficpark]: https://myurayasu.genki365.net/G0000190/
 [k1]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/646/reiwa8nenndofa.pdf
-[k2]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/651/r8kyuukanbi.pdf
+[k2]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/651/reiwakyuukannbi.pdf
 [k3]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/650/tomiko.pdf
 [k4]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/649/kyukanmihama2026.pdf
 [k5]: https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/648/2025kyukanbi.pdf
