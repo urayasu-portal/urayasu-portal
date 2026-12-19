@@ -42,3 +42,19 @@
 }
 </script>
 {{- end }}
+{{- if .HasShortcode "hotel-compare-choice" }}
+<style>
+  .hotel-compare-choice { display:none }
+  @media screen and (max-width:640px) {
+    .home-sidebar .lg-side-cta { display:none }
+    .post-content .hotel-compare-choice { display:block; margin:12px 0 16px }
+    .hotel-compare-choice a {
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      box-sizing:border-box; min-height:48px; padding:10px 12px;
+      border-inline-start:3px solid var(--up-coral); background:#fff5f1;
+      color:#1a5c8a; font-weight:600; line-height:1.5;
+      text-decoration:underline; text-underline-offset:3px
+    }
+  }
+</style>
+{{- end }}
