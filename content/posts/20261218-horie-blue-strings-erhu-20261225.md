@@ -1,6 +1,7 @@
 ---
 title: "【浦安】堀江で二胡のクリスマスコンサート、演奏の合間に無料体験も"
 date: 2026-12-18T18:06:00+09:00
+lastmod: 2026-12-19T17:56:00+09:00
 slug: "horie-blue-strings-erhu-20261225"
 categories:
   - "イベント"
@@ -17,6 +18,10 @@ eventLocation: "Blue STrings CAFE"
 hideEventBox: true
 checkDate: "2026-12"
 sources:
+  - name: "Blue STrings CAFE｜所在地と営業時間"
+    url: "https://blue-strings.com/access/"
+  - name: "Blue STrings CAFE｜カフェ案内"
+    url: "https://blue-strings.com/cafe/"
   - name: "主催者｜二胡コンサートと体験会"
     url: "https://www.instagram.com/blueforeststrings/p/DgujEajSodG/"
   - name: "主催者｜参加方法"
@@ -42,6 +47,8 @@ draft: false
 <h2>会場は堀江4丁目のカフェ</h2>
 
 <p>会場の住所は浦安市堀江4-33-42です。コンサートと体験はどちらも無料で、カフェでの飲食代は別にかかります。</p>
+
+<p>カフェの通常営業時間は午前11時〜午後5時で、日曜・月曜・祝日は定休日です。営業時間の変更や臨時休業もあります。12月25日は午後8時まで催しがあり、夕方の演奏は通常の閉店時刻を過ぎた午後6時に始まります。</p>
 
 {{< map q="Blue STrings CAFE 浦安市堀江4-33-42" >}}
 
