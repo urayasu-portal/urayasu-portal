@@ -24,7 +24,7 @@ sources:
   - name: "グランドニッコー東京ベイ 舞浜｜お正月ランチブッフェ"
     url: "https://tokyobay.grandnikko.com/news/526/"
 draft: false
-lastmod: 2026-12-16T20:23:00+09:00
+lastmod: 2026-12-20T08:04:23+09:00
 ---
 <p>グランドニッコー東京ベイ 舞浜では12月28日（月）から2027年1月7日（木）まで、「カウントダウン＆ニューイヤー2026-2027」を開催します。</p>
 
@@ -52,14 +52,11 @@ lastmod: 2026-12-16T20:23:00+09:00
 
 <p>1月1日（金・祝）から3日（日）まで、レストラン「ル・ジャルダン」でローストビーフやお雑煮、おせち料理などが並びます。時間は12時～14時と12時30分～14時30分の2枠。どちらも2時間制です。</p>
 
-<table>
-<tr><th>料金区分・予約先</th><th>大人</th><th>9～12歳</th><th>4～8歳</th></tr>
-<tr><td>[res0</td><td>一般]</td><td>7,200円</td><td>3,600円</td><td>2,200円</td></tr>
-<tr><td>[res1</td><td>One Harmony メンバー]</td><td>6,800円</td><td>3,400円</td><td>2,100円</td></tr>
-<tr><td>[res2</td><td>上位会員・対象のプレミアムセレクション]</td><td>6,400円</td><td>3,200円</td><td>2,000円</td></tr>
-</table>
-<p>料金は税・サービス料込みでソフトドリンクバー付き。ロイヤル、エクスクルーシィヴ、エクスクルーシィヴ プラスの各会員と、プレミアムセレクションで同ホテルを選んでいる方には、表の3段目の料金が適用されます。</p>
-<p>対象の確認は<a href="https://tokyobay.grandnikko.com/news/526/" target="_blank" rel="noopener">ホテル公式のお正月ランチ案内</a>から。空席は区分別の予約ページか、レストラン予約（047-711-2427、10時～18時）でご確認ください。</p>
+<p><strong><a href="https://www.tablecheck.com/tokyobay-grandnikko-lejardin/reserve?menu_lists=6af16a958a348706813c803f" rel="noopener" target="_blank" data-nodal>一般料金で予約する</a></strong><br>大人 7,200円<br>9～12歳 3,600円<br>4～8歳 2,200円</p>
+<p><strong><a href="https://www.tablecheck.com/tokyobay-grandnikko-lejardin/reserve?menu_lists=6af16ade85d9339f86fe2267" rel="noopener" target="_blank" data-nodal>One Harmony メンバー料金で予約する</a></strong><br>大人 6,800円<br>9～12歳 3,400円<br>4～8歳 2,100円</p>
+<p><strong><a href="https://www.tablecheck.com/tokyobay-grandnikko-lejardin/reserve?menu_lists=6af16b3274e19b901da75856" rel="noopener" target="_blank" data-nodal>上位会員などの優待料金で予約する</a></strong><br>大人 6,400円<br>9～12歳 3,200円<br>4～8歳 2,000円</p>
+<p>料金は税・サービス料込みでソフトドリンクバー付き。ロイヤル、エクスクルーシィヴ、エクスクルーシィヴ プラスの各会員と、プレミアムセレクションで同ホテルを選んでいる方には、上位会員などの優待料金が適用されます。</p>
+<p>対象の確認は<a href="https://tokyobay.grandnikko.com/news/526/" target="_blank" rel="noopener" data-nodal>ホテル公式のお正月ランチ案内</a>から。空席は区分別の予約ページか、レストラン予約（047-711-2427、10時～18時）でご確認ください。</p>
 
 <h2>浦安市内で楽しむホテルのお正月</h2>
 
