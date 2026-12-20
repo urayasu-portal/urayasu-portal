@@ -36,12 +36,12 @@ draft: false
 
 <table>
 <thead>
-<tr><th>対象年齢・画面の表示</th><th>曜日</th><th>定員</th></tr>
+<tr><th>対象年齢・受付表示</th><th>曜日</th><th>定員</th></tr>
 </thead>
 <tbody>
-<tr><td>1歳2カ月以下<br><a href="https://select-type.com/ev/?ev=B3m4jY5p9sw&amp;eventPageID=&amp;tl=3602" target="_blank" rel="noopener">はいはい</a>「受付中」</td><td>金曜日</td><td>7組</td></tr>
-<tr><td>1歳3カ月以上2歳未満<br><a href="https://select-type.com/ev/?ev=xE-9UWsP4KE&amp;eventPageID=&amp;tl=3602" target="_blank" rel="noopener">よちよち</a>「締切間近」</td><td>水曜日</td><td>14組</td></tr>
-<tr><td>2歳以上の未就学児<br><a href="https://select-type.com/ev/?ev=1gIyCI-YYFY&amp;eventPageID=&amp;tl=3602" target="_blank" rel="noopener">とことこ</a>「申込締切」</td><td>木曜日</td><td>14組</td></tr>
+<tr><td>1歳2カ月以下<br><a href="https://select-type.com/ev/?ev=B3m4jY5p9sw&amp;eventPageID=&amp;tl=3602" target="_blank" rel="noopener">はいはい</a><br>「受付中」</td><td>金曜日</td><td>7組</td></tr>
+<tr><td>1歳3カ月以上<br>2歳未満<br><a href="https://select-type.com/ev/?ev=xE-9UWsP4KE&amp;eventPageID=&amp;tl=3602" target="_blank" rel="noopener">よちよち</a><br>「締切間近」</td><td>水曜日</td><td>14組</td></tr>
+<tr><td>2歳以上の未就学児<br><a href="https://select-type.com/ev/?ev=1gIyCI-YYFY&amp;eventPageID=&amp;tl=3602" target="_blank" rel="noopener">とことこ</a><br>「申込締切」</td><td>木曜日</td><td>14組</td></tr>
 </tbody>
 </table>
 
