@@ -10,12 +10,14 @@ tags:
   - "ラス・ボニータス"
   - "フットサル"
   - "女子Fリーグ"
-description: "バルドラール浦安ラス・ボニータスが12月20日、舞浜のホーム最終戦で立川に8対1で勝利。山本奈波選手が3得点、倉持杏子選手が2得点を挙げました。次節は2027年2月14日、山口県宇部市で西宮と対戦します。"
+description: "バルドラール浦安ラス・ボニータスは12月20日、舞浜で立川に8対1で勝ちました。14試合を終えて勝ち点37の2位。次節は2月14日、山口県宇部市で勝ち点3差の首位SWHレディース西宮と直接対決します。"
 cover:
   image: "/images/posts/bardral.jpg"
   alt: "バルドラール浦安のロゴ"
 draft: false
+lastmod: 2026-12-21T18:56:41+09:00
 ---
+
 <p>試合終了まで1分を切ってから、浦安がさらに3点を奪いました。12月20日（日）、女子Ｆリーグ上位リーグ第15節で、バルドラール浦安ラス・ボニータスが立川アスレティックFCレディースに8対1で勝ちました。</p>
 
 <h2>開始5分余りで3点、前半を4対0で折り返す</h2>
@@ -36,6 +38,9 @@ draft: false
 
 {{< map q="バルドラール浦安アリーナ 浦安市舞浜2-27" >}}
 
+<h2>浦安は勝ち点37で2位、首位西宮と3差</h2>
+<p>第15節を終え、浦安は14試合で12勝1分け1敗、勝ち点37です。首位のSWHレディース西宮は勝ち点40。浦安は次節、勝ち点3差で追う西宮と直接対決します。</p>
+
 <h2>次は2月14日、SWHレディース西宮戦</h2>
 <p>第16節は2027年2月14日（日）午後2時30分から、山口県宇部市の俵田翁記念体育館で行われる予定です。</p>
 
@@ -45,4 +50,5 @@ draft: false
 <li><a href="https://www.bardral-urayasu.com/news/news-23404/" target="_blank" rel="noopener" data-nodal>バルドラール浦安｜ホーム最終戦の会場と対戦カード</a></li>
 <li><a href="https://w-fleague.jp/news/?p=10115" target="_blank" rel="noopener" data-nodal>日本女子フットサルリーグ｜上位リーグの試合日程</a></li>
 <li><a href="https://www.urayasu-zaidan.or.jp/taiikukan/1002166/1002168.html" target="_blank" rel="noopener" data-nodal>バルドラール浦安アリーナ｜施設所在地</a></li>
+<li><a href="https://w-fleague.jp/score/teamrank.html" target="_blank" rel="noopener" data-nodal>日本女子フットサルリーグ｜順位表</a></li>
 </ul>
