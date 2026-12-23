@@ -16,6 +16,8 @@ cover:
 noDate: true
 ---
 
+{{< hotel-compare-choice "top" "Compare hotels on a map" >}}
+
 Hilton Tokyo Bay is a Tokyo Disney Resort Official Hotel with 828 rooms, located directly across from Bayside Station. It stands out for its **24-hour in-house convenience store** — a rarity among Official Hotels — along with fairy-tale-themed rooms and indoor/outdoor pools that make it a favorite among families. This review covers the hotel's strengths, weaknesses, and access from a local perspective. Prices and times are estimates based on 2025–2026 research.
 
 ---
