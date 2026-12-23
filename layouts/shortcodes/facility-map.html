@@ -4,26 +4,20 @@
        5言語対応(ja/en/zh/ko/zh-tw)。施設の固有名は name/name_en のみのため非jaは name_en を表示。
        ラベル類は下部JSの翻訳テーブルで一元管理し、静的ラベルもJSで流し込む。 */ -}}
 {{- $lang := .Page.Language.Lang }}
-{{- $facs := slice }}
-{{- range hugo.Data.facilities.facilities }}
-  {{- if and .lat .lng (ne .status "closed") (ne .status "planned") }}
-    {{- $hh := .hours | default "" }}
-    {{- if eq $lang "en" }}{{ $hh = .hours_en | default $hh }}{{ else if eq $lang "zh" }}{{ $hh = .hours_zh | default $hh }}{{ else if eq $lang "ko" }}{{ $hh = .hours_ko | default $hh }}{{ else if eq $lang "zh-tw" }}{{ $hh = .hours_zhtw | default $hh }}{{ end }}
-    {{- $facs = $facs | append (dict
-        "t" .type "n" .name "ne" (.name_en | default .name) "h" $hh
-        "a" (.address | default "") "u" (.official_url | default "") "lat" .lat "lng" .lng
-        "h24" (.is_24h | default false) "ae" (.open_early | default false) "al" (.open_late | default false)
-        "atm" (eq (.atm_intl | default "") "1") "baby" (.baby_goods | default false)
-        "tax" (.tax_free | default false) "tak" (.takkyubin | default false)) }}
-  {{- end }}
-{{- end }}
+{{- $facs := partial "facility-data.html" $lang }}
 {{- $hotels := slice }}
 {{- range hugo.Data.hotels_map.hotels }}
   {{- if and .lat .lng }}{{ $hotels = $hotels | append (dict "s" .slug "n" .name "ne" (.name_en | default .name) "lat" .lat "lng" .lng) }}{{ end }}
 {{- end }}
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<div class="fm-wrap">
+{{ partial "map-on-demand.html" $ }}
+<style>
+.fm-notice { position:absolute; z-index:1050; inset:auto 10px 28px; background:#fff; color:#174a6f; padding:8px; border-radius:6px; box-shadow:0 1px 6px #0003; font-size:14px; }
+.fm-notice button { padding:6px 10px; color:inherit; text-decoration:underline; font:inherit; cursor:pointer; }
+.fm-li[aria-pressed=true] { background:#e0f2fe; box-shadow:inset 3px 0 #1a5c8a; }
+</style>
+{{- $more := index (dict "ja" "施設一覧・住所" "en" "Places and addresses" "zh" "设施和地址" "zh-tw" "設施和地址" "ko" "시설과 주소") $lang | default "Places and addresses" }}
+<a class="fm-dir-link" href="{{ "travel-guide/urayasu-map-directory/" | relLangURL }}">{{ $more }} ({{ len $facs }})</a>
+<div class="fm-wrap" hidden>
   <div class="fm-controls">
     <div class="fm-row fm-row--top">
       <label class="fm-hotel">
@@ -39,7 +33,10 @@
     <div class="fm-presets" id="fm-presets"></div>
     <div class="fm-chips" id="fm-chips"></div>
   </div>
-  <div class="fm-map"><div id="fm-map-el"></div></div>
+  <div class="fm-map">
+    <div id="fm-map-el"></div>
+    <div class="fm-notice" hidden><span role="status"></span> <button type="button" hidden></button></div>
+  </div>
   <div class="fm-list" id="fm-list" hidden>
     <div class="fm-list-head"><span class="fm-list-title"></span></div>
     <ul class="fm-list-ul" id="fm-list-ul"></ul>
@@ -153,9 +150,27 @@
     return true;
   }
 
-  var map = L.map('fm-map-el',{scrollWheelZoom:false}).setView([35.653,139.903],13);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',maxZoom:19}).addTo(map);
-  var layer = L.layerGroup().addTo(map);
+  var map, layer, startMap, selected=null;
+  // The list and controls work while the library loads or a request is retried.
+  var entries=FAC.map(function(f){return {__f:f};});
+  var byFacility=new Map();
+  function init(tiles){
+    map=L.map('fm-map-el',{scrollWheelZoom:false}).setView([35.653,139.903],13);
+    tiles(map,19);
+    layer=L.layerGroup().addTo(map);
+    markers=FAC.map(makeMarker);
+    markers.forEach(function(m){byFacility.set(m.__f,m);});
+    if(state.hotel) drawHotel(state.hotel);
+    if(state.here) drawHere();
+    if(state.origin) map.setView([state.origin.lat,state.origin.lng],15);
+    apply();
+    if(selected) showPlace(selected);
+    map.on('popupclose',function(e){
+      if (selected && byFacility.get(selected).getPopup()===e.popup) mark(null);
+    });
+    if(window.ResizeObserver) new ResizeObserver(function(){map.invalidateSize({pan:false});}).observe(map.getContainer());
+    window.addEventListener('pageshow',function(){map.invalidateSize({pan:false});});
+  }
   var hotelMarker=null, hotelCircle=null, hereMarker=null;
 
   function tag(t,c){ return '<span class="fm-pt fm-pt--'+c+'">'+t+'</span>'; }
@@ -181,14 +196,30 @@
     return '<div class="fm-pop"><div class="fm-pop-cat">'+tlab(f.t)+'</div><div class="fm-pop-name">'+esc(name)+'</div>'+walk+hrs+(b?'<div class="fm-pop-badges">'+b+'</div>':'')+'<div class="fm-pop-links">'+links+'</div></div>';
   }
 
-  var markers = FAC.map(function(f){
+  var markers;
+  function makeMarker(f){
     var mk = L.circleMarker([f.lat,f.lng],{radius:6,weight:1.5,color:'#fff',fillColor:BCOLOR[bucket(f.t)],fillOpacity:0.95});
     mk.__f = f; mk.bindPopup(function(){ return popupHTML(f); },{maxWidth:250});
-    mk.on('popupopen',function(){ track('map_open_place',{place_type:f.t, place_name:f.n}); });
+    mk.on('popupopen',function(){ mark(f); track('map_open_place',{place_type:f.t, place_name:f.n}); });
     return mk;
-  });
+  }
 
   function walkMin(f){ return Math.max(1,Math.ceil(dist(state.origin.lat,state.origin.lng,f.lat,f.lng)/80)); }
+
+  function mark(f){
+    selected=f;
+    document.querySelectorAll('#fm-list-ul .fm-li').forEach(function(li){
+      li.setAttribute('aria-pressed',String(li._facility===f));
+    });
+  }
+  function showPlace(f){
+    var marker=byFacility.get(f);
+    if(!marker){ mark(f); startMap(); return; }
+    if(!layer.hasLayer(marker))return;
+    map.setView([f.lat,f.lng],17);
+    marker.openPopup();
+    mark(f);
+  }
 
   function buildList(vis){
     var wrap=document.getElementById('fm-list'), ul=document.getElementById('fm-list-ul');
@@ -205,15 +236,27 @@
       var walk = state.origin ? ('<span class="fm-li-walk"><i class="ti ti-walk" aria-hidden="true"></i>'+(ISJA?('徒歩'+walkMin(f)+'分'):(walkMin(f)+' min'))+'</span>') : '';
       var li=document.createElement('li'); li.className='fm-li';
       li.innerHTML='<span class="fm-li-ico fm-li-'+bucket(f.t)+'"><i class="ti '+iconOf(f.t)+'" aria-hidden="true"></i></span><span class="fm-li-body"><span class="fm-li-name">'+esc(name)+'</span><span class="fm-li-meta">'+esc(tlab(f.t))+(walk?(' <span class="fm-sep">·</span> '+walk):'')+'</span></span><i class="ti ti-chevron-right fm-li-arr" aria-hidden="true"></i>';
-      li.onclick=function(){ map.setView([f.lat,f.lng],17); mk.openPopup(); track('map_list_click',{place_type:f.t, place_name:f.n}); };
+      li._facility=f;
+      li.setAttribute('role','button'); li.tabIndex=0;
+      li.setAttribute('aria-pressed',String(selected===f));
+      li.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();li.click();}};
+      li.onclick=function(){ showPlace(f); track('map_list_click',{place_type:f.t, place_name:f.n}); };
       ul.appendChild(li);
     });
     if(more){ var l=document.createElement('li'); l.className='fm-li-more'; l.textContent=(ISJA?('他 '+more+' 件'):('+'+more+' more')); ul.appendChild(l); }
   }
 
   function apply(){
-    layer.clearLayers(); var vis=[];
-    for(var i=0;i<markers.length;i++){ if(visible(markers[i].__f)){ layer.addLayer(markers[i]); vis.push(markers[i]); } }
+    var vis=entries.filter(function(item){return visible(item.__f);});
+    if(selected && !visible(selected)) mark(null);
+    if(layer){
+      markers.forEach(function(m){
+        var on=visible(m.__f);
+        if(on && !layer.hasLayer(m)) layer.addLayer(m);
+        if(!on && layer.hasLayer(m)) layer.removeLayer(m);
+      });
+      if(selected && byFacility.get(selected).isPopupOpen()) byFacility.get(selected).setPopupContent(popupHTML(selected));
+    }
     document.getElementById('fm-count').textContent = vis.length + ' ' + T.count;
     buildList(vis);
   }
@@ -244,6 +287,20 @@
   function syncChipUI(){ var bs=document.querySelectorAll('#fm-chips .fm-chip');
     for(var i=0;i<bs.length;i++){ bs[i].classList.toggle('on', !!state.types[bs[i].getAttribute('data-k')]); } }
 
+  function drawHotel(h){
+      if(hotelMarker){ map.removeLayer(hotelMarker); hotelMarker=null; }
+      if(hotelCircle){ map.removeLayer(hotelCircle); hotelCircle=null; }
+      if(h){ hotelMarker=L.marker([h.lat,h.lng],{icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],
+          html:'<div class="fm-hotelpin"><i class="ti ti-star"></i></div>'})}).addTo(map);
+        hotelMarker.bindPopup('<strong>'+esc(ISJA?h.n:(h.ne||h.n))+'</strong>');
+        hotelCircle=L.circle([h.lat,h.lng],{radius:400,color:'#E05535',weight:1,fillColor:'#E05535',fillOpacity:0.06}).addTo(map);
+      }
+  }
+  function drawHere(){
+    var la=state.here.lat, ln=state.here.lng;
+    if(hereMarker)map.removeLayer(hereMarker);
+    hereMarker=L.marker([la,ln],{icon:L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm-herepin"></div>'})}).addTo(map);
+  }
   function buildHotelSelect(){
     var s=document.getElementById('fm-hotel'); var o=document.createElement('option');
     o.value=''; o.textContent = T.sel; s.appendChild(o);
@@ -251,14 +308,10 @@
       var op=document.createElement('option'); op.value=h.s; op.textContent=ISJA?h.n:(h.ne||h.n); s.appendChild(op); });
     s.onchange=function(){ var h=null; for(var i=0;i<HOTELS.length;i++){ if(HOTELS[i].s===s.value) h=HOTELS[i]; }
       state.hotel=h; track('map_select_hotel',{hotel:s.value||'(none)'});
-      if(hotelMarker){ map.removeLayer(hotelMarker); hotelMarker=null; }
-      if(hotelCircle){ map.removeLayer(hotelCircle); hotelCircle=null; }
-      if(h){ hotelMarker=L.marker([h.lat,h.lng],{icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],
-          html:'<div class="fm-hotelpin"><i class="ti ti-star"></i></div>'})}).addTo(map);
-        hotelMarker.bindPopup('<strong>'+esc(ISJA?h.n:(h.ne||h.n))+'</strong>');
-        hotelCircle=L.circle([h.lat,h.lng],{radius:400,color:'#E05535',weight:1,fillColor:'#E05535',fillOpacity:0.06}).addTo(map);
+      if(map) drawHotel(h);
+      if(h){
         state.origin={lat:h.lat,lng:h.lng,kind:'hotel'};
-        map.setView([h.lat,h.lng],15); }
+        if(map) map.setView([h.lat,h.lng],15); }
       else { state.origin = state.here; }
       apply(); };
   }
@@ -291,14 +344,17 @@
       btn.disabled=false;
       var la=pos.coords.latitude, ln=pos.coords.longitude;
       state.here={lat:la,lng:ln,kind:'here'}; state.origin=state.here; track('map_use_location',{});
-      if(hereMarker){ map.removeLayer(hereMarker); }
-      hereMarker=L.marker([la,ln],{icon:L.divIcon({className:'',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="fm-herepin"></div>'})}).addTo(map);
-      map.setView([la,ln],15); apply();
+      if(map){ drawHere(); map.setView([la,ln],15); }
+      apply();
     }, function(){ btn.disabled=false; btn.classList.remove('on'); alert(T.locErr); }, {enableHighAccuracy:true,timeout:10000,maximumAge:60000});
   };
   document.getElementById('fm-reset').onclick=function(){ state.types={}; state.preset=null; state.openNow=false;
     syncChipUI(); syncPresetUI(); document.getElementById('fm-now').classList.remove('on'); apply(); };
 
-  buildChips(); buildPresets(); buildHotelSelect(); apply(); preselectHotel();
+  buildChips(); buildPresets(); buildHotelSelect();
+  document.querySelector('.fm-wrap').hidden=false;
+  apply();
+  preselectHotel();
+  startMap=window.urayasuMap('fm-map-el',init);
 })();
 </script>
