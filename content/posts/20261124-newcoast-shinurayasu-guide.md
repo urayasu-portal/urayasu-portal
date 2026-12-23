@@ -1,7 +1,7 @@
 ---
 title: "ニューコースト新浦安ガイド｜新浦安駅からの行き方・営業時間・今後のイベント"
 date: 2026-11-24T20:58:30+09:00
-lastmod: 2026-12-21T18:56:41+09:00
+lastmod: 2026-12-24T08:07:38+09:00
 slug: "newcoast-shinurayasu-guide"
 categories: ["ニュース"]
 tags: ["新浦安", "ニューコースト新浦安", "商業施設"]
@@ -12,20 +12,14 @@ checkDate: "2026-12"
 sources:
   - name: "ニューコースト新浦安｜年末年始の店舗別営業時間（PDF）"
     url: "https://www.newcoast.jp/file/2026%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93.pdf"
-  - name: "ニューコースト新浦安｜12月26・27日のクリエイターズファクトリー"
-    url: "https://www.newcoast.jp/event/20261216274/"
-  - name: "ニューコースト新浦安｜12月19日のクリエイターズファクトリー"
-    url: "https://www.newcoast.jp/event/20261130267/"
-  - name: "ニューコースト新浦安｜サンタクロース撮影会＆グリーティング"
-    url: "https://www.newcoast.jp/event/20261118264/"
+  - name: "ニューコースト新浦安｜12月年末クリエイターズファクトリー（26・27日）"
+    url: "https://www.newcoast.jp/event/20261223274/"
   - name: "ニューコースト新浦安｜イベント・トピックス"
     url: "https://www.newcoast.jp/event/"
-  - name: "ニューコースト新浦安｜クリスマスおはなし会"
-    url: "https://www.newcoast.jp/event/20261204270/"
   - name: "ニューコースト新浦安｜Nativeのお花教室 お正月のお飾り"
     url: "https://www.newcoast.jp/event/20261202269/"
   - name: "ニューコースト新浦安｜2026年度 年末年始営業時間のご案内"
-    url: "https://www.newcoast.jp/event/20261219268/"
+    url: "https://www.newcoast.jp/event/20261223268/"
 hideEventBox: true
 draft: false
 ---
@@ -100,7 +94,7 @@ draft: false
 
 <p>12月26日と27日は1階センターコートでアクセサリーや雑貨を作れます。時間は両日11時から17時までで、最終受付は16時30分です。参加費は材料費込みで税込500円からです。</p>
 
-<p>26日は同じ会場で「Nativeのお正月飾り作り」も開きます。こちらは事前予約制で6,600円。作りたいものに合わせて、<a href="https://www.newcoast.jp/event/20261216274/" target="_blank" rel="noopener" data-nodal>クリエイターズファクトリーの開催案内</a>と各教室の参加条件をご確認ください。</p>
+<p>2026年12月24日確認。<a href="https://www.newcoast.jp/event/20261223274/" target="_blank" rel="noopener" data-nodal>施設公式・クリエイターズファクトリーの開催案内</a>／<a href="https://www.newcoast.jp/event/" target="_blank" rel="noopener" data-nodal>イベント一覧</a></p>
 
 ### 12月26日（土）｜Nativeのお正月飾り作り
 
@@ -116,9 +110,9 @@ draft: false
 | 申込方法 | 店頭または電話で事前予約 |
 | 問い合わせ | 047-314-1020 |
 
-自宅で新年を迎える準備として、お正月飾りを手作りする体験ができます。参加を希望する方は、事前に予約状況をご確認ください。
+クリエイターズファクトリーとは別の教室です。空き状況はネイティブフラワーイーダ新浦安店に直接ご確認ください。
 
-2026年12月6日確認。[施設公式・Nativeのお花教室](https://www.newcoast.jp/event/20261202269/)
+2026年12月24日確認。[施設公式・Nativeのお花教室](https://www.newcoast.jp/event/20261202269/)
 
 ## 開催予定日・時刻を過ぎたイベント
 
@@ -126,19 +120,17 @@ draft: false
 
 **12月19日（土）の催し**
 
-<p><a href="https://www.newcoast.jp/event/20261204270/" target="_blank" rel="noopener" data-nodal>ときわ書房のクリスマスおはなし会</a>は、13時と15時の両方の開始予定時刻を過ぎました。</p>
+<p>ときわ書房のクリスマスおはなし会は、13時と15時の両方の開始予定時刻を過ぎました。</p>
 
-<p>1階センターコートの<a href="https://www.newcoast.jp/event/20261130267/" target="_blank" rel="noopener" data-nodal>クリエイターズファクトリー</a>は、<strong>12月19日分の最終受付予定時刻（16時30分）を過ぎました</strong>。施設が案内していた開催時間は11時から17時までです。</p>
+<p>1階センターコートのクリエイターズファクトリーは、<strong>12月19日分の最終受付予定時刻（16時30分）を過ぎました</strong>。施設が案内していた開催時間は11時から17時までです。</p>
 
 12月13日のサンタクロース撮影会は、13:00と15:30の2回が予定されていました。1階センターコートのクリスマスツリー前で、各回約50人、合計100人を対象に無料撮影会を行うという案内でした。整理券の配布開始予定時刻は9:00です。
 
-[施設公式・サンタクロース撮影会とグリーティング](https://www.newcoast.jp/event/20261118264/)
-
-12月5日（土）・6日（日）のふわふわ遊具は、施設が案内した受付期間を過ぎました。[施設の開催案内](https://www.newcoast.jp/event/20261118265/)
+12月5日（土）・6日（日）のふわふわ遊具は、施設が案内した受付期間を過ぎました。
 
 ## 最近変わったお店・これから営業時間が変わるお店
 
-3階のカーブスについて、施設が案内した臨時休業の対象日は12月7日（月）です。[施設の臨時休業案内](https://www.newcoast.jp/information/20261106109/)
+3階のカーブスについて、施設が案内した臨時休業の対象日は12月7日（月）です。
 
 **3階に麻辣湯天宝がオープン。** 7月19日（日）に開店した麻辣湯の専門店です。好きな具材を選び、辛さを6段階から指定できます。施設のショップガイドにも掲載中です。[施設の店舗案内](https://www.newcoast.jp/shop/tenpo/)／[浦安ぽーたるの既報・開店時の様子と注文方法](/posts/malatang-tenpo-newcoast-shinurayasu-open/)
 
