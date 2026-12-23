@@ -1,0 +1,75 @@
+{{- if not (.Page.Store.Get "leafletOnce") }}
+{{- .Page.Store.Set "leafletOnce" true }}
+<script>
+(function(){
+  if(window.urayasuMap) return;
+  const cdn='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/';
+  const assets=new Map();
+  function load(ext){
+    if(!assets.has(ext)){
+      const el=document.createElement(ext==='js'?'script':'link');
+      const url=cdn+'leaflet.min.'+ext;
+      if(ext==='js') el.src=url;
+      else {el.rel='stylesheet'; el.href=url;}
+      assets.set(ext,new Promise((resolve,reject)=>{
+        el.onload=resolve;
+        el.onerror=()=>{assets.delete(ext);el.remove();reject(new Error(ext));};
+        document.head.appendChild(el);
+      }));
+    }
+    return assets.get(ext);
+  }
+  const messages={{ index (dict
+    "ja" (slice "地図を読み込んでいます…" "地図を表示できません。" "再読み込み")
+    "en" (slice "Loading map…" "Map unavailable." "Retry")
+    "zh" (slice "正在加载地图…" "无法显示地图。" "重新加载")
+    "zh-tw" (slice "正在載入地圖…" "無法顯示地圖。" "重新載入")
+    "ko" (slice "지도를 불러오는 중…" "지도를 표시할 수 없습니다." "다시 시도")
+  ) .Page.Language.Lang }};
+  window.urayasuMap=function(id,init){
+    const target=document.getElementById(id);
+    if(target.dataset.mapState) return;
+    let io, layer, failed=false;
+    const notice=target.parentElement.querySelector('.fm-notice');
+    const retry=notice.querySelector('button');
+    retry.textContent=messages[2];
+    retry.onclick=start;
+    const state=v=>{
+      target.dataset.mapState=v;
+      const error=v.endsWith('error');
+      notice.hidden=!error && v!=='loading' && v!=='tiles';
+      notice.querySelector('span').textContent=notice.hidden?'':messages[error?1:0];
+      retry.hidden=!error;
+    };
+    state('idle');
+    function tiles(map,zoom){
+      layer=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:zoom
+      });
+      layer.on('loading',()=>{failed=false;});
+      layer.on('tileerror',()=>{failed=true;state('tile-error');});
+      layer.on('load',()=>{if(!failed) state('ready');});
+      layer.addTo(map);
+
+    }
+    async function start(){
+      const s=target.dataset.mapState;
+      if(s==='tile-error'){state('tiles');layer.redraw();return;}
+      if(s!=='idle'&&s!=='library-error')return;
+      if(io) io.disconnect();
+      state('loading');
+      try { await Promise.all([load('css'),load('js')]); }
+      catch(e){state('library-error');return;}
+      state('tiles');init(tiles);
+    }
+    if('IntersectionObserver' in window){
+      io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)) start();},{rootMargin:'160px 0px'});
+      io.observe(target);
+    } else start();
+    window.addEventListener('online',()=>{if(target.dataset.mapState.endsWith('error'))start();});
+    window.addEventListener('pageshow',e=>{if(e.persisted && target.dataset.mapState.endsWith('error'))start();});
+    return start;
+  };
+})();
+</script>
+{{- end }}
