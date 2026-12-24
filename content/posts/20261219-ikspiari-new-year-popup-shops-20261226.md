@@ -10,18 +10,25 @@ tags:
   - "期間限定ショップ"
   - "まめや金澤萬久"
   - "年越しそば"
-description: "舞浜のイクスピアリ2階に12月26日から2027年1月4日まで、土産物と和洋菓子の期間限定店が登場。未年にちなんだ金かすてらや干支飾りが並び、12月30日・31日には「凜や」のへぎ蕎麦も数量限定で販売します。"
+description: "舞浜のイクスピアリ2階では、12月26日からの年末年始限定2店に続き、28日からカルビープラスが登場します。3店がそろうのは1月4日まで。カルビープラスは1月31日まで菓子を販売し、フードやドリンクの提供はありません。"
 cover:
   image: "/images/posts/ikspiari-common.jpg"
   alt: "イクスピアリの共通イメージ"
 shopStatus: "popup"
 shopDate: "2026-12-26"
+lastmod: "2026-12-24T19:04:16+09:00"
 draft: false
 ---
 
-<p>舞浜のイクスピアリ（浦安市舞浜1-4）に12月26日（土）から2027年1月4日（月）まで、年末年始の手土産を扱う2店が出店します。場所はいずれも2階のトレイダーズ・パッセージです。</p>
+<p>舞浜のイクスピアリ（浦安市舞浜1-4）に12月26日（土）から2027年1月4日（月）まで、年末年始の手土産を扱う2店が出店します。同じ2階トレイダーズ・パッセージに、12月28日（月）からは「カルビープラス」も加わります。</p>
 
 <p>※アイキャッチ画像はAI生成によるイクスピアリの共通イメージです。</p>
+
+<h2>3店を一緒に回れるのは12月28日から1月4日まで</h2>
+
+<p>まめや金澤萬久とTOBI・BITOは1月4日で出店を終えます。カルビープラスはその後も1月31日（日）まで営業する予定です。</p>
+
+<p>カルビープラスの売り場には、限定のポテトチップスなどのお菓子が並びます。会場で調理するフードメニューやドリンクの販売はありません。</p>
 
 <h2>ひつじを3頭切り抜ける金かすてら</h2>
 
@@ -41,6 +48,7 @@ draft: false
 
 <h2>参考情報</h2>
 <ul>
-<li><a href="https://www.ikspiari.com/gourmet/shops/pp10/index.html" target="_blank" rel="noopener">イクスピアリ｜TOBI・BITO SOUVENIR TOKYO POP-UP STORE</a></li>
-<li><a href="https://www.ikspiari.com/shop/shops/f002/index.html" target="_blank" rel="noopener">イクスピアリ｜まめや金澤萬久</a></li>
+<li><a href="https://www.ikspiari.com/gourmet/shops/pp10/index.html" target="_blank" rel="noopener" data-nodal>イクスピアリ｜TOBI・BITO SOUVENIR TOKYO POP-UP STORE</a></li>
+<li><a href="https://www.ikspiari.com/shop/shops/f002/index.html" target="_blank" rel="noopener" data-nodal>イクスピアリ｜まめや金澤萬久</a></li>
+<li><a href="https://www.ikspiari.com/gourmet/shops/p018/index.html" target="_blank" rel="noopener" data-nodal>イクスピアリ｜カルビープラス</a></li>
 </ul>
