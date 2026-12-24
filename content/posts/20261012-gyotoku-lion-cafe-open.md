@@ -28,7 +28,7 @@ sources:
     url: "https://www.baychiba.info/blog/news/85867/"
   - name: "ベイちばinfo 開店情報"
     url: "https://www.baychiba.info/blog/news/85794/"
-lastmod: "2026-12-24T19:04:16+09:00"
+lastmod: "2026-12-24T19:11:58+09:00"
 draft: false
 ---
 

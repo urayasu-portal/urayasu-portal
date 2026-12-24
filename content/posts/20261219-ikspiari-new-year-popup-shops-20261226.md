@@ -1,5 +1,5 @@
 ---
-title: "【浦安】イクスピアリに年末年始限定の2店、30・31日はへぎ蕎麦も"
+title: "【舞浜】イクスピアリに年末年始の限定3店、カルビープラスは1月末まで"
 date: 2026-12-19T17:56:00+09:00
 slug: "ikspiari-new-year-popup-shops-20261226"
 categories:
@@ -16,7 +16,7 @@ cover:
   alt: "イクスピアリの共通イメージ"
 shopStatus: "popup"
 shopDate: "2026-12-26"
-lastmod: "2026-12-24T19:04:16+09:00"
+lastmod: "2026-12-24T19:11:58+09:00"
 draft: false
 ---
 

@@ -24,7 +24,7 @@ sources:
     url: "https://form.ur-net.go.jp/public/fd7c34d1e05d6af9bdad876122d684111e5e0a73e123c88c6492e71fa3f6796b"
   - name: "MY浦安｜浦安UR子育てサポーター・活動拠点"
     url: "https://myurayasu.genki365.net/group_999/aboutus.html"
-lastmod: "2026-12-24T19:04:16+09:00"
+lastmod: "2026-12-24T19:11:58+09:00"
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sources:
     url: "https://www.jpki.go.jp/download/howto_iphone/certificate_p02.html"
   - name: "浦安市｜マイナンバーカードの署名用電子証明書の意図しない失効について"
     url: "https://www.city.urayasu.lg.jp/todokede/testuduki/1020999/1049598.html"
-lastmod: "2026-12-24T19:04:16+09:00"
+lastmod: "2026-12-24T19:11:58+09:00"
 draft: false
 ---
 

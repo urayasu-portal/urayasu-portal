@@ -1,7 +1,7 @@
 ---
-title: "【浦安市】窓の断熱改修や蓄電池などの補助金、予算残額5％に"
+title: "【浦安市】窓の断熱改修や蓄電池の補助金、12月24日で受付終了"
 date: 2026-12-14T19:01:00+09:00
-lastmod: "2026-12-24T19:04:16+09:00"
+lastmod: "2026-12-24T19:11:58+09:00"
 slug: "urayasu-decarbonization-subsidy-budget-2026"
 categories:
   - "ニュース"

@@ -30,7 +30,7 @@ sources:
     url: "https://minami-gyotoku.socola-sc.jp/event/detail/261218_1.html"
   - name: "ソコラ南行徳｜店舗別営業時間と駐車場（PDF）"
     url: "https://minami-gyotoku.socola-sc.jp/_statics_cms/event/detail/261218/business_hours.pdf"
-lastmod: "2026-12-24T19:04:16+09:00"
+lastmod: "2026-12-24T19:11:58+09:00"
 draft: false
 ---
 
