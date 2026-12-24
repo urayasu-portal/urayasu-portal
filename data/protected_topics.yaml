@@ -1,0 +1,9 @@
+# 支援・急病・介護・防災・学校手続きなど、編集時に除外を確認した記事。値は実用ガイドのCTA識別子。
+by_path:
+  /posts/higashino-baby-salon-december-2026/: kosodate_guide
+  /posts/urayasu-multilingual-disaster-support-202701/: life_guide
+  /posts/urayasu-umoni-carer-survey-202612/: life_guide
+  /posts/urayasu-welcome-baby-class-202701/: kosodate_guide
+  /posts/urayasu-school-entrance-grant-2027/: kosodate_guide
+  /posts/urayasu-postpartum-care-tokyo-bay-2026/: kosodate_guide
+  /posts/urayasu-disaster-prevention-drill-20261115/: life_guide
