@@ -10,12 +10,12 @@ tags:
   - "サッカー"
   - "スポーツ"
   - "浦安"
-description: "ブリオベッカ浦安・市川は12月12日のJFL第16節で横河武蔵野FCに1対0で勝利し、勝ち点22となりました。JFLが前日に発表した今季終了後の降格方式変更と、12月20日に予定される次節情報も紹介します。"
+description: "ブリオベッカ浦安・市川は12月12日のJFL第16節で横河武蔵野FCに1対0で勝利し、勝ち点22となりました。JFLが前日に発表した今季終了後の降格方式変更と、12月20日の年内最終戦結果へのリンクも掲載しています。"
 cover:
   image: "/images/posts/burio.jpg"
   alt: "ブリオベッカ浦安・市川のロゴ"
 draft: false
-lastmod: 2026-12-15T19:33:00+09:00
+lastmod: 2026-12-24T08:05:00+09:00
 ---
 <p>サッカーJFLのブリオベッカ浦安・市川は12月12日、第16節で横河武蔵野FCと対戦し、1対0で勝利しました。</p>
 
@@ -38,13 +38,14 @@ lastmod: 2026-12-15T19:33:00+09:00
 
 <p>シーズン移行に伴う日程の違いを考慮し、今季終了後のJFLから地域リーグへの降格は行わず、来季は18チームで開催されます。</p>
 
-<h2>年内最後の公式戦は12月20日</h2>
-<p>次節は12月20日（日）13時から、宮崎県都城市のKUROKIRI STADIUMでミネベアミツミFCと対戦します。</p>
+<h2>12月20日の年内最終戦</h2>
+<p>12月20日（日）の年内最終戦では、宮崎県都城市のKUROKIRI STADIUMでミネベアミツミFCと対戦し、2対3で敗れました。<a href="/posts/briobecca-urayasu-minebeamitsumi-jfl-20261220/">12月20日の試合結果はこちら</a>。</p>
 
 <p>翌12月13日（日）に明海大学浦安キャンパスで行われた<a href="/posts/briobecca-meikai-training-match-20261213/">明海大学との公開練習試合</a>は、豊島朱凌選手のゴールで浦安が1対0で勝ちました。</p>
 
 <h2>参考情報</h2>
 <ul>
+<li><a href="https://www.jfl.or.jp/jfl-pc/view/s.php?a=2617&amp;f=2026A0011717_spc.html" target="_blank" rel="noopener" data-nodal>JFL公式｜12月20日の試合速報</a></li>
 <li><a href="https://www.jfl.or.jp/jfl-pc/view/s.php?a=871&amp;f=top_spc.html" target="_blank" rel="noopener">JFL公式｜試合速報</a></li>
 <li><a href="https://www.jfl.or.jp/jfl-pc/view/s.php?a=2592" target="_blank" rel="noopener">JFL公式｜順位表</a></li>
 <li><a href="https://www.jfl.or.jp/jfl-pc/view/s.php?a=2678" target="_blank" rel="noopener">JFL公式｜第28回JFL終了後の入れ替え方式の変更</a></li>
