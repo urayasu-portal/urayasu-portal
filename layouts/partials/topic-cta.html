@@ -20,6 +20,7 @@
 {{- end }}
 {{- if eq $page.Section "posts" }}
 {{- $cfg := hugo.Data.affiliate_ctas }}
+{{- $protectedTopic := index (hugo.Data.protected_topics.by_path | default dict) $page.RelPermalink }}
 {{- $pageTags := $page.Params.tags | default slice }}
 {{- $ctaIds := slice }}
 
@@ -37,8 +38,10 @@
 {{- end }}
 
 {{- $ctaId := index $ctaIds 0 | default "" }}
+{{- /* 支援記事は舞浜等のタグより実用ガイドを先に選ぶ。外部URL・旅行予約先への誤設定は出力しない。 */}}
+{{- if $protectedTopic }}{{- $ctaId = $protectedTopic }}{{- end }}
 {{- $cta := index $cfg.ctas $ctaId }}
-{{- if and $cta $cta.url }}
+{{- if and $cta $cta.url (or (not $protectedTopic) (and (eq $cta.type "internal") (hasPrefix $cta.url "/life-guide/"))) }}
 {{- $isInline := eq $variant "inline" }}
 {{- /* 本文中は yaml で inline: false を指定した CTA を出さない */}}
 {{- if or (not $isInline) (ne $cta.inline false) }}
