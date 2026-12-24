@@ -1,9 +1,9 @@
 ---
-title: "新浦安駅のバス乗り場ガイド｜南口A〜H・北口・空港バスJの行き先別一覧"
+title: "新浦安駅のバス乗り場マップ｜南口A〜H・北口J〜Lの場所と空港バスの乗り方"
 translationKey: "bus-noriba-shinurayasu"
 date: 2026-09-30T20:00:00+09:00
-lastmod: 2026-10-01
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 guideParent: "/life-guide/bus-noriba"
 newsTags: ["新浦安駅", "路線バス", "シャトルバス", "おさんぽバス"]
 categories:
@@ -16,162 +16,206 @@ tags:
   - 移動
   - 浦安市
 summary: true
-description: "新浦安駅の南口バスターミナルA〜G、シンボルロード沿いH、北口の乗り場を行き先から整理。浦安駅入口行きはHの3・11・18、北口の2・5、南口Aの5。空港リムジンは2026年10月1日から北口Jです。おさんぽバスの道順も案内します。"
-checkDate: "2026年10月1日"
+description: "南口でイオンに向かうと、MONA側にD・C・B・A、向かいにE・F・Gが並びます。浦安駅入口行きの3・11・18系統はシンボルロード沿いのH、羽田・成田空港行きは北口Jです。"
+checkDate: "2026年12月25日"
 images: ["/images/og-guides.png"]
 sources:
-  - name: "京成バスグループ 系統・時刻表・のりば検索"
+  - name: "京成電鉄バスグループ「バス路線図 ⑧浦安エリア」新浦安駅のりば図・系統表（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
+  - name: "京成バスナビ「新浦安駅」南口A〜Hの時刻表"
     url: "https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020619"
-  - name: "京成バスグループ 新浦安駅北口の公式一覧"
+  - name: "京成バスナビ「新浦安駅北口」の時刻表"
     url: "https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020668"
-  - name: "京成バス 千鳥営業所 路線図（PDF）"
-    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf"
-  - name: "東京空港交通 新浦安駅の乗車停留所移設案内（2026年10月1日）"
+  - name: "京成バス千葉ウエスト 新浦安駅北口Jの移設図（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf"
+  - name: "東京空港交通 新浦安駅の空港行き乗り場変更案内"
     url: "https://www.limousinebus.co.jp/ja/information/detail/c8j66a6xjrkwb8izdoe2v9gz/"
   - name: "東京空港交通 新浦安駅の停留所案内"
     url: "https://www.limousinebus.co.jp/ja/busstop/detail/ShinUrayasuStation/"
-  - name: "浦安市 おさんぽバス（路線図・時刻表等）"
+  - name: "浦安市 おさんぽバスの路線図と時刻表"
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
   - name: "浦安市文化会館 新浦安駅のおさんぽバス乗り場のご案内"
     url: "https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004544.html"
+  - name: "京成バス千葉ウエスト 1・5・24・38系統の運行便数の見直し（2026年12月26日から）"
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/"
+  - name: "京成バス千葉ウエスト 千鳥営業所の路線図（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf"
 faq:
-  - q: "新浦安駅のバス乗り場はどこにありますか？"
-    a: "南口バスターミナルのA〜G、南口側のシンボルロード沿いH、北口に分かれています。羽田空港・成田空港行きのリムジンバスは2026年10月1日から北口Jです。"
+  - q: "新浦安駅の南口でA〜Gはどの順に並んでいますか？"
+    a: "駅前行政サービスセンター側からイオンに向かって、MONA側はD・C・B・A、向かいの列はE・F・Gの順です。Aの先におさんぽバスの乗り場があります。"
+  - q: "新浦安駅のH乗り場はどこですか？"
+    a: "南口のロータリーを出て、駅前行政サービスセンターの先にあるシンボルロード沿い、京葉線の高架付近です。3・11・18系統が浦安駅入口へ、23系統が舞浜駅へ向かいます。"
   - q: "新浦安駅から浦安駅へはどの乗り場ですか？"
-    a: "3・11・18系統の浦安駅入口行きはHです。北口は公式検索の02が2系統、03が5系統で、南口Aにも5系統があります。Aの1系統は浦安駅東口経由の北栄循環で、医療センター経由便や浦安駅入口止まりもあります。行き先の注記を確認してください。"
+    a: "浦安駅入口へは南口側のHから3・11・18系統、南口Aと北口Jから5系統、北口Kから2系統が出ます。浦安駅東口へは南口Aの1系統です。"
   - q: "新浦安駅から舞浜駅へはどの乗り場ですか？"
-    a: "南口Bの14系統、北口の公式検索05の14系統などがあります。Hには23系統の舞浜駅行きもありますが、運行日・時刻を確認してください。おさんぽバス舞浜線は市内を回るため約60分かかります。"
-  - q: "新浦安駅から羽田空港・成田空港へのリムジンバスはどこから乗りますか？"
-    a: "2026年10月1日の始発から新浦安駅北口Jです。シンボルロード沿いHから北口の新しいバス停へ移りました。東京空港交通の移設案内の地図で位置を確認してください。"
+    a: "南口Bの14系統、Hの23系統、北口Jの2・14・23系統で「舞浜駅」行きを選びます。おさんぽバス舞浜線は南口の★から乗れます。"
+  - q: "新浦安駅から羽田空港・成田空港行きのバスはどこから乗りますか？"
+    a: "2026年10月1日から北口Jです。北口を出て浦安ブライトンホテル東京ベイ側に進み、駅側の歩道で空港行きの標識を探してください。一般路線バスとおさんぽバスはそれぞれ停車位置が違います。"
 ---
 
-<p>JR京葉線の新浦安駅は、<strong>南口にバスターミナル</strong>があり、市内の高洲・日の出・明海方面や、行徳・本八幡方面へのバスが発着します。浦安駅入口行きは<strong>南口側のH</strong>と<strong>北口</strong>などに分かれ、系統ごとに乗り場が違います。この記事は、<strong>行き先からのりばを逆引きできる</strong>ように作りました。</p>
+<h2 id="map" style="margin-top:0;scroll-margin-top:10rem">新浦安駅の乗り場マップ｜南口と北口</h2>
 
-<div class="lg-art-keypoints">
-  <div class="lg-art-keypoints-title">この記事でわかること</div>
-  <ul>
-    <li>南口バスターミナルA〜G・シンボルロード沿いHから出る系統と行き先</li>
-    <li>浦安駅入口行きのH・北口・南口Aの違い</li>
-    <li>おさんぽバス、空港リムジンバス、墓地公園シャトルの乗り場</li>
-  </ul>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:16px;align-items:start">
+<div>
+<figure style="margin:0">
+  <a href="/images/life-guide/shinurayasu-station-bus-map.webp" target="_blank" rel="noopener" aria-label="新浦安駅の地図を拡大する（新しいタブ）"><img src="/images/life-guide/shinurayasu-station-bus-map.webp" alt="新浦安駅の乗り場。線路の右下が南口。駅前行政サービスセンターからイオン方向にD・C・B・AとE・F・Gの2列。Aの先に★、右上にH。線路の左上が北口で、駅側にJ、道路の向かいにK・L。" width="553" height="551" fetchpriority="high" style="width:100%;max-width:553px;height:auto;margin:0 auto;border-radius:0"></a>
+  <figcaption><a href="/images/life-guide/shinurayasu-station-bus-map.webp" target="_blank" rel="noopener">地図を拡大</a>　｜　出典 <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」</a>より抜粋</figcaption>
+</figure>
+<p style="margin:8px 0 0;line-height:1.6;font-size:.94em"><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf" target="_blank" rel="noopener">北口Jの移設後の地図（PDF）</a>　／　<a href="#airport">空港バスへ</a></p>
+</div>
+<div>
+<p style="margin-bottom:8px"><strong>改札を出て右が南口</strong>です。イオンとMONAを目印にしてください。北口の目印はオリエンタルホテル 東京ベイです。</p>
+<dl style="display:block;margin:0">
+  <dt id="stop-dcba" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0 .5em;text-align:center;line-height:1.8;margin-right:.5em">D・C・B・A</span>南口・MONA側</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 0;line-height:1.6">駅前行政サービスセンターからイオンに向かって、<a href="#hinode">Dは総合公園、Cは日の出七丁目</a>、<a href="#maihama">Bは舞浜駅</a>、<a href="#urayasu">Aは浦安駅</a>方面です。</dd>
+  <dt id="stop-efg" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0 .5em;text-align:center;line-height:1.8;margin-right:.5em">E・F・G</span>向かいの列</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 0;line-height:1.6"><a href="#takasu">E・Fは高洲方面</a>。その先の<a href="#gyotoku">Gは行徳・本八幡方面</a>です。</dd>
+  <dt id="stop-star" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">★</span>Aの先、イオン寄り</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6"><a href="#osanpo">おさんぽバス</a>の3路線が発着します。</dd>
+  <dt id="stop-h" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">H</span>ロータリーの外</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6">駅前行政サービスセンターの先、シンボルロード沿いの高架付近です。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200210-13" target="_blank" rel="noopener">3・11・18系統は浦安駅入口行き</a>です。</dd>
+  <dt id="stop-jkl" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#bb0045;color:#fff;border-radius:1em;min-width:1.8em;padding:0 .5em;text-align:center;line-height:1.8;margin-right:.5em">J・K・L</span>北口の駅前道路</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 0;line-height:1.6">駅側がJ。道路の向かいにKとLがあります。<a href="#north">北口の行き先と時刻表</a>へ。</dd>
+</dl>
+</div>
 </div>
 
-<h2 id="branch">行き先から選ぶ</h2>
+{{< note >}}**羽田・成田空港行きは北口Jです。** 北口Jは2026年9月14日に仮設停留所から舞浜駅方向へ約50m移り、10月1日に空港行きもHから移りました。一般路線バス・おさんぽバス・空港バスの並びは[北口Jの移設図（PDF）](https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf)で確認できます。{{< /note >}}
+
+<details style="border:1px solid var(--up-border);border-radius:8px;padding:10px 14px;margin:16px 0">
+<summary style="cursor:pointer;font-weight:700;color:var(--up-sea)">地図と系統・行き先の一覧をまとめて見る</summary>
+<p style="margin:10px 0">図の「★」は南口のおさんぽバス、「31」は舞浜線の停留所「新浦安駅北口」です。空港バスの位置は<a href="https://www.limousinebus.co.jp/ja/information/detail/c8j66a6xjrkwb8izdoe2v9gz/" target="_blank" rel="noopener">東京空港交通の地図</a>をご覧ください。</p>
+<figure style="margin:0">
+  <a href="/images/life-guide/shinurayasu-station-bus-routes.webp" target="_blank" rel="noopener" aria-label="新浦安駅の地図と系統表を拡大する（新しいタブ）"><img src="/images/life-guide/shinurayasu-station-bus-routes.webp" alt="新浦安駅の乗り場地図と系統・行き先・経由地の一覧。南口A〜Hとおさんぽバスの★、北口J・K・L。空港バスは別の移設図を参照。" width="553" height="2679" loading="lazy" style="width:100%;max-width:553px;height:auto;margin:0 auto;border-radius:0"></a>
+  <figcaption><a href="/images/life-guide/shinurayasu-station-bus-routes.webp" target="_blank" rel="noopener">地図と系統表を拡大</a>　｜　出典 <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」</a>より抜粋</figcaption>
+</figure>
+</details>
+
+<h2 id="branch" style="scroll-margin-top:10rem">行き先から乗り場を探す</h2>
 
 <div class="lg-art-links">
-  <a class="lg-art-link" href="#urayasu">浦安駅へ<span>H・北口02・03・南口A</span></a>
-  <a class="lg-art-link" href="#maihama">舞浜駅へ<span>南口B・北口05など</span></a>
-  <a class="lg-art-link" href="#hinode">日の出・明海・総合公園へ<span>南口C・D</span></a>
-  <a class="lg-art-link" href="#takasu">高洲・高洲海浜公園へ<span>南口E・F</span></a>
-  <a class="lg-art-link" href="#gyotoku">行徳・本八幡・南行徳へ<span>G・瑞75の乗り場</span></a>
-  <a class="lg-art-link" href="#airport">羽田空港・成田空港へ<span>北口J</span></a>
+  <a class="lg-art-link" href="#urayasu">浦安駅へ<span>入口はH・A・J・K、東口はA</span></a>
+  <a class="lg-art-link" href="#maihama">舞浜駅・千鳥車庫へ<span>南口B・H、北口J</span></a>
+  <a class="lg-art-link" href="#hinode">日の出・明海・総合公園へ<span>南口C・D、クオン新浦安はB</span></a>
+  <a class="lg-art-link" href="#takasu">高洲・みなと南へ<span>南口E・F</span></a>
+  <a class="lg-art-link" href="#gyotoku">行徳・本八幡・南行徳へ<span>南口G</span></a>
+  <a class="lg-art-link" href="#airport">羽田空港・成田空港へ<span>北口Jの空港バス乗り場</span></a>
+  <a class="lg-art-link" href="#osanpo">おさんぽバスに乗る<span>南口の★、舞浜線は北口にも停車</span></a>
+  <a class="lg-art-link" href="#shuttle">墓地公園へ<span>南口Dの11系統と臨時シャトル</span></a>
 </div>
 
-<h2 id="map">のりばの全体像</h2>
+<p>各系統のリンクから時刻表を開けます。1・5・24・38系統は<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/" target="_blank" rel="noopener">2026年12月26日から運行本数が変わります</a>。乗車日を選んで確認してください。</p>
 
-<p>南口のバスターミナルは、駅前の<strong>A〜G</strong>です。<strong>H</strong>はターミナルの外、南口側のシンボルロード沿いにあります。路線バスの多くは<strong>京成バス千葉ウエスト 千鳥営業所（旧 東京ベイシティ交通）</strong>の運行です。行徳・本八幡方面は京成バス千葉ウエスト 塩浜営業所、瑞75は京成バス東京の路線です。</p>
+<h2 id="north" style="scroll-margin-top:10rem">北口J・K・Lの位置と時刻表の見方</h2>
 
-<div class="lg-art-table-wrap">
-<table class="lg-art-table">
-<thead><tr><th>のりば</th><th>系統</th><th>主な行き先</th></tr></thead>
+<p>北口を出ると、<strong>線路に沿った駅側の歩道にJ</strong>があります。道路を挟んでオリエンタルホテル 東京ベイ寄りがK、浦安ブライトンホテル東京ベイ寄りがLです。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020668" target="_blank" rel="noopener">京成バスナビの北口一覧</a>では、図のアルファベットに代わって「02」「03」などの番号が表示されます。</p>
+
+<table class="lg-art-table" style="display:table;table-layout:fixed;min-width:0;font-size:14px;word-break:normal;overflow-wrap:anywhere">
+<thead><tr><th scope="col" style="width:4em">地図</th><th scope="col">行き先と時刻表（数字は京成バスナビの表示）</th></tr></thead>
 <tbody>
-<tr><td><strong>南口A</strong></td><td>1・5</td><td>1は美浜中学校・北栄中央・浦安駅東口方面の北栄循環。医療センター経由便と浦安駅入口止まりもある。5は東野二丁目経由 浦安駅入口</td></tr>
-<tr><td><strong>南口B</strong></td><td>14・22・24・38</td><td>舞浜駅・千鳥車庫（14）、千鳥車庫（22）、富士見循環（24）、急行 明海小学校・クオン新浦安方面（38）</td></tr>
-<tr><td><strong>南口C</strong></td><td>16・17</td><td>16はプラウド新浦安パークマリーナ経由 日の出七丁目。17は日の出七丁目・ベイシティ浦安</td></tr>
-<tr><td><strong>南口D</strong></td><td>3・11・23</td><td>明海五丁目経由 総合公園など（3・23）、ベイパーク経由 総合公園・日の出南（11）。行き先表示を確認</td></tr>
-<tr><td><strong>南口E</strong></td><td>15・18</td><td>15は東京学館前経由 高洲海浜公園。18は夢海の街・潮音の街経由 高洲海浜公園／高洲北小学校</td></tr>
-<tr><td><strong>南口F</strong></td><td>10・19</td><td>10は東京学館前・高洲四丁目経由 みなと南（鉄鋼団地）。19は浦安南高校・特養ホーム経由 高洲海浜公園</td></tr>
-<tr><td><strong>南口G</strong></td><td>浦安03</td><td>ハイタウン塩浜経由 行徳駅／本八幡駅南口</td></tr>
-<tr><td><strong>H（南口側・シンボルロード沿い）</strong></td><td>3・11・18・23</td><td>3・11・18は消防本部前経由 浦安駅入口。23は順天堂病院前経由 舞浜駅（運行日・時刻を確認）</td></tr>
-<tr><td><strong>北口02（公式検索の表示）</strong></td><td>2</td><td>浦安駅入口</td></tr>
-<tr><td><strong>北口03（公式検索の表示）</strong></td><td>5</td><td>東海大浦安高校前経由 浦安駅入口</td></tr>
-<tr><td><strong>瑞75の乗り場</strong></td><td>瑞75</td><td>京成バス東京。南行徳駅経由 江戸川スポーツランド。位置は公式のりば地図で確認</td></tr>
-<tr><td><strong>北口J（空港行き）</strong></td><td>リムジンバス</td><td>羽田空港・成田空港。2026年10月1日始発から使用</td></tr>
+<tr><th scope="row">J</th><td><strong>舞浜駅・千鳥車庫</strong>へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200274-2" target="_blank" rel="noopener">14系統（05）</a>と<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200206-7" target="_blank" rel="noopener">2・22・23系統（10）</a>。22系統は千鳥車庫行き、23系統は舞浜駅行きです。<br><strong>浦安駅入口</strong>へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200227-2" target="_blank" rel="noopener">5系統（03）</a>、<strong>富士見循環</strong>は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200304-2" target="_blank" rel="noopener">24系統（07）</a>です。</td></tr>
+<tr><th scope="row">K</th><td><strong>浦安駅入口</strong>へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200205-12" target="_blank" rel="noopener">2系統（02）</a>。おさんぽバス舞浜線は新浦安駅行きです。</td></tr>
+<tr><th scope="row">L</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200228-16" target="_blank" rel="noopener">新浦安駅方面（06）</a>。5・14・22・24系統は南口の「新浦安駅」まで。23系統は新浦安駅を経由して総合公園へ向かいます。</td></tr>
 </tbody>
 </table>
-</div>
 
-<p><strong>3・11・18の浦安駅入口行きはH</strong>です。総合公園方面のD、高洲方面のEとは別の位置なので、系統番号だけでなく行き先も確認してください。北口の路線バスの番号は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020668" target="_blank" rel="noopener">公式検索の「新浦安駅北口」</a>で使われる表記です。現地の表示と合わせてのりば地図を確認してください。</p>
+<h2 id="airport" style="scroll-margin-top:10rem">羽田空港・成田空港へは北口J</h2>
 
-<p><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020619#pole-map" target="_blank" rel="noopener">南口側の公式のりば地図</a>／<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020224#pole-map" target="_blank" rel="noopener">瑞75の公式案内</a></p>
+<p>北口を出て<strong>浦安ブライトンホテル東京ベイの方向</strong>へ進み、駅側の歩道で空港行きの標識を探します。一般路線バスとおさんぽバスの停車位置も近いので、<a href="https://www.limousinebus.co.jp/ja/information/detail/c8j66a6xjrkwb8izdoe2v9gz/" target="_blank" rel="noopener">空港行きの乗り場地図</a>と<a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf" target="_blank" rel="noopener">3つの停車位置を示す図（PDF）</a>を見比べると分かりやすいです。</p>
 
-{{< map q="新浦安駅 バスターミナル" >}}
+<p>羽田空港までは大人{{< fact "limousine.haneda_fare" >}}です。出発時刻と運賃は<a href="https://www.keiseibus.co.jp/express-bus/90212-2/" target="_blank" rel="noopener">羽田空港行き</a>、<a href="https://www.keiseibus.co.jp/express-bus/90102-2/" target="_blank" rel="noopener">成田空港行き</a>の各路線案内で「新浦安駅」の欄をご覧ください。</p>
 
-<h2 id="urayasu">浦安駅方面（H・北口・南口A）</h2>
+<p><a href="#map">↑ 乗り場マップに戻る</a>　／　<a href="#branch">行き先から探す</a></p>
 
-<p><strong>3・11・18系統の浦安駅入口行きはH</strong>から出ます。Hは南口バスターミナルの外、シンボルロード沿いの乗り場です。北口から乗る場合は、公式検索の<strong>02が2系統、03が5系統</strong>です。5系統は南口Aからも浦安駅入口へ向かいます。</p>
+<h2 id="urayasu" style="scroll-margin-top:10rem">浦安駅入口・浦安駅東口へ</h2>
 
-<p><strong>南口Aの1系統</strong>は北栄循環で、浦安駅東口を経由します。時刻表の<strong>「医療」は東京ベイ医療センター方面、「浦」は浦安駅入口止まり</strong>です。無印の便を含め、目的地に合う便を選んでください。</p>
+<p><strong>3・11・18系統で浦安駅へ向かうならH</strong>です。Dの3・11系統は明海方面、Eの18系統は高洲方面へ走ります。</p>
 
-<p>浦安駅入口行きの降り場と、1系統が経由する浦安駅東口は別の停留所です。浦安駅側の位置は<a href="/life-guide/urayasu-station-bus-noriba/">浦安駅のバス乗り場ガイド</a>にまとめています。</p>
+<table class="lg-art-table" style="display:table;table-layout:fixed;min-width:0;font-size:14px;word-break:normal;overflow-wrap:anywhere">
+<thead><tr><th scope="col" style="width:5.5em">乗り場</th><th scope="col">浦安駅までの経由地と行き先</th></tr></thead>
+<tbody>
+<tr><th scope="row">H</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200210-13" target="_blank" rel="noopener">3・11・18系統</a>は消防本部前経由で浦安駅入口へ。時刻表の「ま」は舞浜駅行きです。</td></tr>
+<tr><th scope="row">南口A<br>北口J</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200227-1" target="_blank" rel="noopener">Aの5系統</a>と<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200227-2" target="_blank" rel="noopener">Jの5系統</a>は東海大浦安高校前経由。「と」は東海大浦安高校前、「中央」は東野中央止まりです。</td></tr>
+<tr><th scope="row">北口K</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200205-12" target="_blank" rel="noopener">2系統</a>は海楽・消防本部前経由で浦安駅入口へ。舞浜駅方面の2系統はJです。</td></tr>
+<tr><th scope="row">南口A</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200202-1" target="_blank" rel="noopener">1系統</a>は北栄中央を通って<strong>浦安駅東口</strong>へ。「医療」は東京ベイ医療センター方面、「浦」は浦安駅入口まで走ります。</td></tr>
+</tbody>
+</table>
 
-<h2 id="maihama">舞浜駅方面（南口B・北口05など）</h2>
+<p>降りる場所は<a href="/life-guide/urayasu-station-bus-noriba/#map">浦安駅の乗り場マップ</a>で確認できます。</p>
 
-<p><strong>南口Bの14系統</strong>（弁天・富岡線）が舞浜駅へ行きます。北口にも14系統があり、公式検索では<strong>05</strong>です。千鳥車庫止まりの便もあるので、行き先表示を確認してください。</p>
+<h2 id="maihama" style="scroll-margin-top:10rem">舞浜駅・千鳥車庫・富士見へ</h2>
 
-<p>Hには23系統の舞浜駅行き、北口には2系統の舞浜駅行きもあります。23系統は運行日・時刻を公式時刻表で確認してください。</p>
+<p><strong>南口Bの<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200274-1" target="_blank" rel="noopener">14系統</a></strong>は順天堂病院前・弁天中央を経由します。舞浜駅へは無印の便を選びます。「ち」は千鳥車庫行きです。Hからは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200210-13" target="_blank" rel="noopener">23系統</a>の「ま」が舞浜駅行きです。</p>
 
-<p>おさんぽバス舞浜線も新浦安駅と舞浜駅を結びますが、市内の公共施設や住宅地を回るため片道約60分かかります。急ぐときは京葉線や路線バスの時刻を比較してください。</p>
+<p>北口Jからは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200206-7" target="_blank" rel="noopener">2・23系統</a>と<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200274-2" target="_blank" rel="noopener">14系統</a>に「舞浜駅」行きがあります。帰りは<a href="/life-guide/maihama-station-bus-noriba/#shinurayasu">舞浜駅南口の3番</a>から乗れます。</p>
 
-<h2 id="hinode">日の出・明海・総合公園方面（南口C・D）</h2>
+<p>千鳥東経由で千鳥車庫へ行く22系統は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200301-1" target="_blank" rel="noopener">南口B</a>と<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200206-7" target="_blank" rel="noopener">北口J</a>、富士見五丁目方面の24系統は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200304-1" target="_blank" rel="noopener">南口B</a>と<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&amp;course-sequence=0008200304-2" target="_blank" rel="noopener">北口J</a>から出ます。</p>
 
-<p>日の出方面は<strong>南口C</strong>の16・17系統（日の出線）、明海・総合公園方面は<strong>南口D</strong>の3・23系統（浦安東団地線）です。シンボルロードを通ってベイパーク・総合公園・日の出南へ行く11系統（シンボルロード線）もDから出ます。</p>
+<p><a href="#map">↑ 乗り場マップに戻る</a>　／　<a href="#branch">行き先から探す</a></p>
 
-<p>11系統の日の出南行きは、浦安市墓地公園の最寄りまで行く通年の路線です。17系統にはベイシティ浦安行きの深夜便があり、運賃は通常と異なります。時刻は公式の時刻表で確認してください。</p>
+<h2 id="hinode" style="scroll-margin-top:10rem">日の出・明海・総合公園へは南口C・D</h2>
 
-<h2 id="takasu">高洲・高洲海浜公園方面（南口E・F）</h2>
+<table class="lg-art-table" style="display:table;table-layout:fixed;min-width:0;font-size:14px;word-break:normal;overflow-wrap:anywhere">
+<thead><tr><th scope="col" style="width:4em">乗り場</th><th scope="col">行き先と経由地</th></tr></thead>
+<tbody>
+<tr><th scope="row">C</th><td><strong>日の出七丁目</strong>へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200280-1" target="_blank" rel="noopener">16系統</a>がプラウド新浦安パークマリーナ経由、<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200282-1" target="_blank" rel="noopener">17系統</a>が日の出東経由です。17系統にはベイシティ浦安行きもあります。</td></tr>
+<tr><th scope="row">D</th><td><strong>明海五丁目</strong>を経由して総合公園へ行くのは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200211-7" target="_blank" rel="noopener">3・23系統</a>。途中止まりの便もあるので終点を確認してください。</td></tr>
+<tr><th scope="row">D</th><td><strong>ベイパーク</strong>経由で総合公園へ行くのは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200257-7" target="_blank" rel="noopener">11系統</a>。「ベ」はベイパーク止まり、「ひ」は日の出南（墓地公園）行きです。</td></tr>
+<tr><th scope="row">B</th><td><strong>明海小学校・クオン新浦安</strong>方面の急行は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200316-1" target="_blank" rel="noopener">38系統</a>です。</td></tr>
+</tbody>
+</table>
 
-<p>高洲方面は<strong>南口E</strong>と<strong>南口F</strong>に分かれています。Eは15系統（潮音の街線）と18系統（明海・高洲線）、Fは10系統（高洲線）と19系統（高洲南線）です。<strong>10系統の終点はみなと南（鉄鋼団地）</strong>で、<strong>19系統は高洲海浜公園</strong>です。15・18系統にも経由地や終点の違いがあるので、目的の停留所に止まる便を公式時刻表で確認してください。</p>
+<h2 id="takasu" style="scroll-margin-top:10rem">高洲海浜公園・みなと南へは南口E・F</h2>
 
-<h2 id="gyotoku">行徳・本八幡・南行徳方面</h2>
+<p><strong>Eの<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200278-1" target="_blank" rel="noopener">15・18系統</a></strong>で高洲海浜公園へ行く場合、東京学館前を通るのが15系統、夢海の街・高洲橋・潮音の街を通るのが18系統です。18系統の「た」は高洲北小学校止まりです。</p>
 
-<p><strong>南口G</strong>の浦安03系統は、京成バス千葉ウエスト 塩浜営業所の路線です。ハイタウン塩浜を経由し、行徳駅止まりと本八幡駅南口行きがあります。</p>
+<p><strong>Fの<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200254-1" target="_blank" rel="noopener">10・19系統</a></strong>は高洲四丁目を通ります。みなと南（鉄鋼団地）へは10系統、浦安南高校・特養ホーム経由で高洲海浜公園へは19系統です。</p>
 
-<p><strong>瑞75系統</strong>は京成バス東京の路線で、南行徳駅を経由して<strong>江戸川スポーツランド</strong>へ向かいます。乗る前に<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020224" target="_blank" rel="noopener">瑞75の公式時刻表・のりば地図</a>で位置を確認してください。</p>
+<h2 id="gyotoku" style="scroll-margin-top:10rem">行徳・本八幡・南行徳へは南口G</h2>
 
-<h2 id="osanpo">おさんぽバスの乗り場</h2>
+<p>GはFの先、イオン寄りです。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200498-1" target="_blank" rel="noopener">浦安03</a>はハイタウン塩浜を通り、行徳駅止まりと本八幡駅南口行きがあります。<strong>南行徳駅</strong>へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020224&amp;course-sequence=0008200051-1" target="_blank" rel="noopener">瑞75</a>の江戸川スポーツランド行きを選びます。</p>
 
-<p>市のコミュニティバス「おさんぽバス」は、新浦安駅を起点に3路線すべてが発着します。浦安市文化会館の公式案内では、改札を出て右手のバスロータリーを見ながら左の坂を降り、イオン新浦安の方へまっすぐ進むと、左手におさんぽバスの乗り場があります。舞浜線には「新浦安駅北口」の停留所もあります。路線・運賃は<a href="/life-guide/urayasu-bus-kotsu/#osanpo">浦安市の交通・バスガイド</a>にまとめています。</p>
+<h2 id="osanpo" style="scroll-margin-top:10rem">おさんぽバスは南口の★が目印</h2>
 
-<h2 id="airport">空港リムジンバス（北口J）</h2>
+<p>改札を出て右へ進み、ロータリーに向かって左の坂を下ります。イオンに向かってまっすぐ進むと、左手に<strong>Aの隣の★</strong>があります。<a href="https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004544.html" target="_blank" rel="noopener">写真付きの道順</a>もあります。</p>
 
-<p>新浦安駅からは東京空港交通などが運行するリムジンバスが、羽田空港と成田空港へ出ています。</p>
+<p>★から医療センター線・舞浜線・じゅんかい線に乗れます。<a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf" target="_blank" rel="noopener">舞浜線（時刻表・停留所マップ）</a>では南口が「32 新浦安駅」、北口が「31 新浦安駅北口」です。北口から舞浜駅へは<a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf" target="_blank" rel="noopener">J付近のおさんぽバス乗り場</a>で待ちます。</p>
 
-{{< warn >}}<strong>2026年10月1日の始発から、空港行きの乗り場は新浦安駅北口Jです。</strong>以前のシンボルロード沿いHから移りました。北口の駅前道路沿い、浦安ブライトンホテル東京ベイ側に設けられた新しいバス停です。<a href="https://www.limousinebus.co.jp/ja/information/detail/c8j66a6xjrkwb8izdoe2v9gz/" target="_blank" rel="noopener">東京空港交通の移設案内・地図</a>で位置を確認してください。{{< /warn >}}
+<h2 id="shuttle" style="scroll-margin-top:10rem">墓地公園へは南口Dの11系統</h2>
 
-<p>移設図では一般路線バス・おさんぽバス・空港バスの停車位置が分かれています。路線バスのHは引き続き公式一覧に載っていますが、空港行きの待ち場所とは区別してください。</p>
+<p>通年で使えるのは<strong>Dの<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&amp;course-sequence=0008200257-7" target="_blank" rel="noopener">11系統</a>「日の出南（墓地公園）」行き</strong>です。お盆やお彼岸には市が無料シャトルを運行することがあります。臨時便の乗り場と時刻は、その都度、浦安市の運行案内で確認してください。</p>
 
-<p>羽田空港までの運賃は大人{{< fact "limousine.haneda_fare" >}}です。予約の要否や時刻は<a href="https://www.limousinebus.co.jp/ja/line/detail/Haneda-Shiurayasu/" target="_blank" rel="noopener">東京空港交通の路線案内</a>で確認してください。</p>
+<p><a href="#map">↑ 乗り場マップに戻る</a>　／　<a href="#branch">行き先から探す</a></p>
 
-<h2 id="shuttle">墓地公園の無料シャトルバス（お盆・お彼岸）</h2>
-
-<p>お盆やお彼岸の時期に、市が浦安駅・新浦安駅と墓地公園を結ぶ無料の臨時シャトルバスを運行することがあります。2026年のお盆は、新浦安駅の乗り場が<strong>北口のおさんぽバス舞浜線31番のりば付近</strong>で、帰りの降り場は別の場所でした。乗り場や時刻は運行のたびに変わる可能性があるため、下の「このテーマの最新ニュース」枠と市公式サイトで確認してください。</p>
-
-{{< note >}}のりばの割り当てはダイヤ改正で変わることがあります。この記事は2026年10月1日時点の情報です。出発前に<a href="https://transfer-cloud.navitime.biz/keiseibus-group/" target="_blank" rel="noopener">京成バスグループの公式検索</a>で最新ののりばを確認してください。{{< /note >}}
-
-<h2 id="faq">よくある質問</h2>
+<h2 id="faq" style="scroll-margin-top:10rem">よくある質問</h2>
 
 <div class="lg-art-faq">
-  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅のバス乗り場はどこにありますか？</div><p class="lg-art-a">南口バスターミナルのA〜G、南口側のシンボルロード沿いH、北口に分かれています。羽田空港・成田空港行きのリムジンバスは2026年10月1日から北口Jです。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅から浦安駅へはどの乗り場ですか？</div><p class="lg-art-a">3・11・18系統の浦安駅入口行きはHです。北口は公式検索の02が2系統、03が5系統で、南口Aにも5系統があります。Aの1系統は浦安駅東口経由の北栄循環で、医療センター経由便や浦安駅入口止まりもあります。行き先の注記を確認してください。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅から舞浜駅へはどの乗り場ですか？</div><p class="lg-art-a">南口Bの14系統、北口の公式検索05の14系統などがあります。Hには23系統の舞浜駅行きもありますが、運行日・時刻を確認してください。おさんぽバス舞浜線は市内を回るため約60分かかります。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅から羽田空港・成田空港へのリムジンバスはどこから乗りますか？</div><p class="lg-art-a">2026年10月1日の始発から新浦安駅北口Jです。シンボルロード沿いHから北口の新しいバス停へ移りました。東京空港交通の移設案内の地図で位置を確認してください。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅の南口でA〜Gはどの順に並んでいますか？</div><p class="lg-art-a">駅前行政サービスセンター側からイオンに向かって、MONA側はD・C・B・A、向かいの列はE・F・Gの順です。Aの先におさんぽバスの乗り場があります。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅のH乗り場はどこですか？</div><p class="lg-art-a">南口のロータリーを出て、駅前行政サービスセンターの先にあるシンボルロード沿い、京葉線の高架付近です。3・11・18系統が浦安駅入口へ、23系統が舞浜駅へ向かいます。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅から浦安駅へはどの乗り場ですか？</div><p class="lg-art-a">浦安駅入口へは南口側のHから3・11・18系統、南口Aと北口Jから5系統、北口Kから2系統が出ます。浦安駅東口へは南口Aの1系統です。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅から舞浜駅へはどの乗り場ですか？</div><p class="lg-art-a">南口Bの14系統、Hの23系統、北口Jの2・14・23系統で「舞浜駅」行きを選びます。おさんぽバス舞浜線は南口の★から乗れます。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">新浦安駅から羽田空港・成田空港行きのバスはどこから乗りますか？</div><p class="lg-art-a">2026年10月1日から北口Jです。北口を出て浦安ブライトンホテル東京ベイ側に進み、駅側の歩道で空港行きの標識を探してください。一般路線バスとおさんぽバスはそれぞれ停車位置が違います。</p></div>
 </div>
 
-<h2 id="links">公式リンク・問い合わせ先</h2>
+<h2 id="links" style="scroll-margin-top:10rem">公式の乗り場案内と時刻表</h2>
 
 <ul>
-  <li><a href="https://transfer-cloud.navitime.biz/keiseibus-group/" target="_blank" rel="noopener">京成バスグループ 系統・時刻表・のりば検索</a></li>
-  <li><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf" target="_blank" rel="noopener">京成バス 千鳥営業所 路線図（PDF）</a></li>
+  <li><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020619" target="_blank" rel="noopener">京成バスナビ「新浦安駅」南口A〜Hの時刻表</a></li>
+  <li><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020668" target="_blank" rel="noopener">京成バスナビ「新浦安駅北口」の時刻表</a></li>
+  <li><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf" target="_blank" rel="noopener">京成バス千葉ウエスト 新浦安駅北口Jの移設図（PDF）</a></li>
   <li><a href="https://www.limousinebus.co.jp/ja/busstop/detail/ShinUrayasuStation/" target="_blank" rel="noopener">東京空港交通 新浦安駅の停留所案内</a></li>
-  <li><a href="https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html" target="_blank" rel="noopener">浦安市 おさんぽバス（路線図・時刻表等）</a></li>
+  <li><a href="https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html" target="_blank" rel="noopener">浦安市 おさんぽバスの路線図と時刻表</a></li>
+  <li><a href="https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/" target="_blank" rel="noopener">京成バス千葉ウエスト 1・5・24・38系統の運行便数の見直し（2026年12月26日から）</a></li>
+  <li><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」新浦安駅のりば図・系統表（PDF）</a></li>
 </ul>
 
-<h2 id="station-nav">3駅のバス乗り場ガイド</h2>
+<p>おさんぽバスの路線と運賃は<a href="/life-guide/urayasu-bus-kotsu/">浦安市の交通・バスガイド</a>にもまとめています。</p>
+
+<h2 id="station-nav" style="scroll-margin-top:10rem">3駅のバス乗り場ガイド</h2>
 
 <div class="lg-art-links">
   <a class="lg-art-link" href="/life-guide/urayasu-station-bus-noriba/">浦安駅のバス乗り場ガイド<span>浦安駅入口A・B・D・Eと降車場</span></a>
   <a class="lg-art-link" href="/life-guide/shinurayasu-station-bus-noriba/">新浦安駅のバス乗り場ガイド<span>このページ</span></a>
-  <a class="lg-art-link" href="/life-guide/maihama-station-bus-noriba/">舞浜駅のバス乗り場ガイド<span>南口01〜04番、行き先別・ホテル送迎</span></a>
+  <a class="lg-art-link" href="/life-guide/maihama-station-bus-noriba/">舞浜駅のバス乗り場ガイド<span>南口1〜5番とホテル送迎C-3</span></a>
   <a class="lg-art-link" href="/life-guide/bus-noriba/">駅別バス乗り場ガイド（入口）<span>駅から駅への早見表</span></a>
 </div>

@@ -1,9 +1,9 @@
 ---
-title: "舞浜駅のバス乗り場ガイド｜南口01〜04番・ホテル送迎C-3の行き先別一覧"
+title: "舞浜駅のバス乗り場マップ｜南口1〜5番の場所とホテル送迎C-3への行き方"
 translationKey: "bus-noriba-maihama"
 date: 2026-09-30T20:00:00+09:00
-lastmod: 2026-10-01
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 guideParent: "/life-guide/bus-noriba"
 newsTags: ["舞浜駅", "路線バス", "シャトルバス", "おさんぽバス"]
 categories:
@@ -16,158 +16,191 @@ tags:
   - 移動
   - 浦安市
 summary: true
-description: "JR京葉線舞浜駅のバス乗り場を行き先から逆引きできるように整理しました。南口バスロータリーの01〜04番のりばから出る浦安駅・新浦安駅・市川駅方面の路線バス、日和ホテル舞浜などが使うC-3、空港リムジンバスが出る東京ディズニーランドのバスターミナルとの違いをまとめています。"
-checkDate: "2026年10月1日"
+description: "舞浜駅南口を出ると、イクスピアリ寄りに2番と1番、駅舎沿いに3・4・5番が並びます。浦安駅入口へは2番の9系統、新浦安駅へは3番の14系統、おさんぽバスは5番です。"
+checkDate: "2026年12月25日"
 images: ["/images/og-guides.png"]
 sources:
-  - name: "京成バスグループ 舞浜駅の系統・時刻表・のりば一覧"
+  - name: "京成電鉄バスグループ「バス路線図 ⑧浦安エリア」舞浜駅のりば図・系統表（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
+  - name: "京成バスナビ「舞浜駅」01〜04番の時刻表"
     url: "https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617"
-  - name: "京成バス 千鳥営業所 路線図（PDF）"
+  - name: "京成バス千葉ウエスト 千鳥営業所の路線図（PDF）"
     url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf"
-  - name: "市川市 市川駅と舞浜駅を結ぶバス路線の新設"
-    url: "https://www.city.ichikawa.lg.jp/roa01/0000460810.html"
-  - name: "日和ホテル舞浜 公式送迎案内"
+  - name: "市川市 市川駅と舞浜駅を結ぶ直行バス"
+    url: "https://www.city.ichikawa.lg.jp/page/5172.html"
+  - name: "日和ホテル舞浜 南口C3の地図と道順"
     url: "https://maihama.hiyori-hotel.jp/access/by_transportation_service.html"
-  - name: "変なホテル舞浜 東京ベイ 公式アクセス"
-    url: "https://www.hennnahotel.com/maihama/access/"
-  - name: "舞浜ビューホテル 舞浜駅バス乗り場案内"
+  - name: "変なホテル舞浜 東京ベイ 南口C-3からの送迎案内"
+    url: "https://www.hennnahotel.com/maihama/news/4025/"
+  - name: "舞浜ビューホテル 舞浜駅のバス乗り場案内（PDF）"
     url: "https://www.viewhotels.co.jp/maihama/p_common/pdf/information/busstop_maihamasta.pdf"
-  - name: "東京ディズニーリゾート公式 交通アクセス"
-    url: "https://www.tokyodisneyresort.jp/tdr/access.html"
-  - name: "浦安市 おさんぽバス（路線図・時刻表等）"
+  - name: "東京ディズニーリゾート 東京ディズニーランド発のバス乗り場"
+    url: "https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/"
+  - name: "浦安市 おさんぽバスの路線図と時刻表"
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
+  - name: "浦安市 おさんぽバス舞浜線の時刻表・停留所マップ（PDF）"
+    url: "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf"
 faq:
-  - q: "舞浜駅のバス乗り場はどこにありますか？"
-    a: "路線バスは南口ロータリーの01〜04番です。ホテル送迎にはCの乗り場があり、日和ホテル舞浜や変なホテル舞浜 東京ベイなどはC-3付近を使います。空港行きは駅の路線バス乗り場とは別で、東京ディズニーランドのバスターミナル8番です。"
+  - q: "舞浜駅の南口で1〜5番乗り場はどこにありますか？"
+    a: "南口前のロータリーで、イクスピアリ方向に2番、1番の順に並びます。駅舎沿いは3番、4番、5番の順です。1〜4番は路線バス、5番はおさんぽバスです。"
   - q: "舞浜駅から浦安駅へはどの乗り場ですか？"
-    a: "堀江・富士見経由の9系統は02番で、大人210円・約20分です。02番の6系統、03番の2・4系統、04番の12系統も浦安駅入口へ行きます。4系統のランド行きは04番なので、行き先表示を確認してください。"
+    a: "富士見・堀江経由の9系統と市役所前経由の6系統は2番です。3番の2・4系統、4番の12系統でも浦安駅入口へ行けます。行き先表示が「浦安駅入口」の便を選びます。"
   - q: "舞浜駅から新浦安駅へはどの乗り場ですか？"
-    a: "03番の14系統が新浦安駅へ行き、2・23系統は新浦安駅北口を経由します。おさんぽバス舞浜線は市内を回るため約60分かかります。"
-  - q: "ホテルの無料送迎バスはどこから乗りますか？"
-    a: "舞浜駅南口のCの乗り場を利用するホテルがあります。日和ホテル舞浜や変なホテル舞浜 東京ベイなどはC-3付近です。ホテルによって停車位置・時刻・利用条件が違うため、宿泊先の公式送迎案内を確認してください。"
-  - q: "舞浜駅から羽田空港・成田空港へのリムジンバスはどこから乗りますか？"
-    a: "舞浜駅の路線バス01〜04番からは出ません。東京ディズニーランドから空港へ向かう便は、公式案内でバスターミナル8番です。停留所と時刻は東京ディズニーリゾート・空港バス事業者の公式サイトで確認してください。"
+    a: "3番から14系統の新浦安駅行きが出ます。新浦安駅北口には3番の2・23系統が停まります。市内を回るおさんぽバス舞浜線は5番です。"
+  - q: "ホテル送迎のC-3は路線バスの3番と同じ場所ですか？"
+    a: "別の場所です。日和ホテル舞浜や変なホテル舞浜 東京ベイの送迎バスは、南口ロータリーのC-3付近から出ます。宿泊先の案内図で停車位置を確認してください。"
+  - q: "舞浜駅でおさんぽバスに乗るのは1番ですか、5番ですか？"
+    a: "南口ロータリーの5番です。浦安市の舞浜線マップにある「1 舞浜駅」の1は、路線上の停留所番号です。駅前の1番乗り場からは千鳥方面などのバスが出ます。"
+  - q: "舞浜駅から羽田空港・成田空港行きのバスはどこで乗れますか？"
+    a: "東京ディズニーランド発の羽田空港・成田空港行きは、東京ディズニーランドのバスターミナル8番から出ます。舞浜駅南口から東京ディズニーランド方面へ歩きます。"
 ---
 
-<p>JR京葉線の舞浜駅は、東京ディズニーリゾートの玄関口です。路線バスとホテルの送迎バスは<strong>南口のバスロータリー</strong>にまとまっていますが、番号の付いた路線バスののりばと、ホテル送迎の「C」の乗り場が分かれています。空港リムジンバスは駅前ではなく<strong>東京ディズニーランドのバスターミナル</strong>から出ます。この記事は、<strong>行き先からのりばを逆引きできる</strong>ように作りました。</p>
+<h2 id="map" style="margin-top:0;scroll-margin-top:10rem">舞浜駅南口の乗り場マップ｜1〜5番の場所</h2>
 
-<div class="lg-art-keypoints">
-  <div class="lg-art-keypoints-title">この記事でわかること</div>
-  <ul>
-    <li>南口01〜04番のりばから出る系統と行き先</li>
-    <li>日和ホテル舞浜などが使うC-3の場所</li>
-    <li>空港リムジンバス、おさんぽバスの乗り場</li>
-  </ul>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:16px;align-items:start">
+<div>
+<figure style="margin:0">
+  <a href="/images/life-guide/maihama-station-bus-map.webp" target="_blank" rel="noopener" aria-label="舞浜駅の地図を拡大する（新しいタブ）"><img src="/images/life-guide/maihama-station-bus-map.webp" alt="舞浜駅南口のバスロータリー。図の右下、イクスピアリ側からカーブに沿って1番・2番。そこから駅舎沿いに左へ3番・4番・5番と並ぶ。ホテル送迎のC-3は図に記載なし。" width="552" height="551" fetchpriority="high" style="width:100%;max-width:552px;height:auto;margin:0 auto;border-radius:0"></a>
+  <figcaption><a href="/images/life-guide/maihama-station-bus-map.webp" target="_blank" rel="noopener">地図を拡大</a>　｜　出典 <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」</a>より抜粋</figcaption>
+</figure>
+<p style="margin:8px 0 0;line-height:1.6;font-size:.94em"><a href="#hotel">ホテル送迎のC-3へ</a>　／　<a href="#airport">空港バスへ</a></p>
+</div>
+<div>
+<p style="margin-bottom:8px"><strong>南口の正面は2番と3番の間</strong>です。京成バスナビの「01〜04」は地図の「1〜4」に対応します。系統番号から時刻表を開けます。</p>
+<dl style="display:block;margin:0">
+  <dt id="stop-1" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">1</span>イクスピアリ側の端</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6"><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200294-1" target="_blank" rel="noopener">20系統</a>は千鳥方面。<a href="#ichikawa">市川駅直行便</a>もここから。</dd>
+  <dt id="stop-2" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">2</span>南口から見て1番の手前</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6">浦安駅入口へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200243-1" target="_blank" rel="noopener">9系統</a>・<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200237-1" target="_blank" rel="noopener">6系統</a>、南行徳駅へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200309-3" target="_blank" rel="noopener">37系統</a>。</dd>
+  <dt id="stop-3" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">3</span>南口に近い駅舎沿い</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6">新浦安駅へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200273-1" target="_blank" rel="noopener">14系統</a>、北口へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200205-1" target="_blank" rel="noopener">2系統</a>・<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200303-1" target="_blank" rel="noopener">23系統</a>。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200221-2" target="_blank" rel="noopener">4系統</a>は浦安駅入口へ。</dd>
+  <dt id="stop-4" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">4</span>3番と5番の間</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6">ランドへは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200222-18" target="_blank" rel="noopener">4系統</a>、シーへは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200310-14" target="_blank" rel="noopener">37系統</a>。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200271-1" target="_blank" rel="noopener">12系統</a>は浦安駅入口、<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200306-1" target="_blank" rel="noopener">25系統</a>は高洲・総合公園方面へ。</dd>
+  <dt id="stop-5" style="width:100%;margin:0;font-weight:700;scroll-margin-top:10rem"><span style="display:inline-block;background:#171966;color:#fff;border-radius:1em;min-width:1.8em;padding:0;text-align:center;line-height:1.8;margin-right:.5em">5</span>駅舎沿いの端</dt>
+  <dd style="width:auto;padding:0;margin:2px 0 10px 2.3em;line-height:1.6"><a href="#osanpo">おさんぽバス舞浜線</a>で市役所・新浦安駅へ。</dd>
+</dl>
+</div>
 </div>
 
-<h2 id="branch">行き先から選ぶ</h2>
+<div class="note-box"><strong>ホテル送迎の「C-3」は、地図の3番とは別の場所です。</strong> <a href="#hotel">ホテル送迎の道順と案内図</a>をご覧ください。羽田・成田空港行きは<a href="#airport">東京ディズニーランドのバスターミナル8番</a>から出ます。</div>
+
+<details style="border:1px solid var(--up-border);border-radius:8px;padding:10px 14px;margin:16px 0">
+<summary style="cursor:pointer;font-weight:700;color:var(--up-sea)">地図と系統・行き先の一覧をまとめて見る</summary>
+<p style="margin:10px 0">図の1番には20系統が載っています。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成バスナビの一覧</a>には、市川駅南口へ直行する市舞01も掲載されています。ホテル送迎と空港バスはこの図に載っていません。</p>
+<figure style="margin:0">
+  <a href="/images/life-guide/maihama-station-bus-routes.webp" target="_blank" rel="noopener" aria-label="舞浜駅の地図と系統表を拡大する（新しいタブ）"><img src="/images/life-guide/maihama-station-bus-routes.webp" alt="舞浜駅南口の地図と系統・行き先・経由地の一覧。1番は千鳥方面、2番は浦安駅入口・南行徳駅方面、3番は新浦安駅方面など、4番は両パーク方面など、5番はおさんぽバス。" width="552" height="1250" loading="lazy" style="width:100%;max-width:552px;height:auto;margin:0 auto;border-radius:0"></a>
+  <figcaption><a href="/images/life-guide/maihama-station-bus-routes.webp" target="_blank" rel="noopener">地図と系統表を拡大</a>　｜　出典 <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」</a>より抜粋</figcaption>
+</figure>
+</details>
+
+<h2 id="branch" style="scroll-margin-top:10rem">行き先から乗り場を探す</h2>
 
 <div class="lg-art-links">
-  <a class="lg-art-link" href="#urayasu">浦安駅へ<span>02・03・04番</span></a>
-  <a class="lg-art-link" href="#shinurayasu">新浦安駅へ<span>03番</span></a>
-  <a class="lg-art-link" href="#ichikawa">市川駅・千鳥・南行徳へ<span>01番・02番</span></a>
-  <a class="lg-art-link" href="#hotel">ホテルの送迎バスに乗る<span>C-3など</span></a>
-  <a class="lg-art-link" href="#airport">羽田空港・成田空港へ<span>ディズニーランドのバスターミナル</span></a>
+  <a class="lg-art-link" href="#urayasu">浦安駅入口へ<span>2番の9・6系統、3番と4番にも便あり</span></a>
+  <a class="lg-art-link" href="#shinurayasu">新浦安駅・新浦安駅北口へ<span>3番の14・2・23系統</span></a>
+  <a class="lg-art-link" href="#parks">ランド・シー・高洲へ<span>4番の4・37・25系統</span></a>
+  <a class="lg-art-link" href="#ichikawa">市川・千鳥・南行徳へ<span>市川・千鳥は1番、南行徳は2番</span></a>
+  <a class="lg-art-link" href="#hotel">ホテル送迎を利用する<span>日和ホテル舞浜などはC-3</span></a>
+  <a class="lg-art-link" href="#airport">羽田空港・成田空港へ<span>ランドのバスターミナル8番</span></a>
+  <a class="lg-art-link" href="#osanpo">おさんぽバスに乗る<span>南口5番から新浦安駅へ</span></a>
 </div>
 
-<h2 id="map">のりばの全体像</h2>
+<h2 id="urayasu" style="scroll-margin-top:10rem">浦安駅入口へは2番・3番・4番</h2>
 
-<p>路線バスは<strong>京成バス千葉ウエスト</strong>の運行です。千鳥地区・市内方面は<strong>千鳥営業所（旧 東京ベイシティ交通）</strong>、市舞01は塩浜営業所の路線です。のりばは01〜04番の4か所で、公式のりば一覧では「01」「02」のように2けたで表示されます。</p>
+<p>富士見・堀江を通る<strong>2番の9系統「浦安駅入口」行き</strong>は大人{{< fact "local_bus.urayasu_maihama_fare" >}}、所要時間は約{{< fact "local_bus.urayasu_maihama_minutes" >}}分です。時刻表の「と」「★と」は東海大浦安高校入口止まりで、「★」は運賃が倍額の深夜バスです。</p>
 
-<div class="lg-art-table-wrap">
-<table class="lg-art-table">
-<thead><tr><th>のりば</th><th>系統</th><th>主な行き先</th></tr></thead>
+<table class="lg-art-table" style="display:table;table-layout:fixed;min-width:0;font-size:14px;word-break:normal;overflow-wrap:anywhere">
+<thead><tr><th scope="col" style="width:5em">乗り場</th><th scope="col">浦安駅入口までの主な経由地</th></tr></thead>
 <tbody>
-<tr><td><strong>01</strong></td><td>20・市舞01</td><td>千鳥車庫・クリーンセンター方面（20）、市川駅南口（市舞01）</td></tr>
-<tr><td><strong>02</strong></td><td>6・9・37</td><td>浦安駅入口（9・6）、南行徳駅（37）</td></tr>
-<tr><td><strong>03</strong></td><td>2・4・14・23</td><td>新浦安駅北口経由 浦安駅入口（2）、浦安駅入口（4）、新浦安駅（14）、総合公園（23）</td></tr>
-<tr><td><strong>04</strong></td><td>4・12・25・37</td><td>東京ディズニーランド（4）、リゾートホテル経由 浦安駅入口（12）、総合公園・高洲海浜公園（25）、東京ディズニーシー（37）</td></tr>
-<tr><td><strong>C-3</strong></td><td>ホテル送迎</td><td>日和ホテル舞浜・変なホテル舞浜 東京ベイなどの送迎バス</td></tr>
+<tr><th scope="row"><a href="#stop-2">2番</a></th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200243-1" target="_blank" rel="noopener">9系統</a>は富士見三丁目・堀江六丁目経由。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200237-1" target="_blank" rel="noopener">6系統</a>は市役所前経由です。6系統の「と」は東海大浦安高校前止まりです。</td></tr>
+<tr><th scope="row"><a href="#stop-3">3番</a></th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200221-2" target="_blank" rel="noopener">4系統</a>は市役所入口・郵便局前経由。<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200205-1" target="_blank" rel="noopener">2系統</a>は順天堂病院前・新浦安駅北口経由で大人{{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}です。</td></tr>
+<tr><th scope="row"><a href="#stop-4">4番</a></th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200271-1" target="_blank" rel="noopener">12系統</a>はリゾートホテルを経由します。運行日と出発時刻をご確認ください。</td></tr>
 </tbody>
 </table>
-</div>
 
-<p>位置は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成バスグループの舞浜駅のりば一覧</a>ののりば地図で確認できます。</p>
+<p>2番の37系統は南行徳方面へ向かい、浦安駅入口を通りません。浦安駅に着いたら<a href="/life-guide/urayasu-station-bus-noriba/#alight">降車場から駅までの案内</a>をご覧ください。</p>
 
-{{< map q="舞浜駅 南口 バスロータリー" >}}
+<h2 id="shinurayasu" style="scroll-margin-top:10rem">新浦安駅・新浦安駅北口へは3番</h2>
 
-<h2 id="urayasu">浦安駅方面（02・03・04番）</h2>
+<p><strong>新浦安駅の南口へは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200273-1" target="_blank" rel="noopener">14系統</a>「新浦安駅」行き</strong>で、弁天中央・順天堂病院前を通ります。北口で降りたいときは<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200205-1" target="_blank" rel="noopener">2系統</a>「浦安駅入口」行きか<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200303-1" target="_blank" rel="noopener">23系統</a>「総合公園」行きです。23系統は便数が少なく、北口のあと南口の「新浦安駅」にも停まります。</p>
 
-<p>浦安駅へ行くなら<strong>02番のりばの9系統</strong>は堀江・富士見経由で、浦安駅入口まで大人{{< fact "local_bus.urayasu_maihama_fare" >}}・約{{< fact "local_bus.urayasu_maihama_minutes" >}}分です。02番は南口のロータリーにあります。上の公式のりば地図で位置を確認してください。</p>
+<p>乗り継ぎは<a href="/life-guide/shinurayasu-station-bus-noriba/#map">新浦安駅の南口・北口マップ</a>で確認できます。</p>
 
-<div class="lg-art-table-wrap">
-<table class="lg-art-table">
-<thead><tr><th>系統</th><th>のりば</th><th>経由</th><th>特徴</th></tr></thead>
+<h2 id="parks" style="scroll-margin-top:10rem">東京ディズニーランド・シー、高洲方面へは4番</h2>
+
+<p><strong>4系統と37系統は、行き先で乗り場が変わります。</strong> パークへ向かう便はどちらも4番から出ます。ランド行きは本数が少ないため、出発時刻を確認してから乗り場へ向かいましょう。</p>
+
+<table class="lg-art-table" style="display:table;table-layout:fixed;min-width:0;font-size:14px;word-break:normal;overflow-wrap:anywhere">
+<thead><tr><th scope="col" style="width:5em">系統</th><th scope="col">行き先ごとの乗り場</th></tr></thead>
 <tbody>
-<tr><td><strong>9</strong> 舞浜線</td><td>02</td><td>富士見三丁目・堀江六丁目</td><td>浦安駅入口行き。東海大学浦安高校入口行きもあるため、行き先表示を確認</td></tr>
-<tr><td><strong>6</strong> 市役所線</td><td>02</td><td>東海大浦安高校入口・市役所前</td><td>市役所や文化会館に寄ってから浦安駅入口へ</td></tr>
-<tr><td><strong>4</strong> 富岡線</td><td>03</td><td>郵便局前・市役所入口</td><td>浦安駅入口行き</td></tr>
-<tr><td><strong>2</strong> 今川線</td><td>03</td><td>順天堂病院前・新浦安駅北口</td><td>新浦安駅北口を経由して浦安駅入口へ。運賃は{{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}</td></tr>
-<tr><td><strong>12</strong> 舞浜リゾート線</td><td>04</td><td>リゾートホテル・市役所入口</td><td>浦安駅入口行き。運行日・時刻は公式時刻表で確認</td></tr>
+<tr><th scope="row">4系統</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200222-18" target="_blank" rel="noopener">4番から東京ディズニーランドへ</a><br><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200221-2" target="_blank" rel="noopener">3番から浦安駅入口へ</a></td></tr>
+<tr><th scope="row">37系統</th><td><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200310-14" target="_blank" rel="noopener">4番から東京ディズニーシーへ</a><br><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200309-3" target="_blank" rel="noopener">2番から南行徳駅方面へ</a></td></tr>
 </tbody>
 </table>
-</div>
 
-<p><strong>4系統は行き先によって乗り場が違います。</strong>浦安駅入口行きは03番、東京ディズニーランド行きは04番です。37系統も南行徳駅行きが02番、東京ディズニーシー行きが04番なので、番号と行き先をセットで確認してください。</p>
+<p>今川消防署・高洲四丁目を通って高洲海浜公園や総合公園に向かうのは、<strong>4番の<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200306-1" target="_blank" rel="noopener">25系統</a></strong>です。新浦安駅を経由して総合公園へ行く23系統は3番です。</p>
 
-<p>浦安駅に着くと、降りる場所は「浦安駅入口」の降車場です。浦安駅側ののりばは<a href="/life-guide/urayasu-station-bus-noriba/">浦安駅のバス乗り場ガイド</a>にまとめています。37系統（大三角線）も02番から出ますが、行き先は南行徳駅で、浦安駅入口は通りません。</p>
+<p><a href="#map">↑ 乗り場マップに戻る</a>　／　<a href="#branch">行き先から探す</a></p>
 
-<h2 id="shinurayasu">新浦安駅方面（03番）</h2>
+<h2 id="ichikawa" style="scroll-margin-top:10rem">千鳥・市川駅は1番、南行徳駅は2番</h2>
 
-<p>新浦安駅へは<strong>03番のりばの14系統</strong>（弁天・富岡線）が行きます。03番の2系統も新浦安駅北口を通ります。23系統（浦安東団地線）は<strong>新浦安駅北口</strong>を経由して総合公園へ向かいます。</p>
+<p><strong>1番の<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200294-1" target="_blank" rel="noopener">20系統</a></strong>は千鳥車庫行きのほか、クリーンセンター行きや千鳥循環などがあります。浦安斎場へは時刻表の「に」「さ」を確認してください。「ク」はクリーンセンター止まりです。</p>
 
-<p>おさんぽバス舞浜線も舞浜駅と新浦安駅を結びますが、市内を回るため片道約60分かかります。新浦安駅側ののりばは<a href="/life-guide/shinurayasu-station-bus-noriba/">新浦安駅のバス乗り場ガイド</a>にまとめています。</p>
+<p><strong>1番の市舞01</strong>は市川駅南口への直行便です。舞浜駅発は土曜・日曜・祝日の夜に1便で、お盆と年末年始を除きます。<a href="https://www.city.ichikawa.lg.jp/page/5172.html" target="_blank" rel="noopener">市川市の運行案内</a>で出発時刻をご確認ください。</p>
 
-<h2 id="ichikawa">市川駅・千鳥・南行徳方面（01番・02番）</h2>
+<p><strong>2番の<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&amp;course-sequence=0008200309-3" target="_blank" rel="noopener">37系統</a></strong>で南行徳駅へ向かうときは、時刻表の「南」を選びます。「ほ」は堀江六丁目止まりです。</p>
 
-<p><strong>01番のりば</strong>からは、千鳥地区の千鳥車庫・クリーンセンター方面へ向かう20系統（千鳥線）と、市川駅南口へ向かう市舞01系統が出ます。市舞01は途中に停留所のない直行便で、土曜・日曜・祝日のみ運行します（お盆・年末年始を除く）。運行日は公式時刻表で確認してください。</p>
+<h2 id="hotel" style="scroll-margin-top:10rem">ホテル送迎のC-3への行き方</h2>
 
-<p>南行徳駅へは<strong>02番のりば</strong>の37系統（大三角線）です。</p>
-
-<h2 id="hotel">ホテルの送迎バス（C-3）</h2>
-
-<p>舞浜駅南口のバスロータリーには、ホテル行きの送迎バスが止まる<strong>「C」の乗り場</strong>があります。南口改札を出て突き当たりの右手の階段を降りるとタクシー乗り場があり、道に沿って進むとホテル行きのバス乗り場です。<strong>日和ホテル舞浜や変なホテル舞浜 東京ベイなどがC-3付近</strong>を使っています。ホテルごとの停車位置は同じとは限りません。</p>
-
-<p>C-3にはバス停の標識が立っていないことがあります。ホテルによって乗り場や時刻が違うので、泊まるホテルの送迎案内を確認し、発車時刻までに乗り場で待ってください。ディズニーリゾート内のホテルへは、モノレールのディズニーリゾートラインやホテル専用のバスを使います。</p>
-
-<h2 id="airport">空港リムジンバス・高速バス</h2>
-
-<p>羽田空港・成田空港へのリムジンバスは、舞浜駅の路線バス01〜04番からは出ません。東京ディズニーランドから空港へ向かう便は、公式案内で<strong>バスターミナル8番</strong>です。舞浜駅から東京ディズニーランドの方へ歩いた先にあります。高速バスは行き先によってターミナルや番号が違うため、<a href="https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return.html" target="_blank" rel="noopener">東京ディズニーリゾートの行き先別案内</a>を確認してください。</p>
-
-<p>停留所の番号や時刻は、東京空港交通など空港バス事業者の公式サイトで確認してください。浦安市内の駅前から空港へ直行できるのは新浦安駅です。</p>
-
-<h2 id="osanpo">おさんぽバスの乗り場</h2>
-
-<p>市のコミュニティバス「おさんぽバス」舞浜線は、舞浜駅と新浦安駅を結び、市役所や公共施設を回ります。乗り場は<strong>舞浜駅南口側</strong>です。<a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf" target="_blank" rel="noopener">市の舞浜線停留所マップ</a>では<strong>「1 舞浜駅」</strong>と表示されます。この1はおさんぽバスの停留所番号で、路線バスの「01番のりば」と区別して地図で位置を確認してください。路線・運賃は<a href="/life-guide/urayasu-bus-kotsu/#osanpo">浦安市の交通・バスガイド</a>にまとめています。</p>
-
-{{< note >}}のりばの割り当てはダイヤ改正で変わることがあります。この記事は2026年10月1日時点の情報です。出発前に<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成バスグループの舞浜駅のりば一覧</a>で最新ののりばを確認してください。{{< /note >}}
-
-<h2 id="faq">よくある質問</h2>
-
-<div class="lg-art-faq">
-  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅のバス乗り場はどこにありますか？</div><p class="lg-art-a">路線バスは南口ロータリーの01〜04番です。ホテル送迎にはCの乗り場があり、日和ホテル舞浜や変なホテル舞浜 東京ベイなどはC-3付近を使います。空港行きは駅の路線バス乗り場とは別で、東京ディズニーランドのバスターミナル8番です。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅から浦安駅へはどの乗り場ですか？</div><p class="lg-art-a">堀江・富士見経由の9系統は02番で、大人{{< fact "local_bus.urayasu_maihama_fare" >}}・約{{< fact "local_bus.urayasu_maihama_minutes" >}}分です。02番の6系統、03番の2・4系統、04番の12系統も浦安駅入口へ行きます。4系統のランド行きは04番なので、行き先表示を確認してください。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅から新浦安駅へはどの乗り場ですか？</div><p class="lg-art-a">03番の14系統が新浦安駅へ行き、2・23系統は新浦安駅北口を経由します。おさんぽバス舞浜線は市内を回るため約60分かかります。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">ホテルの無料送迎バスはどこから乗りますか？</div><p class="lg-art-a">舞浜駅南口のCの乗り場を利用するホテルがあります。日和ホテル舞浜や変なホテル舞浜 東京ベイなどはC-3付近です。ホテルによって停車位置・時刻・利用条件が違うため、宿泊先の公式送迎案内を確認してください。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅から羽田空港・成田空港へのリムジンバスはどこから乗りますか？</div><p class="lg-art-a">舞浜駅の路線バス01〜04番からは出ません。東京ディズニーランドから空港へ向かう便は、公式案内でバスターミナル8番です。停留所と時刻は東京ディズニーリゾート・空港バス事業者の公式サイトで確認してください。</p></div>
-</div>
-
-<h2 id="links">公式リンク・問い合わせ先</h2>
+<p>南口改札を出て突き当たりの右手にある階段を下りると、タクシー乗り場があります。道に沿って進むとホテル送迎の乗り場です。<strong>地図の3番は路線バス用</strong>です。ホテルから「C-3」「C3」と案内されたら、宿泊先の地図で待つ場所を確認してください。</p>
 
 <ul>
-  <li><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成バスグループ 舞浜駅の系統・時刻表・のりば一覧</a></li>
-  <li><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf" target="_blank" rel="noopener">京成バス 千鳥営業所 路線図（PDF）</a></li>
-  <li><a href="https://www.tokyodisneyresort.jp/tdr/access.html" target="_blank" rel="noopener">東京ディズニーリゾート公式 交通アクセス</a></li>
-  <li><a href="https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html" target="_blank" rel="noopener">浦安市 おさんぽバス（路線図・時刻表等）</a></li>
+  <li><a href="https://maihama.hiyori-hotel.jp/access/by_transportation_service.html" target="_blank" rel="noopener">日和ホテル舞浜のC3乗り場までの動画・地図</a></li>
+  <li><a href="https://www.hennnahotel.com/maihama/news/4025/" target="_blank" rel="noopener">変なホテル舞浜 東京ベイのC-3乗り場案内</a></li>
+  <li><a href="https://www.viewhotels.co.jp/maihama/p_common/pdf/information/busstop_maihamasta.pdf" target="_blank" rel="noopener">舞浜ビューホテルの南口からの道順（PDF）</a></li>
 </ul>
 
-<p>舞浜のホテルの設備や送迎の有無は<a href="/travel-guide/hotels/">浦安・舞浜のホテルガイド</a>で比較できます。</p>
+<p>ホテルごとに乗車場所や出発時刻が異なります。送迎の有無は<a href="/travel-guide/hotels/">浦安・舞浜のホテルガイド</a>でも比較できます。</p>
 
-<h2 id="station-nav">3駅のバス乗り場ガイド</h2>
+<h2 id="airport" style="scroll-margin-top:10rem">羽田空港・成田空港へはランドのバスターミナル8番</h2>
+
+<p>南口から東京ディズニーランド方面へ歩き、<strong>東京ディズニーランドのバスターミナル8番</strong>へ向かいます。羽田空港行きも成田空港行きもここから出ます。<a href="https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/" target="_blank" rel="noopener">東京ディズニーリゾートの行き先別案内</a>の各空港の「8」を押すと、ターミナル内の位置を確認できます。</p>
+
+<h2 id="osanpo" style="scroll-margin-top:10rem">おさんぽバス舞浜線は南口5番</h2>
+
+<p>南口から駅舎に沿って3番、4番の前を通り、<strong>一番奥の5番</strong>へ。<a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf" target="_blank" rel="noopener">浦安市の舞浜線マップ（PDF）</a>の「1 舞浜駅」は路線上の停留所番号です。ロータリーの1番は千鳥方面などの乗り場です。</p>
+
+<p>市役所や住宅地を回り、「31 新浦安駅北口」を経由して「32 新浦安駅」まで約60分です。ほかの路線や運賃は<a href="/life-guide/urayasu-bus-kotsu/">浦安市の交通・バスガイド</a>をご覧ください。</p>
+
+<p><a href="#map">↑ 乗り場マップに戻る</a>　／　<a href="#branch">行き先から探す</a></p>
+
+<h2 id="faq" style="scroll-margin-top:10rem">よくある質問</h2>
+
+<div class="lg-art-faq">
+  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅の南口で1〜5番乗り場はどこにありますか？</div><p class="lg-art-a">南口前のロータリーで、イクスピアリ方向に2番、1番の順に並びます。駅舎沿いは3番、4番、5番の順です。1〜4番は路線バス、5番はおさんぽバスです。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅から浦安駅へはどの乗り場ですか？</div><p class="lg-art-a">富士見・堀江経由の9系統と市役所前経由の6系統は2番です。3番の2・4系統、4番の12系統でも浦安駅入口へ行けます。行き先表示が「浦安駅入口」の便を選びます。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅から新浦安駅へはどの乗り場ですか？</div><p class="lg-art-a">3番から14系統の新浦安駅行きが出ます。新浦安駅北口には3番の2・23系統が停まります。市内を回るおさんぽバス舞浜線は5番です。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">ホテル送迎のC-3は路線バスの3番と同じ場所ですか？</div><p class="lg-art-a">別の場所です。日和ホテル舞浜や変なホテル舞浜 東京ベイの送迎バスは、南口ロータリーのC-3付近から出ます。宿泊先の案内図で停車位置を確認してください。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅でおさんぽバスに乗るのは1番ですか、5番ですか？</div><p class="lg-art-a">南口ロータリーの5番です。浦安市の舞浜線マップにある「1 舞浜駅」の1は、路線上の停留所番号です。駅前の1番乗り場からは千鳥方面などのバスが出ます。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">舞浜駅から羽田空港・成田空港行きのバスはどこで乗れますか？</div><p class="lg-art-a">東京ディズニーランド発の羽田空港・成田空港行きは、東京ディズニーランドのバスターミナル8番から出ます。舞浜駅南口から東京ディズニーランド方面へ歩きます。</p></div>
+</div>
+
+<h2 id="links" style="scroll-margin-top:10rem">公式の乗り場案内と時刻表</h2>
+
+<ul>
+  <li><a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成バスナビ「舞浜駅」01〜04番の時刻表</a></li>
+  <li><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」舞浜駅のりば図・系統表（PDF）</a></li>
+  <li><a href="https://www.city.ichikawa.lg.jp/page/5172.html" target="_blank" rel="noopener">市川市 市川駅と舞浜駅を結ぶ直行バス</a></li>
+  <li><a href="https://maihama.hiyori-hotel.jp/access/by_transportation_service.html" target="_blank" rel="noopener">日和ホテル舞浜 南口C3の地図と道順</a></li>
+  <li><a href="https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/" target="_blank" rel="noopener">東京ディズニーリゾート 東京ディズニーランド発のバス乗り場</a></li>
+  <li><a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf" target="_blank" rel="noopener">浦安市 おさんぽバス舞浜線の時刻表・停留所マップ（PDF）</a></li>
+</ul>
+
+<h2 id="station-nav" style="scroll-margin-top:10rem">3駅のバス乗り場ガイド</h2>
 
 <div class="lg-art-links">
   <a class="lg-art-link" href="/life-guide/urayasu-station-bus-noriba/">浦安駅のバス乗り場ガイド<span>浦安駅入口A・B・D・Eと降車場</span></a>
-  <a class="lg-art-link" href="/life-guide/shinurayasu-station-bus-noriba/">新浦安駅のバス乗り場ガイド<span>南口A〜G・H、北口・空港J</span></a>
+  <a class="lg-art-link" href="/life-guide/shinurayasu-station-bus-noriba/">新浦安駅のバス乗り場ガイド<span>南口A〜H・北口J〜Lと空港バス</span></a>
   <a class="lg-art-link" href="/life-guide/maihama-station-bus-noriba/">舞浜駅のバス乗り場ガイド<span>このページ</span></a>
   <a class="lg-art-link" href="/life-guide/bus-noriba/">駅別バス乗り場ガイド（入口）<span>駅から駅への早見表</span></a>
 </div>
