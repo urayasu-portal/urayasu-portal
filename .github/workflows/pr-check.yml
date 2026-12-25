@@ -72,6 +72,15 @@ jobs:
           hugo --minify --baseURL "https://urayasu-portal.com/" --printPathWarnings 2>&1 | tee "$RUNNER_TEMP/hugo-build.log"
 
       # 多言語トップ /xx/ の転送ページ・sitemap・hreflang・内部リンクを全ページで確認する（工程6 Phase 6B-1B）
+      - name: Check new booking link errors
+        run: |
+          python3 -m venv "$RUNNER_TEMP/booking-audit"
+          "$RUNNER_TEMP/booking-audit/bin/python" -m pip install lxml==6.1.1
+          "$RUNNER_TEMP/booking-audit/bin/python" scripts/validate/audit_booking.py public --baseline scripts/validate/booking-baseline.json --output "$RUNNER_TEMP/booking-audit.json" || {
+            python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["new_errors"])' "$RUNNER_TEMP/booking-audit.json"
+            exit 1
+          }
+
       - name: Check language root pages and hreflang
         run: node scripts/validate/langroot-audit.mjs --public public
 
