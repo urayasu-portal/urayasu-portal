@@ -1,13 +1,14 @@
 ---
-title: "舞滨站公交乘车处指南 | 南口01〜04号·酒店班车C-3 按目的地一览"
+title: "舞滨站公交站点图｜南口1–5号站台与酒店班车C-3"
 slug: "maihama-station-bus-stops"
 translationKey: "bus-noriba-maihama"
 guideParent: "/travel-guide/station-bus-stops"
 badge: "交通"
-description: "按目的地反查JR京叶线舞滨站的公交乘车处。整理了从南口巴士环岛01〜04号乘车处发车、前往浦安站·新浦安站·市川站方向的公交巴士，舞滨日和酒店等使用的酒店班车乘车处C-3，以及与机场利木津巴士发车的东京迪士尼乐园巴士总站的区别。"
+description: "南口正对2号与3号站台之间。1号在伊克斯皮儿莉一端。沿站房走过3号和4号就是5号。京成查询页的01–04对应图中1–4号。"
 noDate: true
 tgNav: true
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 images: ["/images/og-access.png"]
 sources:
   - name: "京成巴士集团 舞滨站的线路·时刻表·乘车处一览"
@@ -15,144 +16,141 @@ sources:
   - name: "京成巴士 千鸟营业所 线路图（PDF）"
     url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf"
   - name: "市川市 新设连接市川站与舞滨站的巴士线路"
-    url: "https://www.city.ichikawa.lg.jp/roa01/0000460810.html"
+    url: "https://www.city.ichikawa.lg.jp/page/5172.html"
   - name: "舞滨日和酒店 官方班车信息"
     url: "https://maihama.hiyori-hotel.jp/access/by_transportation_service.html"
   - name: "海茵娜酒店 舞滨东京湾 官方交通信息"
-    url: "https://www.hennnahotel.com/maihama/access/"
+    url: "https://www.hennnahotel.com/maihama/news/4025/"
   - name: "舞滨观景酒店 舞滨站巴士乘车处指引"
     url: "https://www.viewhotels.co.jp/maihama/p_common/pdf/information/busstop_maihamasta.pdf"
   - name: "东京迪士尼度假区官方 交通指南"
-    url: "https://www.tokyodisneyresort.jp/tdr/access.html"
+    url: "https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/"
   - name: "浦安市 散步巴士（线路图·时刻表等）"
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
+  - name: "京成巴士集团区域图（日文PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
 faq:
   - q: "舞滨站的公交乘车处在哪里？"
-    a: "公交巴士在南口环岛的01〜04号。酒店班车有C乘车处，舞滨日和酒店和海茵娜酒店 舞滨东京湾等使用C-3附近。开往机场的巴士与车站的公交巴士乘车处分开，在东京迪士尼乐园巴士总站的8号乘车处。"
+    a: "南口正对2号与3号站台之间。1号在伊克斯皮儿莉一端。沿站房走过3号和4号就是5号。京成查询页的01–04对应图中1–4号。"
   - q: "从舞滨站前往浦安站，在哪个乘车处上车？"
-    a: "经堀江·富士见的9路在02号，成人210日元·约20分钟。02号的6路、03号的2·4路、04号的12路也开往浦安站入口。4路开往东京迪士尼乐园的班次在04号，请确认目的地显示。"
+    a: "找「浦安駅入口」行。2号乘经富士见、堀江的9路或经市政府的6路。3号乘4路或经新浦安站北口的2路。4号乘经度假酒店的12路。"
   - q: "从舞滨站前往新浦安站，在哪个乘车处上车？"
-    a: "03号的14路开往新浦安站，2·23路经新浦安站北口。散步巴士舞滨线因绕行市内，约需60分钟。"
+    a: "都在3号乘车。南口「新浦安駅」乘14路。去「新浦安駅北口」乘开往「浦安駅入口」的2路或开往「総合公園」的23路。23路班次少，停北口后也到南口。"
   - q: "酒店的免费班车从哪里上车？"
-    a: "有些酒店使用舞滨站南口的C乘车处。舞滨日和酒店和海茵娜酒店 舞滨东京湾等在C-3附近。各酒店的停车位置·时刻·使用条件不同，请查看所住酒店的官方班车信息。"
+    a: "若酒店指定C-3，出南口检票口直走到尽头，从右侧楼梯下去，经过出租车站沿路前行。按酒店地图确认候车处。3号站台是普通公交站。"
   - q: "从舞滨站前往羽田机场·成田机场的利木津巴士在哪里上车？"
-    a: "不从舞滨站的公交巴士01〜04号乘车处发车。从东京迪士尼乐园开往机场的班次，根据官方信息在巴士总站8号乘车处。站点和时刻请在东京迪士尼度假区·机场巴士运营商的官方网站确认。"
+    a: "从南口步行往东京迪士尼乐园。羽田、成田机场巴士都在东京迪士尼乐园巴士总站8号乘坐，点度假区官网的「8」查看位置。"
 ---
 
-JR京叶线的舞滨站是东京迪士尼度假区的门户。公交巴士和酒店班车集中在**南口的巴士环岛**，但带编号的公交巴士乘车处与酒店班车的「C」乘车处是分开的。机场利木津巴士不在站前，而是从**东京迪士尼乐园的巴士总站**发车。本文按**从目的地反查乘车处**的方式整理。
+南口正对2号与3号站台之间。1号在伊克斯皮儿莉一端。沿站房走过3号和4号就是5号。京成查询页的01–04对应图中1–4号。
 
-**本文可以了解**
+**[公交站点图](#map) · [按目的地查找](#branch)** · [酒店班车C-3](#hotel) · [羽田、成田机场](#airport)
 
-- 南口01〜04号乘车处发车的线路和目的地
-- 舞滨日和酒店等使用的C-3的位置
-- 机场利木津巴士、散步巴士的乘车处
+## 舞滨站 · 公交站点图 {#map}
 
-## 按目的地选择 {#branch}
+<figure style="margin:1em 0;text-align:center"><a href="/images/life-guide/maihama-station-bus-map.zh-hans.webp" target="_blank" rel="noopener"><img src="/images/life-guide/maihama-station-bus-map.zh-hans.webp" alt="南口环岛。1、2号在伊克斯皮儿莉一侧，3、4、5号沿车站外墙排列。" width="1728" height="1998" loading="eager" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a><figcaption style="line-height:1.6"><a href="/images/life-guide/maihama-station-bus-map.zh-hans.webp" target="_blank" rel="noopener">放大地图</a> · <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成巴士集团区域图（日文PDF）</a></figcaption></figure>
 
-- [前往浦安站](#urayasu)：02·03·04号
-- [前往新浦安站](#shinurayasu)：03号
-- [前往市川站·千鸟·南行德](#ichikawa)：01号·02号
-- [乘酒店班车](#hotel)：C-3等
-- [前往羽田机场·成田机场](#airport)：迪士尼乐园的巴士总站
+{{< note >}}酒店班车C-3与3号公交站台在不同位置。机场巴士在东京迪士尼乐园巴士总站8号乘坐。两处都不在图中。{{< /note >}}
 
-## 乘车处全貌 {#map}
+点击线路号可查看日文官方时刻表。请核对乘车日期和车头显示的终点。
 
-公交巴士由**京成巴士千叶西**运营。千鸟地区·市内方向为**千鸟营业所（原东京湾城市交通〈東京ベイシティ交通〉）**，市舞01路为盐滨营业所的线路。乘车处有01〜04号四处，官方乘车处一览中以「01」「02」这样的两位数显示。
+| 站台 | 位置与线路 |
+|---|---|
+| **1** | 靠伊克斯皮儿莉。[20路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200294-1)去千鸟，[市舞01](https://www.city.ichikawa.lg.jp/page/5172.html)直达市川站南口。 |
+| **2** | 在1号之前。[9](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200243-1)、[6路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200237-1)去浦安站入口，[37路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200309-3)去南行德方向。 |
+| **3** | 靠站房。新浦安站南口乘[14路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200273-1)，北口乘[2](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200205-1)、[23路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200303-1)。浦安站入口乘[4](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200221-2)、[2路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200205-1)。 |
+| **4** | 在3号与5号之间。迪士尼乐园[4路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200222-18)、迪士尼海洋[37路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200310-14)、浦安[12路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200271-1)、高洲或综合公园[25路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200306-1)。 |
+| **5** | 沿站房走到尽头。[散步巴士](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf)经市政府去新浦安站。 |
 
-| 乘车处 | 线路 | 主要目的地 |
-|---|---|---|
-| **01** | 20·市舞01 | 千鸟车库（千鳥車庫）·清洁中心（クリーンセンター）方向（20）、市川站南口（市川駅南口）（市舞01） |
-| **02** | 6·9·37 | 浦安站入口（浦安駅入口）（9·6）、南行德站（南行徳駅）（37） |
-| **03** | 2·4·14·23 | 经新浦安站北口（新浦安駅北口）开往浦安站入口（2）、浦安站入口（4）、新浦安站（新浦安駅）（14）、综合公园（総合公園）（23） |
-| **04** | 4·12·25·37 | 东京迪士尼乐园（東京ディズニーランド）（4）、经度假区酒店（リゾートホテル）开往浦安站入口（12）、综合公园·高洲海滨公园（高洲海浜公園）（25）、东京迪士尼海洋（東京ディズニーシー）（37） |
-| **C-3** | 酒店班车 | 舞滨日和酒店（日和ホテル舞浜）·海茵娜酒店 舞滨东京湾（変なホテル舞浜 東京ベイ）等的班车 |
+<details style="margin:1em 0;padding:.8em;border:1px solid var(--border);border-radius:8px"><summary style="cursor:pointer;font-weight:600">舞滨站 · 查看日文原图和线路一览</summary><a href="/images/life-guide/maihama-station-bus-routes.webp" target="_blank" rel="noopener"><img src="/images/life-guide/maihama-station-bus-routes.webp" alt="舞滨站 · 查看日文原图和线路一览" width="552" height="1250" loading="lazy" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a></details>
 
-位置可在<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成巴士集团舞滨站乘车处一览</a>的乘车处地图上确认。
+## 按目的地查找 {#branch}
 
-{{< map q="舞浜駅 南口 バスロータリー" >}}
+<div style="display:flex;flex-wrap:wrap;gap:.55em;margin:1em 0"><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#urayasu">浦安站</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shinurayasu">新浦安站</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#parks">迪士尼两座乐园和高洲</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#ichikawa">千鸟、市川与南行德</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#hotel">酒店班车C-3</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#airport">羽田、成田机场</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#osanpo">社区巴士（散步巴士）</a></div>
 
-## 浦安站方向（02·03·04号） {#urayasu}
+## 浦安站 {#urayasu}
 
-前往浦安站的话，**02号乘车处的9路**经堀江·富士见，到浦安站入口成人{{< fact "local_bus.urayasu_maihama_fare" >}}·约{{< fact "local_bus.urayasu_maihama_minutes" >}}分钟。02号在南口的环岛内。请在上方的官方乘车处地图上确认位置。
+找「浦安駅入口」行。2号乘经富士见、堀江的9路或经市政府的6路。3号乘4路或经新浦安站北口的2路。4号乘经度假酒店的12路。
 
-| 线路 | 乘车处 | 经由 | 特点 |
-|---|---|---|---|
-| **9** 舞滨线 | 02 | 富士见三丁目（富士見三丁目）·堀江六丁目 | 开往浦安站入口。也有开往东海大学浦安高中入口（東海大学浦安高校入口）的班次，请确认目的地显示 |
-| **6** 市政府线 | 02 | 东海大浦安高中入口（東海大浦安高校入口）·市政府前（市役所前） | 先经过市政府和文化会馆，再开往浦安站入口 |
-| **4** 富冈线 | 03 | 邮局前（郵便局前）·市政府入口（市役所入口） | 开往浦安站入口 |
-| **2** 今川线 | 03 | 顺天堂医院前（順天堂病院前）·新浦安站北口 | 经新浦安站北口开往浦安站入口。票价为{{< fact "local_bus.urayasu_maihama_fare_via_shin" >}} |
-| **12** 舞滨度假区线 | 04 | 度假区酒店·市政府入口 | 开往浦安站入口。运行日·时刻请查看官方时刻表 |
+[9路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200243-1)和[6路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200237-1)的「と」、9路的「★と」均中途终到。「★」为双倍票价深夜班次。37路不经浦安站入口。
 
-**4路因目的地不同，乘车处也不同。**开往浦安站入口在03号，开往东京迪士尼乐园在04号。37路也是开往南行德站在02号、开往东京迪士尼海洋在04号，请把编号和目的地一起确认。
+浦安站入口与舞滨站之间，9路成人票价{{< fact "local_bus.urayasu_maihama_fare" >}}，约{{< fact "local_bus.urayasu_maihama_minutes" >}}分钟。经新浦安站北口的2路为{{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}。
 
-到达浦安站后，下车地点是「浦安站入口」的下车处。浦安站一侧的乘车处整理在[浦安站公交乘车处指南](/zh/travel-guide/urayasu-station-bus-stops/)中。37路（大三角线）也从02号发车，但目的地是南行德站，不经过浦安站入口。
+→ [浦安站](/zh/travel-guide/urayasu-station-bus-stops/#alight)
 
-## 新浦安站方向（03号） {#shinurayasu}
+## 新浦安站 {#shinurayasu}
 
-前往新浦安站可乘**03号乘车处的14路**（弁天·富冈线）。03号的2路也经过新浦安站北口。23路（浦安东团地线）经**新浦安站北口**开往综合公园。
+都在3号乘车。南口「新浦安駅」乘14路。去「新浦安駅北口」乘开往「浦安駅入口」的2路或开往「総合公園」的23路。23路班次少，停北口后也到南口。
 
-散步巴士（おさんぽバス）舞滨线也连接舞滨站和新浦安站，但因绕行市内，单程约需60分钟。新浦安站一侧的乘车处整理在[新浦安站公交乘车处指南](/zh/travel-guide/shin-urayasu-station-bus-stops/)中。
+→ [新浦安站](/zh/travel-guide/shin-urayasu-station-bus-stops/#map)
 
-## 市川站·千鸟·南行德方向（01号·02号） {#ichikawa}
+## 迪士尼两座乐园和高洲 {#parks}
 
-从**01号乘车处**发车的，有开往千鸟地区千鸟车库·清洁中心方向的20路（千鸟线），以及开往市川站南口的市舞01路。市舞01路是中途不设站点的直达班次，仅周六·周日·节假日运行（盂兰盆节·年末年初除外）。运行日请查看官方时刻表。
+两个乐园都在 **4号** 乘车。请查[4路去乐园](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200222-18)和[37路去海洋](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200310-14)的时间，乐园方向班次少。反方向4路在3号、37路在2号。[25路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200306-1)经高洲四丁目去高洲海滨公园或综合公园。
 
-前往南行德站请乘**02号乘车处**的37路（大三角线）。
+↑ [返回地图](#map) · [按目的地查找](#branch)
 
-## 酒店班车（C-3） {#hotel}
+## 千鸟、市川与南行德 {#ichikawa}
 
-舞滨站南口的巴士环岛设有酒店班车停靠的**「C」乘车处**。出南口检票口后，走下正前方尽头右手边的楼梯就是出租车乘车点，沿着道路前进即是开往酒店的巴士乘车处。**舞滨日和酒店、海茵娜酒店 舞滨东京湾等在C-3附近**上车。各酒店的停车位置不一定相同。
+**1号** → [20路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200294-1)去千鸟，去浦安殡仪馆看「に」「さ」，「ク」只到清洁中心。[市舞01](https://www.city.ichikawa.lg.jp/page/5172.html)直达市川站南口，周末及节假日晚上1班，盂兰盆节和年末年初除外。
 
-C-3有时没有立公交站牌。各酒店的乘车处和时刻不同，请查看所住酒店的班车信息，并在发车时间前到乘车处等候。前往迪士尼度假区内的酒店，请乘单轨电车迪士尼度假区线或酒店专用巴士。
+**2号** → [37路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200309-3)「南」去南行德站，「ほ」只到堀江六丁目。
 
-## 机场利木津巴士·高速巴士 {#airport}
+## 酒店班车C-3 {#hotel}
 
-前往羽田机场·成田机场的利木津巴士，不从舞滨站的公交巴士01〜04号乘车处发车。从东京迪士尼乐园开往机场的班次，根据官方信息在**巴士总站8号乘车处**，位于从舞滨站朝东京迪士尼乐园方向步行过去的地方。高速巴士的总站和编号因目的地而异，请查看<a href="https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return.html" target="_blank" rel="noopener">东京迪士尼度假区的按目的地指引</a>。
+若酒店指定C-3，出南口检票口直走到尽头，从右侧楼梯下去，经过出租车站沿路前行。按酒店地图确认候车处。3号站台是普通公交站。
 
-站点编号和时刻，请在东京机场交通等机场巴士运营商的官方网站确认。浦安市内可从站前直达机场的是新浦安站。
+- [Hiyori Hotel Maihama](https://maihama.hiyori-hotel.jp/access/by_transportation_service.html)
+- [Henn na Hotel Maihama Tokyo Bay](https://www.hennnahotel.com/maihama/news/4025/)
+- [Maihama View Hotel (PDF)](https://www.viewhotels.co.jp/maihama/p_common/pdf/information/busstop_maihamasta.pdf)
 
-## 散步巴士乘车处 {#osanpo}
+## 羽田、成田机场 {#airport}
 
-市营社区巴士「散步巴士」舞滨线连接舞滨站和新浦安站，途经市政府和公共设施。乘车处在**舞滨站南口一侧**。在<a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf" target="_blank" rel="noopener">市政府的舞滨线站点地图</a>上显示为**「1 舞滨站」（1 舞浜駅）**。这个1是散步巴士的站点编号，请与公交巴士的「01号乘车处」区分开，在地图上确认位置。线路·票价请看<a href="https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html" target="_blank" rel="noopener">浦安市官方网站的散步巴士介绍</a>。
+从南口步行往东京迪士尼乐园。羽田、成田机场巴士都在东京迪士尼乐园巴士总站8号乘坐，点度假区官网的「8」查看位置。
 
-{{< note >}}乘车处的分配可能随时刻表修订而变更。本文为2026年10月1日时的信息。出发前请在<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成巴士集团舞滨站乘车处一览</a>中确认最新的乘车处。{{< /note >}}
+[Tokyo Disneyland · 8](https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/)
+
+## 社区巴士（散步巴士） {#osanpo}
+
+经过3、4号走到 **5号**。[市线路图](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf)的「1 舞浜駅」是沿线站序，在车站请到5号。经市政府、新浦安站北口（31）到南口（32）约60分钟。
+
+↑ [返回地图](#map) · [按目的地查找](#branch)
 
 ## 常见问题 {#faq}
 
 ### 舞滨站的公交乘车处在哪里？
 
-公交巴士在南口环岛的01〜04号。酒店班车有C乘车处，舞滨日和酒店和海茵娜酒店 舞滨东京湾等使用C-3附近。开往机场的巴士与车站的公交巴士乘车处分开，在东京迪士尼乐园巴士总站的8号乘车处。
+南口正对2号与3号站台之间。1号在伊克斯皮儿莉一端。沿站房走过3号和4号就是5号。京成查询页的01–04对应图中1–4号。
 
 ### 从舞滨站前往浦安站，在哪个乘车处上车？
 
-经堀江·富士见的9路在02号，成人{{< fact "local_bus.urayasu_maihama_fare" >}}·约{{< fact "local_bus.urayasu_maihama_minutes" >}}分钟。02号的6路、03号的2·4路、04号的12路也开往浦安站入口。4路开往东京迪士尼乐园的班次在04号，请确认目的地显示。
+找「浦安駅入口」行。2号乘经富士见、堀江的9路或经市政府的6路。3号乘4路或经新浦安站北口的2路。4号乘经度假酒店的12路。
 
 ### 从舞滨站前往新浦安站，在哪个乘车处上车？
 
-03号的14路开往新浦安站，2·23路经新浦安站北口。散步巴士舞滨线因绕行市内，约需60分钟。
+都在3号乘车。南口「新浦安駅」乘14路。去「新浦安駅北口」乘开往「浦安駅入口」的2路或开往「総合公園」的23路。23路班次少，停北口后也到南口。
 
 ### 酒店的免费班车从哪里上车？
 
-有些酒店使用舞滨站南口的C乘车处。舞滨日和酒店和海茵娜酒店 舞滨东京湾等在C-3附近。各酒店的停车位置·时刻·使用条件不同，请查看所住酒店的官方班车信息。
+若酒店指定C-3，出南口检票口直走到尽头，从右侧楼梯下去，经过出租车站沿路前行。按酒店地图确认候车处。3号站台是普通公交站。
 
 ### 从舞滨站前往羽田机场·成田机场的利木津巴士在哪里上车？
 
-不从舞滨站的公交巴士01〜04号乘车处发车。从东京迪士尼乐园开往机场的班次，根据官方信息在巴士总站8号乘车处。站点和时刻请在东京迪士尼度假区·机场巴士运营商的官方网站确认。
+从南口步行往东京迪士尼乐园。羽田、成田机场巴士都在东京迪士尼乐园巴士总站8号乘坐，点度假区官网的「8」查看位置。
 
 ## 官方链接·咨询 {#links}
 
 - <a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617" target="_blank" rel="noopener">京成巴士集团 舞滨站的线路·时刻表·乘车处一览</a>
 - <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf" target="_blank" rel="noopener">京成巴士 千鸟营业所 线路图（PDF）</a>
-- <a href="https://www.tokyodisneyresort.jp/tdr/access.html" target="_blank" rel="noopener">东京迪士尼度假区官方 交通指南</a>
+- <a href="https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/" target="_blank" rel="noopener">东京迪士尼度假区官方 交通指南</a>
 - <a href="https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html" target="_blank" rel="noopener">浦安市 散步巴士（线路图·时刻表等）</a>
 
 舞滨各酒店的设施和有无班车，可以在[浦安·舞滨酒店指南](/zh/travel-guide/hotels/)中比较。
 
 ## 三站公交乘车处指南 {#station-nav}
 
-- [浦安站公交乘车处指南](/zh/travel-guide/urayasu-station-bus-stops/)：浦安站入口A·B·D·E与下车处
-- [新浦安站公交乘车处指南](/zh/travel-guide/shin-urayasu-station-bus-stops/)：南口A〜G·H，北口·机场J
-- [舞滨站公交乘车处指南](/zh/travel-guide/maihama-station-bus-stops/)（本页）
-- [各站公交乘车处指南（入口）](/zh/travel-guide/station-bus-stops/)：站间移动速查表
+- [浦安站 · 公交站点图](/zh/travel-guide/urayasu-station-bus-stops/)
+- [新浦安站 · 公交站点图](/zh/travel-guide/shin-urayasu-station-bus-stops/)
+- [浦安站、新浦安站、舞滨站公交站点图与站间时刻表](/zh/travel-guide/station-bus-stops/)
 
 返回交通专题：[东京迪士尼·浦安交通指南](/zh/travel-guide/urayasu-maihama-access-guide/)

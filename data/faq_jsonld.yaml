@@ -10,18 +10,14 @@ body_faq_verified:
     - "Can men use the changing spaces?"
   /en/travel-guide/maihama-station-bus-stops/: all
   /en/travel-guide/shin-urayasu-station-bus-stops/: all
-  /en/travel-guide/station-bus-stops/:  # 2/3 問
-    - "Which station in Urayasu has the most confusing bus stops?"
-    - "Which stop do I use to travel between stations by bus?"
+  /en/travel-guide/station-bus-stops/: all
   /en/travel-guide/urayasu-maihama-shinurayasu-tourism/:  # 2/6 問
     - "How do I get from Maihama Station to Urayasu Station?"
     - "Can I buy Disney goods without park admission?"
   /en/travel-guide/urayasu-station-bus-stops/: all
   /ko/travel-guide/maihama-station-bus-stops/: all
   /ko/travel-guide/shin-urayasu-station-bus-stops/: all
-  /ko/travel-guide/station-bus-stops/:  # 2/3 問
-    - "우라야스시의 역 중 버스 승차장을 찾기 어려운 곳은 어디인가요?"
-    - "역에서 역으로 버스로 이동할 때는 어느 승차장에서 타나요?"
+  /ko/travel-guide/station-bus-stops/: all
   /ko/travel-guide/urayasu-maihama-shinurayasu-tourism/:  # 2/6 問
     - "입장하지 않고 디즈니 상품을 살 수 있나요?"
     - "식사·기념품 가이드가 있나요?"
@@ -82,13 +78,9 @@ body_faq_verified:
     - "男性也能使用換裝空間嗎？"
   /zh-tw/travel-guide/maihama-station-bus-stops/: all
   /zh-tw/travel-guide/shin-urayasu-station-bus-stops/: all
-  /zh-tw/travel-guide/station-bus-stops/:  # 2/3 問
-    - "浦安市的車站中，哪一站的公車乘車處最難找？"
-    - "搭公車從一個車站到另一個車站，要在哪個乘車處上車？"
+  /zh-tw/travel-guide/station-bus-stops/: all
   /zh-tw/travel-guide/urayasu-station-bus-stops/: all
   /zh/travel-guide/maihama-station-bus-stops/: all
   /zh/travel-guide/shin-urayasu-station-bus-stops/: all
-  /zh/travel-guide/station-bus-stops/:  # 2/3 問
-    - "浦安市的车站中，哪个站的公交乘车处比较难找？"
-    - "乘公交巴士在车站之间移动时，从哪个乘车处上车？"
+  /zh/travel-guide/station-bus-stops/: all
   /zh/travel-guide/urayasu-station-bus-stops/: all

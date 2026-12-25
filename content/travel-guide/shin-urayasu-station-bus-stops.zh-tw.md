@@ -1,13 +1,14 @@
 ---
-title: "新浦安站公車乘車處指南 | 南口A〜H·北口·機場利木津巴士J 依目的地查詢一覽"
+title: "新浦安站公車地圖｜南口 A–H、北口 J–L 與機場巴士"
 slug: "shin-urayasu-station-bus-stops"
 translationKey: "bus-noriba-shinurayasu"
 guideParent: "/travel-guide/station-bus-stops"
 badge: "交通"
-description: "依目的地整理新浦安站南口巴士總站A〜G、Symbol Road沿路的H與北口的乘車處。往浦安駅入口有H的3、11、18路、北口的2、5路、南口A的5路。機場利木津巴士自2026年10月1日起在北口J上車。也說明前往散步巴士乘車處的走法。"
+description: "出閘門右轉是南口，找 MONA 和 AEON。北口靠近東京灣東方飯店，有 J、K、L。機場巴士在 J 搭乘。"
 noDate: true
 tgNav: true
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 images: ["/images/og-access.png"]
 sources:
   - name: "京成巴士集團 路線·時刻表·乘車處查詢"
@@ -24,128 +25,132 @@ sources:
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
   - name: "浦安市文化會館 新浦安站散步巴士乘車處說明"
     url: "https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004544.html"
+  - name: "京成巴士集團區域圖（日文 PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
+  - name: "1、5、24、38 號公車自 2026 年 12 月 26 日起調整班次。"
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/"
+  - name: "北口 J、K、L"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf"
 faq:
   - q: "新浦安站的公車乘車處在哪裡？"
-    a: "分為南口巴士總站的A〜G、南口側Symbol Road沿路的H，以及北口。往羽田機場·成田機場的利木津巴士自2026年10月1日起在北口J上車。"
+    a: "出閘門右轉是南口，找 MONA 和 AEON。北口靠近東京灣東方飯店，有 J、K、L。機場巴士在 J 搭乘。"
   - q: "從新浦安站往浦安站要在哪個乘車處上車？"
-    a: "3、11、18路往浦安駅入口（浦安站入口）的班次在H。北口在官方查詢中標示02的是2路、03的是5路，南口A也有5路。A的1路是經浦安駅東口的北栄循環，也有經醫療中心的班次和只到浦安駅入口的班次。請確認目的地的註記。"
+    a: "往「浦安駅入口」，在 H 搭 3、11、18 號，A 或 J 搭 5 號，K 搭 2 號。D 的 3、11 號和 E 的 18 號方向相反。往「浦安駅東口」在 A 搭 1 號。"
   - q: "從新浦安站往舞濱站要在哪個乘車處上車？"
-    a: "有南口B的14路、北口官方查詢標示05的14路等。H也有23路往舞濱站的班次，但請確認行駛日·時刻。散步巴士舞濱線會繞行市內，約需60分鐘。"
+    a: "在南口 B 搭 14 號「舞浜駅」行。「ち」往千鳥車庫。也可在 H 搭標「ま」的 23 號，或在北口 J 搭 2、14、23 號，請確認終點。"
   - q: "從新浦安站往羽田機場·成田機場的利木津巴士在哪裡上車？"
-    a: "自2026年10月1日首班車起為新浦安站北口J。已從Symbol Road沿路的H遷移到北口的新站牌。請用東京機場交通遷移公告中的地圖確認位置。"
+    a: "出北口沿車站側往浦安布萊頓飯店方向走，在 J 找機場巴士標誌。從舞濱端依序為一般公車、散步巴士（31）、機場巴士。機場巴士已於 2026 年 10 月 1 日從 H 移至此處。"
 ---
 
-JR京葉線的新浦安站，**南口有巴士總站**，往市內高洲·日出·明海方向，以及行德·本八幡方向的公車都在此發抵。往浦安駅入口（浦安站入口）的公車分散在**南口側的H**和**北口**等處，每一路的乘車處都不同。本文的設計是讓您可以**從目的地反查乘車處**。
+出閘門右轉是南口，找 MONA 和 AEON。北口靠近東京灣東方飯店，有 J、K、L。機場巴士在 J 搭乘。
 
-**本文重點**
+**[公車乘車處地圖](#map) · [依目的地查詢](#branch)** · [羽田、成田機場](#airport)
 
-- 南口巴士總站A〜G與Symbol Road沿路H發車的路線與目的地
-- 往浦安駅入口的H、北口、南口A有何不同
-- 散步巴士、機場利木津巴士、墓地公園接駁車的乘車處
+## 新浦安站 · 公車乘車處地圖 {#map}
 
-## 依目的地選擇 {#branch}
+<figure style="margin:1em 0;text-align:center"><a href="/images/life-guide/shin-urayasu-station-bus-map.zh-hant.webp" target="_blank" rel="noopener"><img src="/images/life-guide/shin-urayasu-station-bus-map.zh-hant.webp" alt="新浦安站南口 D、C、B、A 與 E、F、G 相對，H 在圓環外。北口 J 在 K、L 對面。" width="1728" height="1998" loading="eager" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a><figcaption style="line-height:1.6"><a href="/images/life-guide/shin-urayasu-station-bus-map.zh-hant.webp" target="_blank" rel="noopener">放大地圖</a> · <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成巴士集團區域圖（日文 PDF）</a></figcaption></figure>
 
-- [往浦安站](#urayasu) — H、北口02·03、南口A
-- [往舞濱站](#maihama) — 南口B、北口05等
-- [往日出·明海·綜合公園](#hinode) — 南口C、D
-- [往高洲·高洲海濱公園](#takasu) — 南口E、F
-- [往行德·本八幡·南行德](#gyotoku) — G、瑞75的乘車處
-- [往羽田機場·成田機場](#airport) — 北口J
+**[羽田、成田機場](#airport) → J** · [北口 J、K、L](https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf) (PDF)
 
-## 乘車處總覽 {#map}
+點選路線編號可開啟日文官方時刻表。請確認乘車日期及車頭顯示的終點。
 
-南口的巴士總站是站前的**A〜G**。**H**在總站外面，位於南口側的Symbol Road（シンボルロード）沿路。路線公車大多由**京成巴士千葉西 千鳥營業所（前身為東京灣城市交通〔東京ベイシティ交通〕）**營運。行德·本八幡方向是京成巴士千葉西 鹽濱營業所的路線，瑞75是京成巴士東京的路線。
+| 乘車處 | 位置與路線 |
+|---|---|
+| **D → C → B → A** | 從行政服務中心沿 MONA 側往 AEON 走，依序為 D 往綜合公園、C 往日之出、B 往舞濱、A 往浦安。 |
+| **E → F → G** | 對面一排的 E、F 往高洲，再往前的 G 往行德、本八幡。 |
+| **★** | 走過 A 往 AEON 方向。三條散步巴士路線都停靠這裡。 |
+| **H** | 走過行政服務中心，在象徵大道鐵路高架旁。[3、11、18 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200210-13)往浦安站入口。 |
+| **J · K · L** | J 在車站側，過馬路是 K、L。 |
 
-| 乘車處 | 路線 | 主要目的地 |
-|---|---|---|
-| **南口A** | 1、5 | 1路是往美浜中学校（美濱中學校）·北栄中央（北榮中央）·浦安駅東口（浦安站東口）方向的北栄循環（北榮循環），也有經醫療中心的班次和只到浦安駅入口的班次。5路經東野二丁目往浦安駅入口 |
-| **南口B** | 14、22、24、38 | 舞濱站·千鳥車庫（14），千鳥車庫（22），富士見循環（24），快速 往明海小学校（明海小學校）·クオン新浦安（Kuon新浦安）方向（38） |
-| **南口C** | 16、17 | 16路經プラウド新浦安パークマリーナ（PROUD新浦安Park Marina）往日の出七丁目（日出七丁目）。17路往日の出七丁目·ベイシティ浦安（Bay City浦安） |
-| **南口D** | 3、11、23 | 經明海五丁目往総合公園（綜合公園）等（3、23），經ベイパーク（Bay Park）往総合公園·日の出南（日出南）（11）。請確認目的地顯示 |
-| **南口E** | 15、18 | 15路經東京学館前（東京學館前）往高洲海浜公園（高洲海濱公園）。18路經夢海の街·潮音の街往高洲海浜公園／高洲北小学校（高洲北小學校） |
-| **南口F** | 10、19 | 10路經東京学館前·高洲四丁目往みなと南（Minato南）（鉄鋼団地〔鐵鋼團地〕）。19路經浦安南高校·特養ホーム（特別養護老人之家）往高洲海浜公園 |
-| **南口G** | 浦安03 | 經ハイタウン塩浜（High Town鹽濱）往行徳駅（行德站）／本八幡駅南口（本八幡站南口） |
-| **H（南口側·Symbol Road沿路）** | 3、11、18、23 | 3、11、18路經消防本部前往浦安駅入口。23路經順天堂病院前往舞濱站（請確認行駛日·時刻） |
-| **北口02（官方查詢的標示）** | 2 | 浦安駅入口 |
-| **北口03（官方查詢的標示）** | 5 | 經東海大浦安高校前往浦安駅入口 |
-| **瑞75的乘車處** | 瑞75 | 京成巴士東京。經南行徳駅（南行德站）往江戸川スポーツランド（江戶川運動樂園）。位置請用官方乘車處地圖確認 |
-| **北口J（往機場）** | 利木津巴士 | 羽田機場·成田機場。自2026年10月1日首班車起使用 |
+<details style="margin:1em 0;padding:.8em;border:1px solid var(--border);border-radius:8px"><summary style="cursor:pointer;font-weight:600">新浦安站 · 查看日文原圖與路線一覽</summary><a href="/images/life-guide/shinurayasu-station-bus-routes.webp" target="_blank" rel="noopener"><img src="/images/life-guide/shinurayasu-station-bus-routes.webp" alt="新浦安站 · 查看日文原圖與路線一覽" width="553" height="2679" loading="lazy" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a></details>
 
-**3、11、18路往浦安駅入口的班次在H**。與往綜合公園方向的D、往高洲方向的E位置不同，請不只看路線號碼，也要確認目的地。北口路線公車的號碼，是[官方查詢「新浦安駅北口（新浦安站北口）」](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020668)使用的標示。請對照現場的標示，並確認乘車處地圖。
+## 依目的地查詢 {#branch}
 
-[南口側的官方乘車處地圖](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020619#pole-map)／[瑞75的官方資訊](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020224#pole-map)
+<div style="display:flex;flex-wrap:wrap;gap:.55em;margin:1em 0"><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#north">北口 J、K、L</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#airport">羽田、成田機場</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#urayasu">浦安站</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#maihama">舞濱站</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#hinode">日之出、明海與綜合公園</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#takasu">高洲海濱公園與港南</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#gyotoku">本八幡、行德</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#osanpo">社區公車（散步巴士）</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shuttle">墓地公園</a></div>
 
-{{< map q="新浦安駅 バスターミナル" >}}
+1、5、24、38 號公車[自 2026 年 12 月 26 日起調整班次](https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/)。
 
-## 浦安站方向（H、北口、南口A） {#urayasu}
+## 北口 J、K、L {#north}
 
-**3、11、18路往浦安駅入口的班次從H發車**。H是南口巴士總站外、Symbol Road沿路的乘車處。從北口上車的話，官方查詢中**02是2路、03是5路**。5路也從南口A開往浦安駅入口。
+J 在車站側。馬路對面靠東方飯店的是 K，靠布萊頓飯店的是 L。括號內是[京成查詢頁](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020668)的編號。
 
-**南口A的1路**是北栄循環，經過浦安駅東口。時刻表上的**「医療」是往東京灣醫療中心方向，「浦」是只到浦安駅入口**。包括沒有標記的班次在內，請選擇符合目的地的班次。
+| 乘車處 | 位置與路線 |
+|---|---|
+| **J** | [14 號 (05)](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200274-2)、[2、22、23 號 (10)](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200206-7)中，往舞濱請選「舞浜駅」，22 號終點為千鳥車庫。浦安 [5 號 (03)](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200227-2)，富士見循環 [24 號 (07)](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200304-2)。 |
+| **K** | 往浦安站入口搭[2 號 (02)](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200205-12)。散步巴士往新浦安站南口。 |
+| **L** | [5、14、22、24、23 號 (06)](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200228-16)往南口，23 號續往綜合公園。 |
 
-往浦安駅入口的公車下車處，與1路經過的浦安駅東口是不同的站牌。浦安站那一側的位置整理在[浦安站公車乘車處指南](/zh-tw/travel-guide/urayasu-station-bus-stops/)。
+## 羽田、成田機場 {#airport}
 
-## 舞濱站方向（南口B、北口05等） {#maihama}
+出北口沿車站側往浦安布萊頓飯店方向走，在 J 找機場巴士標誌。從舞濱端依序為一般公車、散步巴士（31）、機場巴士。機場巴士已於 2026 年 10 月 1 日從 H 移至此處。
 
-**南口B的14路**（弁天·富岡線）開往舞濱站。北口也有14路，在官方查詢中標示為**05**。也有只到千鳥車庫的班次，請確認目的地顯示。
+[機場巴士地圖](https://www.limousinebus.co.jp/ja/information/detail/c8j66a6xjrkwb8izdoe2v9gz/) · [三處候車點（PDF）](https://www.keiseibus.co.jp/wp-content/uploads/2026/09/706e072b872339e5022a52452c0388dd.pdf) · [羽田](https://www.keiseibus.co.jp/express-bus/90212-2/)（成人 {{< fact "limousine.haneda_fare" >}}） · [成田](https://www.keiseibus.co.jp/express-bus/90102-2/)
 
-H也有23路往舞濱站的班次，北口也有2路往舞濱站的班次。23路請用官方時刻表確認行駛日·時刻。
+↑ [回到地圖](#map) · [依目的地查詢](#branch)
 
-散步巴士舞濱線也連接新浦安站與舞濱站，但會繞行市內的公共設施和住宅區，單程約需60分鐘。趕時間時，請比較京葉線和路線公車的時刻。
+## 浦安站 {#urayasu}
 
-## 日出·明海·綜合公園方向（南口C、D） {#hinode}
+往「浦安駅入口」，在 H 搭 3、11、18 號，A 或 J 搭 5 號，K 搭 2 號。D 的 3、11 號和 E 的 18 號方向相反。往「浦安駅東口」在 A 搭 1 號。
 
-往日出方向是**南口C**的16、17路（日の出線〔日出線〕），往明海·綜合公園方向是**南口D**的3、23路（浦安東団地線〔浦安東團地線〕）。經Symbol Road開往ベイパーク·総合公園·日の出南的11路（シンボルロード線〔Symbol Road線〕）也從D發車。
+[A 的 5 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200227-1)及[J 的 5 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020668&course-sequence=0008200227-2)標「と」「中央」的班次提早終止。[A 的 1 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200202-1)「医療」經醫療中心，「浦」到浦安站入口。
 
-11路往日の出南的班次，是可以到浦安市墓地公園附近的全年行駛路線。17路有往ベイシティ浦安的深夜班次，車資與一般不同。時刻請以官方時刻表確認。
+→ [浦安站](/zh-tw/travel-guide/urayasu-station-bus-stops/#map)
 
-## 高洲·高洲海濱公園方向（南口E、F） {#takasu}
+## 舞濱站 {#maihama}
 
-往高洲方向分為**南口E**和**南口F**。E是15路（潮音の街線）和18路（明海·高洲線），F是10路（高洲線）和19路（高洲南線）。**10路的終點是みなと南（鉄鋼団地）**，**19路的終點是高洲海浜公園**。15、18路的經由地和終點也有差異，請用官方時刻表確認會停靠目的地站牌的班次。
+在南口 B 搭 14 號「舞浜駅」行。「ち」往千鳥車庫。也可在 H 搭標「ま」的 23 號，或在北口 J 搭 2、14、23 號，請確認終點。
 
-## 行德·本八幡·南行德方向 {#gyotoku}
+B → [14 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200274-1)經順天堂醫院、[22 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200301-1)往千鳥車庫、[24 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200304-1)往富士見。H → [23 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200210-13)。
 
-**南口G**的浦安03路是京成巴士千葉西 鹽濱營業所的路線。經ハイタウン塩浜，有只到行徳駅的班次和往本八幡駅南口的班次。
+→ [舞濱站](/zh-tw/travel-guide/maihama-station-bus-stops/#shinurayasu)
 
-**瑞75路**是京成巴士東京的路線，經南行徳駅開往**江戸川スポーツランド**。上車前請用[瑞75的官方時刻表·乘車處地圖](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020224)確認位置。
+↑ [回到地圖](#map) · [依目的地查詢](#branch)
 
-## 散步巴士的乘車處 {#osanpo}
+## 日之出、明海與綜合公園 {#hinode}
 
-市營社區巴士「散步巴士（おさんぽバス）」的3條路線，全部以新浦安站為起點發抵。根據浦安市文化會館的官方說明，出剪票口後，一邊看著右手邊的公車圓環，一邊走下左側的斜坡，朝新浦安AEON（イオン新浦安）的方向直走，左手邊就是散步巴士的乘車處。舞濱線也有「新浦安駅北口」站牌。路線與車資請見[浦安市官方網站的散步巴士介紹](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)。
+| 乘車處 | 位置與路線 |
+|---|---|
+| **C** | 日之出七丁目 [16](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200280-1)、[17 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200282-1)。部分 17 號往 Bay City 浦安。 |
+| **D** | 往綜合公園可搭經明海五丁目的[3、23 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200211-7)或經 Bay Park 的[11 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200257-7)。請認明「総合公園」。「ベ」只到 Bay Park，「ひ」到日之出南。 |
+| **B** | [38 號急行](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200316-1)往明海小學、Quon 新浦安。 |
 
-## 機場利木津巴士（北口J） {#airport}
+## 高洲海濱公園與港南 {#takasu}
 
-從新浦安站有東京機場交通等業者營運的利木津巴士，開往羽田機場和成田機場。
+**E** → [15、18 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200278-1)往高洲海濱公園，18 號「た」只到高洲北小學。**F** → [10 號往港南、19 號往公園](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200254-1)，均經高洲四丁目。
 
-{{< warn >}}**自2026年10月1日首班車起，往機場的乘車處為新浦安站北口J。**已從原本Symbol Road沿路的H遷移過來。這是設在北口站前道路沿路、浦安布萊頓飯店 東京灣（浦安ブライトンホテル東京ベイ）那一側的新站牌。請用[東京機場交通的遷移公告·地圖](https://www.limousinebus.co.jp/ja/information/detail/c8j66a6xjrkwb8izdoe2v9gz/)確認位置。{{< /warn >}}
+## 本八幡、行德 {#gyotoku}
 
-遷移圖中，一般路線公車、散步巴士、機場巴士的停車位置是分開的。路線公車的H仍列在官方一覽中，但請與往機場的候車地點區分清楚。
+在 **G** 搭[浦安03](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200498-1)往行德站或本八幡站南口。往南行德站請搭開往江戶川運動樂園的[瑞75](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020224&course-sequence=0008200051-1)。
 
-到羽田機場的車資為成人{{< fact "limousine.haneda_fare" >}}。是否需要預約以及時刻，請用[東京機場交通的路線資訊](https://www.limousinebus.co.jp/ja/line/detail/Haneda-Shiurayasu/)確認。
+## 社區公車（散步巴士） {#osanpo}
 
-## 墓地公園免費接駁車（盂蘭盆節·彼岸） {#shuttle}
+南口走左側坡道往 AEON，A 旁是 ★。舞濱線南口為 32，北口為 31。北口往舞濱請在 J 附近的散步巴士站候車。[照片](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004544.html) · [地圖](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf)
 
-在盂蘭盆節（お盆）和彼岸（お彼岸）期間，市政府有時會行駛連接浦安站·新浦安站與墓地公園的免費臨時接駁車。2026年盂蘭盆節時，新浦安站的乘車處在**北口散步巴士舞濱線31號乘車處附近**，回程的下車處在另一個地點。乘車處和時刻每次行駛都可能不同，請在浦安市官方網站確認。
+## 墓地公園 {#shuttle}
 
-{{< note >}}乘車處的分配可能因時刻表修訂而變更。本文為2026年10月1日當時的資訊。出發前請用[京成巴士集團的官方查詢](https://transfer-cloud.navitime.biz/keiseibus-group/)確認最新的乘車處。{{< /note >}}
+全年可在 D 搭[11 號](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020619&course-sequence=0008200257-7)「日の出南」行。
+
+盂蘭盆節及春秋彼岸期間，市政府有時會提供免費接駁車。請依當次公告確認乘車處和時間。
+
+↑ [回到地圖](#map) · [依目的地查詢](#branch)
 
 ## 常見問題 {#faq}
 
 ### 新浦安站的公車乘車處在哪裡？
 
-分為南口巴士總站的A〜G、南口側Symbol Road沿路的H，以及北口。往羽田機場·成田機場的利木津巴士自2026年10月1日起在北口J上車。
+出閘門右轉是南口，找 MONA 和 AEON。北口靠近東京灣東方飯店，有 J、K、L。機場巴士在 J 搭乘。
 
 ### 從新浦安站往浦安站要在哪個乘車處上車？
 
-3、11、18路往浦安駅入口（浦安站入口）的班次在H。北口在官方查詢中標示02的是2路、03的是5路，南口A也有5路。A的1路是經浦安駅東口的北栄循環，也有經醫療中心的班次和只到浦安駅入口的班次。請確認目的地的註記。
+往「浦安駅入口」，在 H 搭 3、11、18 號，A 或 J 搭 5 號，K 搭 2 號。D 的 3、11 號和 E 的 18 號方向相反。往「浦安駅東口」在 A 搭 1 號。
 
 ### 從新浦安站往舞濱站要在哪個乘車處上車？
 
-有南口B的14路、北口官方查詢標示05的14路等。H也有23路往舞濱站的班次，但請確認行駛日·時刻。散步巴士舞濱線會繞行市內，約需60分鐘。
+在南口 B 搭 14 號「舞浜駅」行。「ち」往千鳥車庫。也可在 H 搭標「ま」的 23 號，或在北口 J 搭 2、14、23 號，請確認終點。
 
 ### 從新浦安站往羽田機場·成田機場的利木津巴士在哪裡上車？
 
-自2026年10月1日首班車起為新浦安站北口J。已從Symbol Road沿路的H遷移到北口的新站牌。請用東京機場交通遷移公告中的地圖確認位置。
+出北口沿車站側往浦安布萊頓飯店方向走，在 J 找機場巴士標誌。從舞濱端依序為一般公車、散步巴士（31）、機場巴士。機場巴士已於 2026 年 10 月 1 日從 H 移至此處。
 
 ## 官方連結·洽詢窗口 {#links}
 
@@ -156,9 +161,8 @@ H也有23路往舞濱站的班次，北口也有2路往舞濱站的班次。23�
 
 ## 3站公車乘車處指南 {#station-nav}
 
-- [浦安站公車乘車處指南](/zh-tw/travel-guide/urayasu-station-bus-stops/) — 浦安駅入口A·B·D·E與下車處
-- [新浦安站公車乘車處指南](/zh-tw/travel-guide/shin-urayasu-station-bus-stops/) — 本頁
-- [舞濱站公車乘車處指南](/zh-tw/travel-guide/maihama-station-bus-stops/) — 南口01〜04號、依目的地查詢·飯店接駁車
-- [各站公車乘車處指南（入口）](/zh-tw/travel-guide/station-bus-stops/) — 車站間移動速查表
+- [浦安站 · 公車乘車處地圖](/zh-tw/travel-guide/urayasu-station-bus-stops/)
+- [舞濱站 · 公車乘車處地圖](/zh-tw/travel-guide/maihama-station-bus-stops/)
+- [浦安站、新浦安站、舞濱站公車地圖與站間時刻表](/zh-tw/travel-guide/station-bus-stops/)
 
 ← 返回[東京迪士尼·浦安交通指南](/zh-tw/travel-guide/urayasu-maihama-access-guide/)

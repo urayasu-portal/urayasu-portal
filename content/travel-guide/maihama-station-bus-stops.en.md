@@ -1,13 +1,14 @@
 ---
-title: "Maihama Station Bus Stops | Stops 01–04 & Hotel Shuttle C-3 by Destination"
+title: "Maihama Station bus map • South Exit stops 1–5 and hotel shuttle C-3"
 slug: "maihama-station-bus-stops"
 translationKey: "bus-noriba-maihama"
 guideParent: "/travel-guide/station-bus-stops"
 badge: "Access"
-description: "Maihama Station bus stops by destination: South Exit stops 01–04 to Urayasu, Shin-Urayasu and Ichikawa, hotel shuttle stop C-3, and where airport buses leave."
+description: "The South Exit faces the gap between stops 2 and 3. Stop 1 is at the IKSPIARI end. Walk along the station past 3 and 4 to reach 5. Keisei lists local stops 1–4 as 01–04."
 noDate: true
 tgNav: true
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 images: ["/images/og-access.png"]
 sources:
   - name: "Keisei Bus Group: routes, timetables and stops at Maihama Station"
@@ -15,146 +16,141 @@ sources:
   - name: "Keisei Bus Chidori Office route map (PDF)"
     url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf"
   - name: "Ichikawa City: new bus route linking Ichikawa Station and Maihama Station"
-    url: "https://www.city.ichikawa.lg.jp/roa01/0000460810.html"
+    url: "https://www.city.ichikawa.lg.jp/page/5172.html"
   - name: "Hiyori Hotel Maihama: official shuttle information"
     url: "https://maihama.hiyori-hotel.jp/access/by_transportation_service.html"
   - name: "Henn na Hotel Maihama Tokyo Bay: official access information"
-    url: "https://www.hennnahotel.com/maihama/access/"
+    url: "https://www.hennnahotel.com/maihama/news/4025/"
   - name: "Maihama View Hotel: Maihama Station bus stop guide"
     url: "https://www.viewhotels.co.jp/maihama/p_common/pdf/information/busstop_maihamasta.pdf"
   - name: "Tokyo Disney Resort official: access"
-    url: "https://www.tokyodisneyresort.jp/tdr/access.html"
-  - name: "Urayasu City: Osampo Bus (route maps, timetables, etc.)"
+    url: "https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/"
+  - name: "Urayasu City: Osanpo Bus (route maps, timetables, etc.)"
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
+  - name: "Keisei Bus Group area map (PDF, Japanese)"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
 faq:
   - q: "Where are the bus stops at Maihama Station?"
-    a: "Local buses leave from stops 01–04 at the South Exit rotary. Hotel shuttles use the C stops, and hotels such as Hiyori Hotel Maihama and Henn na Hotel Maihama Tokyo Bay use the area around C-3. Airport buses don't leave from the station's local bus stops; they leave from Stop 8 at the Tokyo Disneyland bus terminal."
+    a: "The South Exit faces the gap between stops 2 and 3. Stop 1 is at the IKSPIARI end. Walk along the station past 3 and 4 to reach 5. Keisei lists local stops 1–4 as 01–04."
   - q: "Which stop do I use from Maihama Station to Urayasu Station?"
-    a: "Route 9 via Fujimi and Horie leaves from Stop 02, costs ¥210 for adults and takes about 20 minutes. Route 6 from Stop 02, Routes 2 and 4 from Stop 03, and Route 12 from Stop 04 also go to Urayasu-eki Iriguchi (浦安駅入口). Route 4 buses bound for Tokyo Disneyland leave from Stop 04, so check the destination display."
+    a: "Look for 浦安駅入口. At stop 2 take 9 via Fujimi and Horie or 6 via City Hall. At stop 3 take 4 via Shiyakusho Iriguchi or 2 via Shin-Urayasu North. At stop 4 take 12 via the resort hotels."
   - q: "Which stop do I use from Maihama Station to Shin-Urayasu Station?"
-    a: "Route 14 from Stop 03 goes to Shin-Urayasu Station, and Routes 2 and 23 go via Shin-Urayasu-eki Kitaguchi (新浦安駅北口). The Osampo Bus Maihama Line winds through the city and takes about 60 minutes."
+    a: "At stop 3, take 14 for 新浦安駅 (South Exit). For 新浦安駅北口 (North Exit), take 2 toward 浦安駅入口 or 23 toward 総合公園. The less frequent 23 continues to the South Exit."
   - q: "Where do I catch a free hotel shuttle bus?"
-    a: "Some hotels use the C stops at Maihama Station South Exit. Hotels such as Hiyori Hotel Maihama and Henn na Hotel Maihama Tokyo Bay use the area around C-3. Stopping positions, times and conditions of use differ by hotel, so check your hotel's official shuttle information."
+    a: "If your hotel specifies C-3, leave the South Exit gates, walk ahead and take the stairs on the right at the end. Follow the road past the taxi stand. Check the hotel's map for the waiting area. Stop 3 is for local buses."
   - q: "Where do I catch the limousine bus from Maihama Station to Haneda or Narita Airport?"
-    a: "Airport buses don't leave from local bus stops 01–04 at Maihama Station. According to official information, buses from Tokyo Disneyland to the airports leave from bus terminal Stop 8. Check stops and times on the official Tokyo Disney Resort and airport bus operator websites."
+    a: "Walk from the South Exit toward Tokyo Disneyland. Both Haneda and Narita buses leave from stop 8 at the Tokyo Disneyland bus terminal. Select 8 on the resort access page to see the location."
 ---
 
-Maihama Station on the JR Keiyo Line is the gateway to Tokyo Disney Resort. Local buses and hotel shuttle buses are gathered at the **South Exit bus rotary**, but the numbered local bus stops and the hotel shuttle "C" stops are separate. Airport limousine buses don't leave from the station front; they leave from the **Tokyo Disneyland bus terminal**. This guide is designed so you can **find the right stop from your destination**.
+The South Exit faces the gap between stops 2 and 3. Stop 1 is at the IKSPIARI end. Walk along the station past 3 and 4 to reach 5. Keisei lists local stops 1–4 as 01–04.
 
-**What this guide covers**
+**[Bus stop map](#map) · [Find your destination](#branch)** · [Hotel shuttles at C-3](#hotel) · [Haneda and Narita airports](#airport)
 
-- Routes and destinations from South Exit stops 01–04
-- Where C-3 is, used by Hiyori Hotel Maihama and other hotels
-- Stops for airport limousine buses and the Osampo Bus
+## Maihama Station · Bus stop map {#map}
 
-## Choose by Destination {#branch}
+<figure style="margin:1em 0;text-align:center"><a href="/images/life-guide/maihama-station-bus-map.en.webp" target="_blank" rel="noopener"><img src="/images/life-guide/maihama-station-bus-map.en.webp" alt="South Exit bus loop. Stops 1 and 2 are toward IKSPIARI. Stops 3, 4 and 5 follow the station building." width="1728" height="1998" loading="eager" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a><figcaption style="line-height:1.6"><a href="/images/life-guide/maihama-station-bus-map.en.webp" target="_blank" rel="noopener">Enlarge map</a> · <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">Keisei Bus Group area map (PDF, Japanese)</a></figcaption></figure>
 
-| Where are you going? | Stop |
+{{< note >}}Hotel shuttle C-3 is separate from stop 3. Airport buses leave from Tokyo Disneyland bus terminal stop 8. Neither is shown on this map.{{< /note >}}
+
+Select a route number for the official timetable in Japanese. Check the travel date and the destination on the bus.
+
+| Stop | Landmark and routes |
 |---|---|
-| [To Urayasu Station](#urayasu) | Stops 02, 03, 04 |
-| [To Shin-Urayasu Station](#shinurayasu) | Stop 03 |
-| [To Ichikawa Station, Chidori, Minami-Gyotoku](#ichikawa) | Stops 01 and 02 |
-| [Taking a hotel shuttle bus](#hotel) | C-3 and others |
-| [To Haneda or Narita Airport](#airport) | Tokyo Disneyland bus terminal |
+| **1** | IKSPIARI end. [20](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200294-1) to Chidori or [市舞01](https://www.city.ichikawa.lg.jp/page/5172.html) direct to Ichikawa South. |
+| **2** | Before stop 1. [9](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200243-1) or [6](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200237-1) to Urayasu-eki Iriguchi, [37](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200309-3) toward Minami-Gyotoku. |
+| **3** | By the station. Shin-Urayasu South [14](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200273-1), North [2](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200205-1) or [23](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200303-1). Urayasu [4](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200221-2) or [2](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200205-1). |
+| **4** | Between 3 and 5. Disneyland [4](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200222-18), DisneySea [37](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200310-14), Urayasu [12](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200271-1), Takasu or Sogo Park [25](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200306-1). |
+| **5** | Far end by the station. [Osanpo Bus](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf) via City Hall to Shin-Urayasu. |
 
-## Overview of the Stops {#map}
+<details style="margin:1em 0;padding:.8em;border:1px solid var(--border);border-radius:8px"><summary style="cursor:pointer;font-weight:600">Maihama Station · Original map and route list in Japanese</summary><a href="/images/life-guide/maihama-station-bus-routes.webp" target="_blank" rel="noopener"><img src="/images/life-guide/maihama-station-bus-routes.webp" alt="Maihama Station · Original map and route list in Japanese" width="552" height="1250" loading="lazy" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a></details>
 
-Local buses are run by **Keiseibus Chiba West**. Routes to the Chidori area and around the city are run by the **Chidori Office (formerly Tokyo Bay City Kotsu)**, and Route 市舞01 by the Shiohama Office. There are four stops, 01 to 04, shown with two digits such as "01" and "02" in the official stop list.
+## Find your destination {#branch}
 
-| Stop | Routes | Main destinations |
-|---|---|---|
-| **01** | 20, 市舞01 | Toward Chidori Shako (千鳥車庫) and Clean Center (クリーンセンター) (20); Ichikawa-eki Minamiguchi (市川駅南口) (市舞01) |
-| **02** | 6, 9, 37 | Urayasu-eki Iriguchi (浦安駅入口) (9, 6); Minami-Gyotoku-eki (南行徳駅) (37) |
-| **03** | 2, 4, 14, 23 | Urayasu-eki Iriguchi via Shin-Urayasu-eki Kitaguchi (新浦安駅北口) (2); Urayasu-eki Iriguchi (4); Shin-Urayasu-eki (新浦安駅) (14); Sogo Koen (総合公園) (23) |
-| **04** | 4, 12, 25, 37 | Tokyo Disneyland (東京ディズニーランド) (4); Urayasu-eki Iriguchi via the resort hotels (12); Sogo Koen and Takasu Kaihin Koen (高洲海浜公園) (25); Tokyo DisneySea (東京ディズニーシー) (37) |
-| **C-3** | Hotel shuttles | Shuttle buses for Hiyori Hotel Maihama, Henn na Hotel Maihama Tokyo Bay and others |
+<div style="display:flex;flex-wrap:wrap;gap:.55em;margin:1em 0"><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#urayasu">Urayasu Station</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shinurayasu">Shin-Urayasu Station</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#parks">Disney parks and Takasu</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#ichikawa">Chidori, Ichikawa and Minami-Gyotoku</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#hotel">Hotel shuttles at C-3</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#airport">Haneda and Narita airports</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#osanpo">Osanpo community bus</a></div>
 
-You can check locations on the bus stop map in [Keisei Bus Group's Maihama Station stop list](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617).
+## Urayasu Station {#urayasu}
 
-{{< map q="舞浜駅 南口 バスロータリー" >}}
+Look for 浦安駅入口. At stop 2 take 9 via Fujimi and Horie or 6 via City Hall. At stop 3 take 4 via Shiyakusho Iriguchi or 2 via Shin-Urayasu North. At stop 4 take 12 via the resort hotels.
 
-## Urayasu Station (Stops 02, 03, 04) {#urayasu}
+On [9](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200243-1) and [6](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200237-1), と means the bus stops short. On 9, ★と also stops short and ★ marks a double-fare night bus. Route 37 skips Urayasu-eki Iriguchi.
 
-To get to Urayasu Station, **Route 9 from Stop 02** runs via Fujimi and Horie to Urayasu-eki Iriguchi for {{< fact "local_bus.urayasu_maihama_fare" >}} (adults), taking about {{< fact "local_bus.urayasu_maihama_minutes" >}} minutes. Stop 02 is at the South Exit rotary. Check its location on the official bus stop map above.
+Route 9 between Urayasu-eki Iriguchi and Maihama costs {{< fact "local_bus.urayasu_maihama_fare" >}} per adult and takes about {{< fact "local_bus.urayasu_maihama_minutes" >}} minutes. Route 2 via Shin-Urayasu North costs {{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}.
 
-| Route | Stop | Via | Notes |
-|---|---|---|---|
-| **9** Maihama Line | 02 | Fujimi 3-chome (富士見三丁目), Horie 6-chome (堀江六丁目) | To Urayasu-eki Iriguchi. Some buses go to Tokai Daigaku Urayasu Koko Iriguchi (東海大学浦安高校入口), so check the destination display |
-| **6** City Hall Line | 02 | Tokai-dai Urayasu Koko Iriguchi (東海大浦安高校入口), Shiyakusho-mae (市役所前) | Stops at City Hall and the Cultural Hall before Urayasu-eki Iriguchi |
-| **4** Tomioka Line | 03 | Yubinkyoku-mae (郵便局前), Shiyakusho Iriguchi (市役所入口) | To Urayasu-eki Iriguchi |
-| **2** Imagawa Line | 03 | Juntendo Byoin-mae (順天堂病院前), Shin-Urayasu-eki Kitaguchi | To Urayasu-eki Iriguchi via Shin-Urayasu-eki Kitaguchi. Fare {{< fact "local_bus.urayasu_maihama_fare_via_shin" >}} |
-| **12** Maihama Resort Line | 04 | Resort hotels, Shiyakusho Iriguchi | To Urayasu-eki Iriguchi. Check operating days and times on the official timetable |
+→ [Urayasu Station](/en/travel-guide/urayasu-station-bus-stops/#alight)
 
-**Route 4 uses different stops depending on its destination.** Buses to Urayasu-eki Iriguchi leave from Stop 03, and buses to Tokyo Disneyland from Stop 04. Route 37 is similar: buses to Minami-Gyotoku Station leave from Stop 02 and buses to Tokyo DisneySea from Stop 04, so always check the stop number and the destination together.
+## Shin-Urayasu Station {#shinurayasu}
 
-When you arrive at Urayasu Station, you get off at the Urayasu-eki Iriguchi drop-off point. The stops on the Urayasu Station side are covered in the [Urayasu Station bus stop guide](/en/travel-guide/urayasu-station-bus-stops/). Route 37 (Daisankaku Line) also leaves from Stop 02, but it goes to Minami-Gyotoku Station and does not pass through Urayasu-eki Iriguchi.
+At stop 3, take 14 for 新浦安駅 (South Exit). For 新浦安駅北口 (North Exit), take 2 toward 浦安駅入口 or 23 toward 総合公園. The less frequent 23 continues to the South Exit.
 
-## Shin-Urayasu Station (Stop 03) {#shinurayasu}
+→ [Shin-Urayasu Station](/en/travel-guide/shin-urayasu-station-bus-stops/#map)
 
-To get to Shin-Urayasu Station, take **Route 14 from Stop 03** (Benten-Tomioka Line). Route 2 from Stop 03 also passes Shin-Urayasu-eki Kitaguchi. Route 23 (Urayasu Higashi Danchi Line) goes to Sogo Koen via **Shin-Urayasu-eki Kitaguchi**.
+## Disney parks and Takasu {#parks}
 
-The Osampo Bus Maihama Line also links Maihama Station and Shin-Urayasu Station, but it winds through the city, so a one-way trip takes about 60 minutes. The stops on the Shin-Urayasu Station side are covered in the [Shin-Urayasu Station bus stop guide](/en/travel-guide/shin-urayasu-station-bus-stops/).
+For both parks use **stop 4**. [4 to Disneyland](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200222-18) runs infrequently. Check the departure time for [37 to DisneySea](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200310-14) too. In the opposite direction, 4 leaves from 3 and 37 from 2. [25](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200306-1) runs via Takasu 4-chome to Takasu Seaside Park or Sogo Park.
 
-## Ichikawa Station, Chidori & Minami-Gyotoku (Stops 01 & 02) {#ichikawa}
+↑ [Back to map](#map) · [Find your destination](#branch)
 
-From **Stop 01**, Route 20 (Chidori Line) runs toward Chidori Shako and Clean Center in the Chidori area, and Route 市舞01 runs to Ichikawa-eki Minamiguchi. Route 市舞01 is a non-stop express with no stops on the way, running only on Saturdays, Sundays and public holidays (except during Obon and the New Year holidays). Check operating days on the official timetable.
+## Chidori, Ichikawa and Minami-Gyotoku {#ichikawa}
 
-For Minami-Gyotoku Station, take Route 37 (Daisankaku Line) from **Stop 02**.
+**1** → [20](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200294-1) for Chidori. For the crematorium check に or さ. ク ends at the Clean Center. [市舞01](https://www.city.ichikawa.lg.jp/page/5172.html) goes straight to Ichikawa South once in the evening on weekends and public holidays, except Obon and the year-end/New Year break.
 
-## Hotel Shuttle Buses (C-3) {#hotel}
+**2** → [37](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020617&course-sequence=0008200309-3) marked 南 for Minami-Gyotoku. ほ ends at Horie 6-chome.
 
-The South Exit bus rotary at Maihama Station has **"C" stops** where hotel shuttle buses pull in. Leave the South Exit ticket gates, go down the stairs on the right at the end, and you'll find the taxi stand; follow the road and you'll reach the hotel bus stops. **Hotels such as Hiyori Hotel Maihama and Henn na Hotel Maihama Tokyo Bay use the area around C-3.** Each hotel's stopping position isn't necessarily the same.
+## Hotel shuttles at C-3 {#hotel}
 
-C-3 sometimes has no bus stop sign. Pick-up points and times differ by hotel, so check your hotel's shuttle information and be at the stop before the departure time. For hotels inside Tokyo Disney Resort, use the Disney Resort Line monorail or the hotels' own buses.
+If your hotel specifies C-3, leave the South Exit gates, walk ahead and take the stairs on the right at the end. Follow the road past the taxi stand. Check the hotel's map for the waiting area. Stop 3 is for local buses.
 
-## Airport Limousine Buses & Highway Buses {#airport}
+- [Hiyori Hotel Maihama](https://maihama.hiyori-hotel.jp/access/by_transportation_service.html)
+- [Henn na Hotel Maihama Tokyo Bay](https://www.hennnahotel.com/maihama/news/4025/)
+- [Maihama View Hotel (PDF)](https://www.viewhotels.co.jp/maihama/p_common/pdf/information/busstop_maihamasta.pdf)
 
-Limousine buses to Haneda and Narita airports don't leave from local bus stops 01–04 at Maihama Station. According to official information, buses from Tokyo Disneyland to the airports leave from **bus terminal Stop 8**. It's a walk from Maihama Station toward Tokyo Disneyland. Highway bus terminals and stop numbers vary by destination, so check [Tokyo Disney Resort's guide by destination](https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return.html).
+## Haneda and Narita airports {#airport}
 
-Check stop numbers and times on the official websites of airport bus operators such as Tokyo Airport Transport. Among station fronts in Urayasu, Shin-Urayasu Station is the one with direct buses to the airports.
+Walk from the South Exit toward Tokyo Disneyland. Both Haneda and Narita buses leave from stop 8 at the Tokyo Disneyland bus terminal. Select 8 on the resort access page to see the location.
 
-## Osampo Bus Stop {#osanpo}
+[Tokyo Disneyland · 8](https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/)
 
-The Maihama Line of the city's community bus, the Osampo Bus, links Maihama Station and Shin-Urayasu Station, stopping at City Hall and other public facilities. The stop is **on the Maihama Station South Exit side**. On [the city's Maihama Line stop map](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf), it's shown as **"1 舞浜駅" (1 Maihama-eki)**. This "1" is the Osampo Bus stop number, so don't confuse it with local bus "Stop 01"; check the location on the map. For routes and fares, see [Urayasu City's official Osampo Bus page](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html).
+## Osanpo community bus {#osanpo}
 
-{{< note >}}Bus stop assignments can change with timetable revisions. This guide reflects information as of October 1, 2026. Before you set out, check the latest stop on [Keisei Bus Group's Maihama Station stop list](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617).{{< /note >}}
+Walk past 3 and 4 to **5**. The [city map](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/220/02_mai_map_20241012.pdf) labels Maihama as stop 1 on the route. At the station use bay 5. Allow about 60 minutes via City Hall and Shin-Urayasu North (31) to Shin-Urayasu South (32).
+
+↑ [Back to map](#map) · [Find your destination](#branch)
 
 ## Frequently Asked Questions {#faq}
 
 ### Where are the bus stops at Maihama Station?
 
-Local buses leave from stops 01–04 at the South Exit rotary. Hotel shuttles use the C stops, and hotels such as Hiyori Hotel Maihama and Henn na Hotel Maihama Tokyo Bay use the area around C-3. Airport buses don't leave from the station's local bus stops; they leave from Stop 8 at the Tokyo Disneyland bus terminal.
+The South Exit faces the gap between stops 2 and 3. Stop 1 is at the IKSPIARI end. Walk along the station past 3 and 4 to reach 5. Keisei lists local stops 1–4 as 01–04.
 
 ### Which stop do I use from Maihama Station to Urayasu Station?
 
-Route 9 via Fujimi and Horie leaves from Stop 02, costs {{< fact "local_bus.urayasu_maihama_fare" >}} for adults and takes about {{< fact "local_bus.urayasu_maihama_minutes" >}} minutes. Route 6 from Stop 02, Routes 2 and 4 from Stop 03, and Route 12 from Stop 04 also go to Urayasu-eki Iriguchi (浦安駅入口). Route 4 buses bound for Tokyo Disneyland leave from Stop 04, so check the destination display.
+Look for 浦安駅入口. At stop 2 take 9 via Fujimi and Horie or 6 via City Hall. At stop 3 take 4 via Shiyakusho Iriguchi or 2 via Shin-Urayasu North. At stop 4 take 12 via the resort hotels.
 
 ### Which stop do I use from Maihama Station to Shin-Urayasu Station?
 
-Route 14 from Stop 03 goes to Shin-Urayasu Station, and Routes 2 and 23 go via Shin-Urayasu-eki Kitaguchi (新浦安駅北口). The Osampo Bus Maihama Line winds through the city and takes about 60 minutes.
+At stop 3, take 14 for 新浦安駅 (South Exit). For 新浦安駅北口 (North Exit), take 2 toward 浦安駅入口 or 23 toward 総合公園. The less frequent 23 continues to the South Exit.
 
 ### Where do I catch a free hotel shuttle bus?
 
-Some hotels use the C stops at Maihama Station South Exit. Hotels such as Hiyori Hotel Maihama and Henn na Hotel Maihama Tokyo Bay use the area around C-3. Stopping positions, times and conditions of use differ by hotel, so check your hotel's official shuttle information.
+If your hotel specifies C-3, leave the South Exit gates, walk ahead and take the stairs on the right at the end. Follow the road past the taxi stand. Check the hotel's map for the waiting area. Stop 3 is for local buses.
 
 ### Where do I catch the limousine bus from Maihama Station to Haneda or Narita Airport?
 
-Airport buses don't leave from local bus stops 01–04 at Maihama Station. According to official information, buses from Tokyo Disneyland to the airports leave from bus terminal Stop 8. Check stops and times on the official Tokyo Disney Resort and airport bus operator websites.
+Walk from the South Exit toward Tokyo Disneyland. Both Haneda and Narita buses leave from stop 8 at the Tokyo Disneyland bus terminal. Select 8 on the resort access page to see the location.
 
 ## Official Links & Contact {#links}
 
 - [Keisei Bus Group: routes, timetables and stops at Maihama Station](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020617)
 - [Keisei Bus Chidori Office route map (PDF)](https://www.keiseibus.co.jp/wp-content/uploads/2026/02/routemap-chidori.pdf)
-- [Tokyo Disney Resort official: access](https://www.tokyodisneyresort.jp/tdr/access.html)
-- [Urayasu City: Osampo Bus (route maps, timetables, etc.)](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)
+- [Tokyo Disney Resort official: access](https://www.tokyodisneyresort.jp/tdr/access/bus/tdl_return/)
+- [Urayasu City: Osanpo Bus (route maps, timetables, etc.)](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)
 
 To compare facilities and shuttle availability at Maihama hotels, see the [Urayasu & Maihama hotel guide](/en/travel-guide/hotels/).
 
 ## Bus Stop Guides for the Three Stations {#station-nav}
 
-- **[Urayasu Station bus stop guide](/en/travel-guide/urayasu-station-bus-stops/)** — Urayasu-eki Iriguchi A, B, D, E and the drop-off points
-- **[Shin-Urayasu Station bus stop guide](/en/travel-guide/shin-urayasu-station-bus-stops/)** — South Exit A–G and H, North Exit, airport stop J
-- **[Maihama Station bus stop guide](/en/travel-guide/maihama-station-bus-stops/)** — this page
-- **[Bus stops by station (overview)](/en/travel-guide/station-bus-stops/)** — station-to-station quick reference
+- [Urayasu Station · Bus stop map](/en/travel-guide/urayasu-station-bus-stops/)
+- [Shin-Urayasu Station · Bus stop map](/en/travel-guide/shin-urayasu-station-bus-stops/)
+- [Urayasu, Shin-Urayasu and Maihama • Bus stop maps and timetables](/en/travel-guide/station-bus-stops/)
 
 Back to the transport hub: [How to Get to Tokyo Disney Resort & Urayasu](/en/travel-guide/urayasu-maihama-access-guide/)

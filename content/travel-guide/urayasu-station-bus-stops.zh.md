@@ -1,13 +1,14 @@
 ---
-title: "浦安站公交乘车处指南 | 浦安站入口A·B·D·E的位置与按目的地查询"
+title: "浦安站公交站点图｜A、B、D、E的位置与乘车指南"
 slug: "urayasu-station-bus-stops"
 translationKey: "bus-noriba-urayasu"
 guideParent: "/travel-guide/station-bus-stops"
 badge: "交通"
-description: "整理东西线浦安站周边「浦安站入口」的A·B·D·E乘车处和3处下车处。前往舞滨站方向在A·B·D·E，前往新浦安站方向在B·E以及浦安站东口的1路。按目的地列出乘车处，并依据官方信息确认了散步巴士、深夜班次和E乘车处集中化的方向。"
+description: "去新浦安站，经过千叶银行和SAKAZEN到B。经堀江去舞滨站，过马路到浦安Beaufort酒店一侧找E。四处站牌都写着「浦安駅入口」。"
 noDate: true
 tgNav: true
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 images: ["/images/og-access.png"]
 sources:
   - name: "京成巴士千叶西 千鸟营业所（原东京湾城市交通）"
@@ -24,156 +25,135 @@ sources:
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
   - name: "浦安市文化会馆 浦安站散步巴士乘车处指引"
     url: "https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004543.html"
+  - name: "京成巴士集团区域图（日文PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
+  - name: "1、5、24、38路自2026年12月26日起调整班次。"
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/"
 faq:
   - q: "浦安站的公交乘车处有几处？"
-    a: "根据市政府的配置图，「浦安站入口」的乘车处有A·B·D·E四处，下车处有1·2·3三处，共7处。京成的官方乘车信息也是A·B·D·E。另外还有浦安站东口的1路和散步巴士的「浦安站」站点。"
+    a: "「浦安駅入口」有4个上车点和3个下车点。下车点1在A、B对面，2在D西侧，3在D对面。换乘请移步到字母站台。"
   - q: "从浦安站前往舞滨站·东京迪士尼乐园，在哪个乘车处上车？"
-    a: "经堀江·富士见的9路在E，经市政府的6路在A，经新浦安站北口的2路在B。4路和12路在D，4路有经舞滨站开往东京迪士尼乐园的班次，12路有经东京迪士尼海洋·度假区酒店开往舞滨站的班次。9路成人210日元·约20分钟。目的地和运行日请查看官方时刻表。"
+    a: "E → 9路 经堀江、富士见。也可在A乘6路、B乘2路、D乘4、12路，请认准「舞浜駅」。 D → 4、12路。去东京迪士尼乐园选4路「ランド」，无标记班次只到舞滨站。去东京迪士尼海洋选经度假酒店的12路「ホ」。"
   - q: "「浦安站入口E」公交站在哪里？"
-    a: "位于宫前通沿线、与柳通交叉路口以南。5路（开往新浦安站）和9路（开往舞滨站·京成玫瑰城）从这里发车。出发前请在京成的官方乘车处地图上确认位置。"
+    a: "过路口到浦安Beaufort酒店一侧，沿宫前通向南走。9路去舞滨站，5路去新浦安站。"
   - q: "从浦安站前往新浦安站，在哪个乘车处上车？"
-    a: "B的2路经新浦安站北口，3·11·18路经新浦安站。E的5路也开往新浦安站。1路在浦安站东口官方信息标示为「02」的乘车处上车。散步巴士医疗中心线也有开往新浦安站的班次，乘车处与公交巴士不在同一地点。"
+    a: "去南口「新浦安駅」可在B乘3、11、18路，E乘5路或F乘1路。5路「Ｎ」只到NTT浦安前。去「新浦安駅北口」在B乘2路。"
   - q: "从浦安站有前往羽田机场的利木津巴士吗？"
-    a: "浦安站周边没有利木津巴士站点。前往机场可乘新浦安站发车的利木津巴士，或乘东西线到日本桥再换乘。新浦安站的乘车处请在机场巴士运营商的最新信息中确认。"
+    a: "浦安站没有直达机场的巴士。去羽田、成田机场可到新浦安站北口J乘车。"
   - q: "乘车处的位置今后会变吗？"
-    a: "浦安市已公布方向：首先将宫前通的E乘车处集中到柳通南侧街区的市有土地。迁移时间和运营变更请查看市政府和运营商的最新信息。"
+    a: "市政府计划将E移至柳通南侧。截至2026年12月，E仍在宫前通。"
 ---
 
-东西线的浦安站没有可以驶入站前环岛的公交巴士。因此，名为「浦安站入口」（浦安駅入口）的同名公交站在车站周围分散有**7处**，第一次来的人常为「到底该在哪里排队」而困惑。本文按**从目的地反查乘车处**的方式整理。
+去新浦安站，经过千叶银行和SAKAZEN到B。经堀江去舞滨站，过马路到浦安Beaufort酒店一侧找E。四处站牌都写着「浦安駅入口」。
 
-**本文可以了解**
+**[公交站点图](#map) · [按目的地查找](#branch)**
 
-- A·B·D·E乘车处的位置，以及各自发车的线路·目的地
-- 前往舞滨站·迪士尼、新浦安站、高洲·日之出方向的方法
-- 散步巴士、墓地公园接驳巴士、深夜巴士的乘车处
-- 市政府公布的E乘车处集中化方向
+## 浦安站 · 公交站点图 {#map}
 
-## 按目的地选择 {#branch}
+<figure style="margin:1em 0;text-align:center"><a href="/images/life-guide/urayasu-station-bus-map.zh-hans.webp" target="_blank" rel="noopener"><img src="/images/life-guide/urayasu-station-bus-map.zh-hans.webp" alt="浦安站入口。柳通靠车站一侧依次是B、A，对面是D，宫前通上是E。" width="1728" height="1998" loading="eager" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a><figcaption style="line-height:1.6"><a href="/images/life-guide/urayasu-station-bus-map.zh-hans.webp" target="_blank" rel="noopener">放大地图</a> · <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成巴士集团区域图（日文PDF）</a></figcaption></figure>
 
-- [前往舞滨站·迪士尼](#maihama)：A·B·D·E乘车处
-- [前往新浦安站](#shinurayasu)：B·E·浦安站东口
-- [前往高洲·日之出·综合公园](#takasu)：B乘车处
-- [前往东京湾医疗中心](#osanpo)：散步巴士·1路
-- [下车后前往车站](#alight)：下车地点与前往检票口的路
-- [乘墓地公园的免费巴士](#shuttle)：盂兰盆节·春秋扫墓期的临时班次
+{{< note >}}去舞滨站的9路在E乘坐。图中9和9b是散步巴士站。请选择「舞浜駅」，标有「ロ」或「★ロ」的班次只到京成玫瑰城。{{< /note >}}
 
-## 乘车处全貌 {#map}
+点击线路号可查看日文官方时刻表。请核对乘车日期和车头显示的终点。
 
-公交巴士全部由**京成巴士千叶西 千鸟营业所**（原东京湾城市交通〈東京ベイシティ交通〉）运营。上车用的乘车处有A·B·D·E四处，按方向分开。
+| 站台 | 位置与线路 |
+|---|---|
+| **B** | 沿柳通靠车站一侧走过SAKAZEN。[3、11、18路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200211-1)到新浦安站南口，[2路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200206-1)到北口。 |
+| **A** | 继续走过B，[6路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200238-1)经市政府到舞滨站。 |
+| **D** | 经人行横道或天桥过柳通，在第4自行车停车场前乘[4、12路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200222-1)。 |
+| **E** | 过路口到浦安Beaufort酒店一侧，沿宫前通向南走。[9路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200244-1)去舞滨站，[5路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200228-1)去新浦安站。 |
 
-| 乘车处 | 位置参考 | 线路 | 主要目的地 |
-|---|---|---|---|
-| **A** | 柳通（やなぎ通り）北侧，B乘车处的东侧 | 6 | 经市政府前（市役所前）·东海大浦安高中入口（東海大浦安高校入口）开往舞滨站（舞浜駅） |
-| **B** | 柳通北侧，A乘车处的西侧 | 2·3·11·18 | 2路经新浦安站北口（新浦安駅北口）开往舞滨站；3路经新浦安站（新浦安駅）开往综合公园（総合公園）；11路开往综合公园·日之出南（日の出南）；18路开往高洲海滨公园（高洲海浜公園） |
-| **D** | 柳通南侧，浦安站第4自行车停车场前 | 4·12 | 舞滨站·东京迪士尼乐园（東京ディズニーランド）·千鸟车库（千鳥車庫）（4）；经东京迪士尼海洋（東京ディズニーシー）·度假区酒店（リゾートホテル）开往舞滨站（12） |
-| **E** | 宫前通（宮前通り）沿线，与柳通交叉路口以南 | 5·9 | 新浦安站（5）；舞滨站·京成玫瑰城（京成ローズタウン）（9） |
+<details style="margin:1em 0;padding:.8em;border:1px solid var(--border);border-radius:8px"><summary style="cursor:pointer;font-weight:600">浦安站 · 查看日文原图和线路一览</summary><a href="/images/life-guide/urayasu-station-bus-routes.webp" target="_blank" rel="noopener"><img src="/images/life-guide/urayasu-station-bus-routes.webp" alt="浦安站 · 查看日文原图和线路一览" width="572" height="1743" loading="lazy" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a></details>
 
-此外，车站东侧有**浦安站东口**（浦安駅東口）公交站（1路），车站附近有**散步巴士**（おさんぽバス）的「浦安站」（浦安駅）站点。分别在[散步巴士与1路](#osanpo)一节说明。
+## 按目的地查找 {#branch}
 
-京成官方乘车信息中标示的编号是**A·B·D·E**。市政府的配置图则用**1·2·3**标示下车处。不需要把C当作下车处的名称去找。位置可在<a href="https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020739#pole-map" target="_blank" rel="noopener">京成官方乘车处地图</a>上确认，乘车处与下车处的区别可在<a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/047/342/05.pdf" target="_blank" rel="noopener">市政府配置图（城市建设通讯第5号）</a>上确认。
+<div style="display:flex;flex-wrap:wrap;gap:.55em;margin:1em 0"><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#maihama">舞滨站与迪士尼两座乐园</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shinurayasu">新浦安站</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#takasu">高洲、日之出、综合公园</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#osanpo">东京湾医疗中心与散步巴士</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#gyotoku">本八幡、行德</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#alight">到达浦安站后</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shuttle">墓地公园</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#night">E站台深夜巴士</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#future">E站台迁移计划</a></div>
 
-{{< warn >}}「浦安站入口」除了上车用的乘车处外，还有**仅供下车的地点**。在下车的地方等下一班车，车不会在那里停。上车时请务必移步到A·B·D·E中的任一处。{{< /warn >}}
+1、5、24、38路[自2026年12月26日起调整班次](https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/)。
 
-{{< map q="浦安駅入口 バス停" >}}
+## 舞滨站与迪士尼两座乐园 {#maihama}
 
-## 舞滨站·迪士尼方向（2·4·6·9·12路） {#maihama}
+**E → [9路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200244-1)** 经堀江、富士见。也可在A乘[6路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200238-1)、B乘[2路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200206-1)、D乘[4、12路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200222-1)，请认准「舞浜駅」。
 
-从浦安站入口开往舞滨站的巴士为**2·4·6·9·12路**，分布在A·B·D·E四处。经堀江·富士见的**9路**成人{{< fact "local_bus.urayasu_maihama_fare" >}}·约{{< fact "local_bus.urayasu_maihama_minutes" >}}分钟。所需时间因班次和路况而变化。
+**D → [4、12路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200222-1)**。去东京迪士尼乐园选4路「ランド」，无标记班次只到舞滨站。去东京迪士尼海洋选经度假酒店的12路「ホ」。
 
-| 线路 | 乘车处 | 经由 | 特点 |
-|---|---|---|---|
-| **9** 舞滨线 | E | 堀江六丁目·富士见三丁目（富士見三丁目） | 开往舞滨站。也有只到京成玫瑰城的班次 |
-| **4** 富冈线 | D | 市政府入口（市役所入口）·邮局前（郵便局前） | 有开往「东京迪士尼乐园」的班次。浦安站入口始发 |
-| **12** 舞滨度假区线 | D | 东京迪士尼海洋·度假区酒店 | 开往舞滨站。运行日·时刻请查看官方时刻表 |
-| **6** 市政府线 | A | 市政府前·东海大浦安高中入口 | 先经过市政府和文化会馆，再开往舞滨站 |
-| **2** 今川线 | B | 新浦安站北口·顺天堂医院前（順天堂病院前） | 经新浦安站北口开往舞滨站 |
+浦安站入口与舞滨站之间，9路成人票价{{< fact "local_bus.urayasu_maihama_fare" >}}，约{{< fact "local_bus.urayasu_maihama_minutes" >}}分钟。经新浦安站北口的2路为{{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}。
 
-### 前往D乘车处的方法
+→ [舞滨站](/zh/travel-guide/maihama-station-bus-stops/#map)
 
-D乘车处位于**柳通南侧，浦安站第4自行车停车场前**。从车站一侧过去需要穿过柳通。路线请用上方的官方乘车处地图确认，并利用人行天桥或人行横道。
+## 新浦安站 {#shinurayasu}
 
-### 前往E乘车处的方法
+去南口「新浦安駅」可在B乘3、11、18路，E乘5路或F乘1路。5路「Ｎ」只到NTT浦安前。去「新浦安駅北口」在B乘2路。
 
-E乘车处位于**宫前通沿线，与柳通交叉路口以南**。它与柳通沿线的A·B·D不在同一条路上，请先用官方乘车处地图确认位置再前往。市政府正在推进E乘车处的集中化（[见后文](#future)）。
+→ [新浦安站](/zh/travel-guide/shin-urayasu-station-bus-stops/#map)
 
-经新浦安站北口开往舞滨站的2路（今川线）也从B乘车处发车，但票价为{{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}，比经堀江·富士见的9路绕远。从南行德站发车的37路（大三角线）**不经过浦安站入口**，因此未列入从浦安站出发的乘车信息。
+## 高洲、日之出、综合公园 {#takasu}
 
-## 新浦安站方向（1·2·3·5·11·18路） {#shinurayasu}
+在 **B** 乘[18路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200211-1)去高洲海滨公园，[11路](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200211-1)去日之出南（墓地公园）。去综合公园可乘经明海五丁目的3路或经湾区公园的11路，部分班次中途终到，请认准「総合公園」。
 
-前往新浦安站的巴士集中在**B乘车处**。来到B的巴士无论终点在哪里都会经过新浦安站，所以如果「只要能到新浦安站就行」，在B排队最稳妥。
+↑ [返回地图](#map) · [按目的地查找](#branch)
 
-| 线路 | 乘车处 | 经由 | 终点 |
-|---|---|---|---|
-| **2** 今川线 | B | 神明里（神明裏）·消防本部前 | 经新浦安站北口开往舞滨站 |
-| **3** 浦安东团地线 | B | 新浦安站·明海五丁目 | 综合公园 |
-| **11** Symbol Road线（シンボルロード線） | B | 新浦安站·Bay Park（ベイパーク） | 综合公园·日之出南 |
-| **18** 明海·高洲线 | B | 新浦安站·高洲桥（高洲橋） | 高洲海滨公园 |
-| **5** 堀江线 | E | 堀江六丁目·东野中央（東野中央） | 新浦安站 |
-| **1** 北荣线 | 浦安站东口（官方信息为02） | 北荣二丁目（北栄二丁目）·美滨中学（美浜中学校）。也有经东京湾医疗中心（東京ベイ医療センター）的班次 | 新浦安站（请确认目的地·经由地） |
+## 东京湾医疗中心与散步巴士 {#osanpo}
 
-在堀江·东野方向有事要办的人，乘E乘车处的5路比较方便。
+酒店旁的 **9** 去市政府、新浦安站。E下方的 **9b** 去东京湾医疗中心。市政府线路图上两个方向均为9号。[步行图解](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004543.html) · [线路与票价](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)
 
-## 高洲·日之出·综合公园方向（3·11·18路） {#takasu}
+前往9号，出检票口沿高架下直行，在人行横道前左转，斜穿路口到食其家一侧。经过店铺后，在第一个人行横道前向左走。初中生及以上100日元，小学生及以下免费。
 
-经过新浦安站再往前、前往高洲·日之出·明海方向的巴士也在**B乘车处**。3路经明海五丁目到综合公园，11路经Symbol Road·Bay Park到综合公园·日之出南，18路经高洲桥到高洲海滨公园。请用官方时刻表确认停靠目的地站点的线路和班次。
+京叶银行旁的 **F** 是「浦安駅東口」，在[1路时刻表](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020740&course-sequence=0008200202-18)中为02。去医疗中心选「医療」。
 
-11路开往「日之出南」的班次，是开到浦安市墓地公园附近的全年运行线路。它与盂兰盆节和春秋扫墓期运行的免费接驳巴士不同，任何时期都可用于扫墓。
+## 本八幡、行德 {#gyotoku}
 
-## 散步巴士与1路（东京湾医疗中心方向） {#osanpo}
+在[Y’s Mart旁的G](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00021301)或[西口★](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00021302)乘车。浦安01去本八幡站南口，浦安02去行德站，都经东京湾医疗中心。日文原图仅列浦安01，请以时刻表为准。
 
-### 散步巴士「浦安站」站点
+↑ [返回地图](#map) · [按目的地查找](#branch)
 
-市营社区巴士「散步巴士」的医疗中心线连接东京湾·浦安市川医疗中心（東京ベイ・浦安市川医療センター）与新浦安站，途中停靠浦安站。站点与公交巴士的「浦安站入口」**位置不同**。根据文化会馆的官方指引：出检票口后沿高架桥下前进，不过人行横道直接左转，在全向十字路口走到「食其家」（すき家）一侧。经过该店后，不过第一个人行横道而向左走，就是开往新浦安站的站点。开往东京湾医疗中心的站点请在市政府的站点地图上确认。票价统一100日元。线路·票价的详细说明请看<a href="https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html" target="_blank" rel="noopener">浦安市官方网站的散步巴士介绍</a>。
+## 到达浦安站后 {#alight}
 
-### 浦安站东口公交站（1路 北荣线）
+「浦安駅入口」有4个上车点和3个下车点。下车点1在A、B对面，2在D西侧，3在D对面。换乘请移步到字母站台。
 
-1路的乘车信息在**浦安站东口**，官方时刻表中的乘车处标记为**02**。开往新浦安站的班次有经北荣二丁目·美滨中学的，也有经东京湾医疗中心的。前往医疗中心时，请选择时刻表上标有「医療」的班次。也有「开往浦安站入口」的班次，请同时确认目的地。它与浦安站入口的A·B·D·E是不同的站点。
+[到达浦安站后](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/047/421/kihonkeikaku.pdf#page=5) (PDF) · [舞滨站](/zh/travel-guide/maihama-station-bus-stops/#urayasu)
 
-## 下车后前往车站 {#alight}
+## 墓地公园 {#shuttle}
 
-开往浦安站入口的巴士使用与乘车处不同的下车处。市政府的配置图上有**下车处1·2·3共三处**：1在柳通南侧的A·B附近，2在柳通南侧D的西边，3在柳通北侧D的对面附近。请根据下车地点利用人行天桥或人行横道，按照浦安站的指示标志前往。
+盂兰盆节及春秋彼岸期间，市政府有时会开行免费班车。请按当次公告确认站点和时间。
 
-从舞滨站返回浦安站入口时，请选择**开往浦安站入口的9路**。舞滨站一侧的乘车处整理在[舞滨站公交乘车处指南](/zh/travel-guide/maihama-station-bus-stops/)中。6路也经市政府开往浦安站入口。37路开往南行德站的班次不经过浦安站入口。
+## E站台深夜巴士 {#night}
 
-## 墓地公园免费接驳巴士（盂兰盆节·春秋扫墓期） {#shuttle}
+[9路时刻表](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200244-1)中「★ロ」为双倍票价的深夜班次，终到京成玫瑰城。无标记班次去舞滨站。
 
-在盂兰盆节（お盆）和春分·秋分前后的扫墓期（お彼岸），市政府有时会运行连接浦安站·新浦安站与墓地公园的免费临时接驳巴士。2026年盂兰盆节期间，浦安站的乘车处在**Sakazen（サカゼン）前**，回程的下车处在另一个地点。乘车处和时刻每次运行都可能变化，请在浦安市官方网站确认最新信息。
+## E站台迁移计划 {#future}
 
-## 深夜巴士 {#night}
+市政府计划将E移至柳通南侧。截至2026年12月，E仍在宫前通。
 
-9路有深夜班次，从E乘车处发车。深夜班次不到舞滨站，只开到途中的**京成玫瑰城**，票价为普通票价的两倍。时刻请查看运营商的时刻表。
+[E站台迁移计划](https://www.city.urayasu.lg.jp/shisei/machi/torikumi/1047327/1047421.html)
 
-## E乘车处集中化的方向 {#future}
-
-浦安市在2025年12月的「浦安站周边地区城市建设通讯第5号」中公布了方向：首先将宫前通的E乘车处集中到**柳通南侧街区的市有土地**。迁移时间和具体建设内容请查看市政府的最新信息。
-
-{{< note >}}乘车处的分配可能随时刻表修订而变更。本文为2026年9月时的信息。出发前请在京成巴士千叶西的指引图上确认最新的配置。{{< /note >}}
+↑ [返回地图](#map) · [按目的地查找](#branch)
 
 ## 常见问题 {#faq}
 
 ### 浦安站的公交乘车处有几处？
 
-根据市政府的配置图，「浦安站入口」的乘车处有A·B·D·E四处，下车处有1·2·3三处，共7处。京成的官方乘车信息也是A·B·D·E。另外还有浦安站东口的1路和散步巴士的「浦安站」站点。
+「浦安駅入口」有4个上车点和3个下车点。下车点1在A、B对面，2在D西侧，3在D对面。换乘请移步到字母站台。
 
 ### 从浦安站前往舞滨站·东京迪士尼乐园，在哪个乘车处上车？
 
-经堀江·富士见的9路在E，经市政府的6路在A，经新浦安站北口的2路在B。4路和12路在D，4路有经舞滨站开往东京迪士尼乐园的班次，12路有经东京迪士尼海洋·度假区酒店开往舞滨站的班次。9路成人{{< fact "local_bus.urayasu_maihama_fare" >}}·约{{< fact "local_bus.urayasu_maihama_minutes" >}}分钟。目的地和运行日请查看官方时刻表。
+E → 9路 经堀江、富士见。也可在A乘6路、B乘2路、D乘4、12路，请认准「舞浜駅」。 D → 4、12路。去东京迪士尼乐园选4路「ランド」，无标记班次只到舞滨站。去东京迪士尼海洋选经度假酒店的12路「ホ」。
 
 ### 「浦安站入口E」公交站在哪里？
 
-位于宫前通沿线、与柳通交叉路口以南。5路（开往新浦安站）和9路（开往舞滨站·京成玫瑰城）从这里发车。出发前请在京成的官方乘车处地图上确认位置。
+过路口到浦安Beaufort酒店一侧，沿宫前通向南走。9路去舞滨站，5路去新浦安站。
 
 ### 从浦安站前往新浦安站，在哪个乘车处上车？
 
-B的2路经新浦安站北口，3·11·18路经新浦安站。E的5路也开往新浦安站。1路在浦安站东口官方信息标示为「02」的乘车处上车。散步巴士医疗中心线也有开往新浦安站的班次，乘车处与公交巴士不在同一地点。
+去南口「新浦安駅」可在B乘3、11、18路，E乘5路或F乘1路。5路「Ｎ」只到NTT浦安前。去「新浦安駅北口」在B乘2路。
 
 ### 从浦安站有前往羽田机场的利木津巴士吗？
 
-浦安站周边没有利木津巴士站点。前往机场可乘新浦安站发车的利木津巴士，或乘东西线到日本桥再换乘。新浦安站的乘车处请在机场巴士运营商的最新信息中确认。
+浦安站没有直达机场的巴士。去羽田、成田机场可到新浦安站北口J乘车。
 
 ### 乘车处的位置今后会变吗？
 
-浦安市已公布方向：首先将宫前通的E乘车处集中到柳通南侧街区的市有土地。迁移时间和运营变更请查看市政府和运营商的最新信息。
+市政府计划将E移至柳通南侧。截至2026年12月，E仍在宫前通。
 
 ## 官方链接·咨询 {#links}
 
@@ -188,9 +168,8 @@ B的2路经新浦安站北口，3·11·18路经新浦安站。E的5路也开往�
 
 ## 三站公交乘车处指南 {#station-nav}
 
-- [浦安站公交乘车处指南](/zh/travel-guide/urayasu-station-bus-stops/)（本页）
-- [新浦安站公交乘车处指南](/zh/travel-guide/shin-urayasu-station-bus-stops/)：南口A〜G·H，北口·机场J
-- [舞滨站公交乘车处指南](/zh/travel-guide/maihama-station-bus-stops/)：南口01〜04号与酒店班车C-3
-- [各站公交乘车处指南（入口）](/zh/travel-guide/station-bus-stops/)：站间移动速查表
+- [新浦安站 · 公交站点图](/zh/travel-guide/shin-urayasu-station-bus-stops/)
+- [舞滨站 · 公交站点图](/zh/travel-guide/maihama-station-bus-stops/)
+- [浦安站、新浦安站、舞滨站公交站点图与站间时刻表](/zh/travel-guide/station-bus-stops/)
 
 返回交通专题：[东京迪士尼·浦安交通指南](/zh/travel-guide/urayasu-maihama-access-guide/)

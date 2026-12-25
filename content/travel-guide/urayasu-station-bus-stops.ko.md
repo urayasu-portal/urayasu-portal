@@ -1,13 +1,14 @@
 ---
-title: "우라야스역 버스 승차장 가이드 | '우라야스역 입구' A·B·D·E 위치와 목적지별 승차장"
+title: "우라야스역 버스 승차장 지도와 목적지별 안내 A·B·D·E"
 slug: "urayasu-station-bus-stops"
 translationKey: "bus-noriba-urayasu"
 guideParent: "/travel-guide/station-bus-stops"
 badge: "교통"
-description: "도자이선 우라야스역 주변에 있는 '우라야스역 입구' 정류장의 승차장 A·B·D·E와 하차장 3곳을 정리했습니다. 마이하마역 방면은 A·B·D·E, 신우라야스역 방면은 B·E와 우라야스역 동쪽 출구의 1계통. 목적지별 승차장, 오산포 버스, 심야 버스, E 승차장 집약 방향도 공식 정보로 확인했습니다."
+description: "신우라야스역은 지바 은행과 사카젠을 지나 B에서, 호리에 경유 마이하마역은 우라야스 뷰포트 호텔 쪽으로 건너가 E에서 타세요. 네 곳 모두 정류장 이름은 ‘浦安駅入口’입니다."
 noDate: true
 tgNav: true
-factChecked: "2026-10-01"
+lastmod: 2026-12-25
+factChecked: "2026-12-25"
 images: ["/images/og-access.png"]
 sources:
   - name: "게이세이 버스 지바 웨스트 치도리 영업소(구 도쿄 베이시티 교통)"
@@ -24,158 +25,135 @@ sources:
     url: "https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html"
   - name: "우라야스시 문화회관 우라야스역 오산포 버스 승차장 안내"
     url: "https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004543.html"
+  - name: "게이세이 버스 그룹 지역 노선도(일본어 PDF)"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
+  - name: "1·5·24·38번은 2026년 12월 26일부터 운행 횟수가 바뀝니다."
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/"
 faq:
   - q: "우라야스역의 버스 승차장은 몇 곳인가요?"
-    a: "시의 배치도에 따르면 '우라야스역 입구(浦安駅入口)'의 승차장이 A·B·D·E 4곳, 하차장이 1·2·3 3곳으로 모두 7곳입니다. 게이세이의 공식 승차 안내도 A·B·D·E입니다. 이와 별도로 우라야스역 동쪽 출구의 1계통과 오산포 버스의 '우라야스역(浦安駅)' 정류장이 있습니다."
+    a: "‘浦安駅入口’에는 승차장 4곳과 하차장 3곳이 있습니다. 하차장 1은 A·B 맞은편, 2는 D 서쪽, 3은 D 맞은편입니다. 환승할 때는 알파벳 승차장으로 이동하세요."
   - q: "우라야스역에서 마이하마역·도쿄 디즈니랜드로 가려면 어느 승차장인가요?"
-    a: "호리에·후지미 경유 9계통은 E, 시청 경유 6계통은 A, 신우라야스역 북쪽 출구 경유 2계통은 B입니다. 4계통과 12계통은 D이며, 4계통에는 마이하마역 경유 도쿄 디즈니랜드행, 12계통에는 도쿄 디즈니씨·리조트 호텔 경유 마이하마역행이 있습니다. 9계통은 성인 210엔·약 20분입니다. 행선지와 운행일은 공식 시간표에서 확인하세요."
+    a: "E → 9번 은 호리에·후지미를 지납니다. A의 6번, B의 2번, D의 4·12번에서도 ‘舞浜駅’행을 탈 수 있습니다. D → 4·12번. 도쿄 디즈니랜드는 ‘ランド’ 표시 4번을 타세요. 표시 없는 4번은 마이하마역까지만 갑니다. 도쿄 디즈니씨는 리조트 호텔 경유 ‘ホ’ 표시 12번입니다."
   - q: "'우라야스역 입구 E' 정류장은 어디에 있나요?"
-    a: "미야마에도리 변, 야나기도리와의 교차로보다 남쪽에 있습니다. 5계통(신우라야스역행)과 9계통(마이하마역행·게이세이 로즈타운행)이 출발합니다. 출발 전 게이세이의 공식 승차장 지도에서 위치를 확인하세요."
+    a: "우라야스 뷰포트 호텔 쪽으로 건너 미야마에 거리를 따라 남쪽으로 가세요. 마이하마역은 9번, 신우라야스역은 5번입니다."
   - q: "우라야스역에서 신우라야스역으로 가려면 어느 승차장인가요?"
-    a: "B의 2계통은 신우라야스역 북쪽 출구, 3·11·18계통은 신우라야스역을 경유합니다. E의 5계통도 신우라야스역행입니다. 1계통은 우라야스역 동쪽 출구의 공식 안내 '02'에서 탑니다. 오산포 버스 의료센터선에도 신우라야스역행이 있으며, 승차장은 노선버스와 다른 곳입니다."
+    a: "남쪽 ‘新浦安駅’은 B에서 3·11·18번, E에서 5번, F에서 1번을 탑니다. 5번 ‘Ｎ’은 NTT 우라야스 앞이 종점입니다. 북쪽 ‘新浦安駅北口’는 B에서 2번입니다."
   - q: "우라야스역에서 하네다 공항으로 가는 리무진 버스가 있나요?"
-    a: "우라야스역 주변에는 리무진 버스 정류장이 없습니다. 공항으로는 신우라야스역발 리무진 버스를 이용하거나, 도자이선으로 니혼바시까지 가서 갈아타는 방법이 있습니다. 신우라야스역의 승차장은 공항버스 사업자의 최신 안내에서 확인하세요."
+    a: "우라야스역에는 공항 직행버스가 없습니다. 하네다·나리타 공항행은 신우라야스역 북쪽 출구 J에서 탑니다."
   - q: "승차장 위치는 앞으로 바뀌나요?"
-    a: "우라야스시는 우선 미야마에도리의 E 승차장을 야나기도리 남쪽 블록의 시유지로 집약하는 방향을 발표했습니다. 이전 시기나 운용 변경은 시와 사업자의 최신 안내에서 확인하세요."
+    a: "시는 E를 야나기 거리 남쪽으로 옮길 계획입니다. 2026년 12월 현재는 미야마에 거리에 있습니다."
 ---
 
-도쿄 메트로 도자이선의 우라야스역에는 역 앞 로터리로 들어오는 노선버스가 없습니다. 그래서 '우라야스역 입구(浦安駅入口)'라는 같은 이름의 정류장이 역 주변에 **7곳** 흩어져 있어, 처음 온 사람은 "어디에 줄을 서야 하지?"에서 헤매게 됩니다. 이 글은 **목적지에서 승차장을 거꾸로 찾을 수 있도록** 만들었습니다.
+신우라야스역은 지바 은행과 사카젠을 지나 B에서, 호리에 경유 마이하마역은 우라야스 뷰포트 호텔 쪽으로 건너가 E에서 타세요. 네 곳 모두 정류장 이름은 ‘浦安駅入口’입니다.
 
-**이 글에서 알 수 있는 것**
+**[버스 승차장 지도](#map) · [목적지별 승차장](#branch)**
 
-- 승차장 A·B·D·E의 위치와 각 승차장에서 출발하는 계통·행선지
-- 마이하마역·디즈니, 신우라야스역, 다카스·히노데 방면으로 가는 방법
-- 오산포 버스, 묘지공원 셔틀, 심야 버스의 승차장
-- 시가 발표한 E 승차장 집약화 방향
+## 우라야스역 · 버스 승차장 지도 {#map}
 
-## 목적지에서 고르기 {#branch}
+<figure style="margin:1em 0;text-align:center"><a href="/images/life-guide/urayasu-station-bus-map.ko.webp" target="_blank" rel="noopener"><img src="/images/life-guide/urayasu-station-bus-map.ko.webp" alt="야나기 거리 역 쪽에는 B와 A, 길 건너에는 D, 미야마에 거리에는 E가 있습니다." width="1728" height="1998" loading="eager" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a><figcaption style="line-height:1.6"><a href="/images/life-guide/urayasu-station-bus-map.ko.webp" target="_blank" rel="noopener">지도 확대</a> · <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">게이세이 버스 그룹 지역 노선도(일본어 PDF)</a></figcaption></figure>
 
-| 목적지 | 승차장 |
+{{< note >}}마이하마역행 9번은 E에서 탑니다. 지도의 9와 9b는 오산포 버스 정류장입니다. ‘舞浜駅’행을 고르세요. ‘ロ’와 ‘★ロ’는 게이세이 로즈타운까지만 갑니다.{{< /note >}}
+
+노선 번호를 누르면 일본어 공식 시간표가 열립니다. 탑승 날짜와 버스 앞면의 행선지를 확인하세요.
+
+| 승차장 | 위치와 노선 |
 |---|---|
-| [마이하마역·디즈니로](#maihama) | A·B·D·E 승차장 |
-| [신우라야스역으로](#shinurayasu) | B·E·우라야스역 동쪽 출구 |
-| [다카스·히노데·종합공원으로](#takasu) | B 승차장 |
-| [도쿄베이 의료센터로](#osanpo) | 오산포 버스·1계통 |
-| [버스에서 내려 역으로 가기](#alight) | 하차 장소와 개찰구까지의 길 |
-| [묘지공원 무료 버스 타기](#shuttle) | 오봉·오히간 임시편 |
+| **B** | 야나기 거리를 건너지 말고 사카젠을 지나세요. 신우라야스역 남쪽은 [3·11·18번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200211-1), 북쪽은 [2번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200206-1)입니다. |
+| **A** | B를 지나 [6번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200238-1)을 타면 시청을 거쳐 마이하마역으로 갑니다. |
+| **D** | 횡단보도나 육교로 야나기 거리를 건너세요. 제4 자전거 주차장 앞에서 [4·12번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200222-1)을 탑니다. |
+| **E** | 우라야스 뷰포트 호텔 쪽으로 건너 미야마에 거리를 따라 남쪽으로 가세요. 마이하마역은 [9번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200244-1), 신우라야스역은 [5번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200228-1)입니다. |
 
-## 승차장 전체 구성 {#map}
+<details style="margin:1em 0;padding:.8em;border:1px solid var(--border);border-radius:8px"><summary style="cursor:pointer;font-weight:600">우라야스역 · 일본어 원본 지도와 노선표 보기</summary><a href="/images/life-guide/urayasu-station-bus-routes.webp" target="_blank" rel="noopener"><img src="/images/life-guide/urayasu-station-bus-routes.webp" alt="우라야스역 · 일본어 원본 지도와 노선표 보기" width="572" height="1743" loading="lazy" style="display:block;width:100%;max-width:576px;height:auto;margin:0 auto;border-radius:0"></a></details>
 
-노선버스는 모두 **게이세이 버스 지바 웨스트 치도리 영업소**(구 도쿄 베이시티 교통)가 운행합니다. 승차용 승차장은 A·B·D·E 4곳이며 방면별로 나뉘어 있습니다.
+## 목적지별 승차장 {#branch}
 
-| 승차장 | 위치 기준 | 계통 | 주요 행선지 |
-|---|---|---|---|
-| **A** | 야나기도리(やなぎ通り) 북쪽. B 승차장의 동쪽 | 6 | 시청 앞(市役所前)·도카이대 우라야스고교 입구(東海大浦安高校入口) 경유 마이하마역(舞浜駅) |
-| **B** | 야나기도리 북쪽. A 승차장의 서쪽 | 2·3·11·18 | 2는 신우라야스역 북쪽 출구(新浦安駅北口) 경유 마이하마역, 3은 신우라야스역(新浦安駅) 경유 종합공원(総合公園), 11은 종합공원·히노데미나미(日の出南), 18은 다카스 해변공원(高洲海浜公園) |
-| **D** | 야나기도리 남쪽. 우라야스역 제4자전거 주차장 앞 | 4·12 | 마이하마역·도쿄 디즈니랜드(東京ディズニーランド)·치도리 차고(千鳥車庫)(4), 도쿄 디즈니씨(東京ディズニーシー)·리조트 호텔 경유 마이하마역(12) |
-| **E** | 미야마에도리(宮前通り) 변. 야나기도리와의 교차로보다 남쪽 | 5·9 | 신우라야스역(5), 마이하마역·게이세이 로즈타운(京成ローズタウン)(9) |
+<div style="display:flex;flex-wrap:wrap;gap:.55em;margin:1em 0"><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#maihama">마이하마역·디즈니랜드·디즈니씨</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shinurayasu">신우라야스역</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#takasu">다카스·히노데·종합공원</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#osanpo">도쿄베이 의료센터·오산포 버스</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#gyotoku">모토야와타·교토쿠</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#alight">우라야스역 하차 후</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#shuttle">묘지공원</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#night">E 심야버스</a><a style="display:block;padding:.55em .85em;line-height:1.45;box-shadow:none;border:1px solid currentColor;border-radius:8px;font-weight:600" href="#future">E 승차장 이전 계획</a></div>
 
-이 밖에 역 동쪽에는 **우라야스역 동쪽 출구(浦安駅東口)** 정류장(1계통), 역 근처에는 **오산포 버스**의 '우라야스역(浦安駅)' 정류장이 있습니다. 각각 [오산포 버스와 1계통](#osanpo) 항목에서 설명합니다.
+1·5·24·38번은 [2026년 12월 26일부터 운행 횟수가 바뀝니다](https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/).
 
-게이세이의 공식 승차 안내에 나오는 기호는 **A·B·D·E**입니다. 시의 배치도에서는 하차장을 **1·2·3**으로 표시합니다. C를 하차장 이름으로 찾을 필요는 없습니다. 위치는 [게이세이 공식 승차장 지도](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00020739#pole-map), 승차장과 하차장의 차이는 [시의 배치도(마을 만들기 소식 제5호)](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/047/342/05.pdf)에서 확인할 수 있습니다.
+## 마이하마역·디즈니랜드·디즈니씨 {#maihama}
 
-{{< warn >}}'우라야스역 입구'에는 승차용 승차장 외에 **하차 전용 장소**가 있습니다. 버스에서 내린 곳에서 다음 버스를 기다려도 그곳에는 서지 않습니다. 탈 때는 반드시 A·B·D·E 중 한 곳으로 이동하세요.{{< /warn >}}
+**E → [9번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200244-1)** 은 호리에·후지미를 지납니다. A의 [6번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200238-1), B의 [2번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200206-1), D의 [4·12번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200222-1)에서도 ‘舞浜駅’행을 탈 수 있습니다.
 
-{{< map q="浦安駅入口 バス停" >}}
+**D → [4·12번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200222-1)**. 도쿄 디즈니랜드는 ‘ランド’ 표시 4번을 타세요. 표시 없는 4번은 마이하마역까지만 갑니다. 도쿄 디즈니씨는 리조트 호텔 경유 ‘ホ’ 표시 12번입니다.
 
-## 마이하마역·디즈니 방면(2·4·6·9·12계통) {#maihama}
+우라야스역 입구와 마이하마역 사이 9번 버스는 성인 {{< fact "local_bus.urayasu_maihama_fare" >}}이며 약 {{< fact "local_bus.urayasu_maihama_minutes" >}}분 걸립니다. 신우라야스역 북쪽 출구를 지나는 2번은 {{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}입니다.
 
-우라야스역 입구에서 마이하마역으로 가는 버스는 **2·4·6·9·12계통**이며, A·B·D·E 4곳으로 나뉘어 있습니다. 호리에·후지미 경유 **9계통**은 성인 {{< fact "local_bus.urayasu_maihama_fare" >}}·약 {{< fact "local_bus.urayasu_maihama_minutes" >}}분입니다. 소요 시간은 편이나 도로 상황에 따라 달라집니다.
+→ [마이하마역](/ko/travel-guide/maihama-station-bus-stops/#map)
 
-| 계통 | 승차장 | 경유 | 특징 |
-|---|---|---|---|
-| **9** 마이하마선 | E | 호리에 6초메(堀江六丁目)·후지미 3초메(富士見三丁目) | 마이하마역행. 게이세이 로즈타운 종점인 편도 있음 |
-| **4** 도미오카선 | D | 시청 입구(市役所入口)·우체국 앞(郵便局前) | '도쿄 디즈니랜드'행이 있음. 우라야스역 입구 출발 |
-| **12** 마이하마 리조트선 | D | 도쿄 디즈니씨·리조트 호텔 | 마이하마역행. 운행일·시간은 공식 시간표에서 확인 |
-| **6** 시청선 | A | 시청 앞·도카이대 우라야스고교 입구 | 시청이나 문화회관을 들른 뒤 마이하마역으로 |
-| **2** 이마가와선 | B | 신우라야스역 북쪽 출구·준텐도 병원 앞(順天堂病院前) | 신우라야스역 북쪽 출구를 경유해 마이하마역으로 |
+## 신우라야스역 {#shinurayasu}
 
-### D 승차장 가는 법
+남쪽 ‘新浦安駅’은 B에서 3·11·18번, E에서 5번, F에서 1번을 탑니다. 5번 ‘Ｎ’은 NTT 우라야스 앞이 종점입니다. 북쪽 ‘新浦安駅北口’는 B에서 2번입니다.
 
-D 승차장은 **야나기도리 남쪽, 우라야스역 제4자전거 주차장 앞**입니다. 역 쪽에서는 야나기도리를 건너야 하는 위치입니다. 길은 위의 공식 승차장 지도에서 확인하고 육교나 횡단보도를 이용하세요.
+→ [신우라야스역](/ko/travel-guide/shin-urayasu-station-bus-stops/#map)
 
-### E 승차장 가는 법
+## 다카스·히노데·종합공원 {#takasu}
 
-E 승차장은 **미야마에도리 변, 야나기도리와의 교차로보다 남쪽**입니다. 야나기도리 변의 A·B·D와는 다른 길에 있으니 공식 승차장 지도에서 위치를 확인한 뒤 이동하세요. 시는 E 승차장 집약화를 추진하고 있습니다([뒤에서 설명](#future)).
+**B** 에서 다카스 해변공원은 [18번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200211-1), 히노데미나미(묘지공원)는 [11번](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200211-1)입니다. 종합공원은 아케미 5초메 경유 3번 또는 베이파크 경유 11번 중 ‘総合公園’행을 고르세요. 중간에 운행을 마치는 편도 있습니다.
 
-신우라야스역 북쪽 출구를 경유해 마이하마역까지 가는 2계통(이마가와선)도 B 승차장에서 출발하지만, 요금은 {{< fact "local_bus.urayasu_maihama_fare_via_shin" >}}입니다. 호리에·후지미 경유 9계통보다 돌아서 갑니다. 미나미교토쿠역(南行徳駅)발 37계통(다이산카쿠선)은 **우라야스역 입구를 경유하지 않습니다**. 우라야스역에서의 승차 안내에는 포함하지 않았습니다.
+↑ [지도로 돌아가기](#map) · [목적지별 승차장](#branch)
 
-## 신우라야스역 방면(1·2·3·5·11·18계통) {#shinurayasu}
+## 도쿄베이 의료센터·오산포 버스 {#osanpo}
 
-신우라야스역으로 가는 버스는 **B 승차장**에 모여 있습니다. B로 오는 버스는 종점이 어디든 신우라야스역을 경유하므로, "신우라야스역까지만 가면 된다"면 B에 줄을 서는 것이 확실합니다.
+호텔 옆 **9** 는 시청·신우라야스역 방면, 지도에서 E 아래 **9b** 는 도쿄베이 의료센터 방면입니다. 시 노선도에는 양방향 모두 9로 표시됩니다. [사진 길 안내](https://www.urayasu-zaidan.or.jp/urayasu-bunka/1004543.html) · [노선과 요금](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)
 
-| 계통 | 승차장 | 경유 | 종점 |
-|---|---|---|---|
-| **2** 이마가와선 | B | 신메이우라(神明裏)·소방본부 앞(消防本部前) | 신우라야스역 북쪽 출구를 거쳐 마이하마역 |
-| **3** 우라야스히가시 단지선 | B | 신우라야스역·아케미 5초메(明海五丁目) | 종합공원 |
-| **11** 심볼로드선 | B | 신우라야스역·베이파크(ベイパーク) | 종합공원·히노데미나미 |
-| **18** 아케미·다카스선 | B | 신우라야스역·다카스바시(高洲橋) | 다카스 해변공원 |
-| **5** 호리에선 | E | 호리에 6초메·히가시노 주오(東野中央) | 신우라야스역 |
-| **1** 기타자카에선 | 우라야스역 동쪽 출구(공식 안내는 02) | 기타자카에 2초메(北栄二丁目)·미하마 중학교(美浜中学校). 도쿄베이 의료센터 경유 편도 있음 | 신우라야스역(행선지·경유지를 확인) |
+9번은 개찰구에서 고가 아래로 직진해 횡단보도 앞에서 왼쪽으로 도세요. 교차로를 스키야 방향으로 건넌 뒤 가게를 지나 첫 횡단보도 앞에서 왼쪽으로 가세요. 중학생 이상 100엔, 초등학생 이하는 무료입니다.
 
-호리에·히가시노 방면에 볼일이 있다면 E 승차장의 5계통이 편리합니다.
+게이요 은행 옆 **F** 는 ‘浦安駅東口’로 [1번 시간표](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020740&course-sequence=0008200202-18)의 02입니다. 의료센터는 ‘医療’ 표시를 고르세요.
 
-## 다카스·히노데·종합공원 방면(3·11·18계통) {#takasu}
+## 모토야와타·교토쿠 {#gyotoku}
 
-신우라야스역 너머 다카스·히노데·아케미 방면으로 가는 버스도 **B 승차장**입니다. 3계통은 아케미 5초메 경유로 종합공원, 11계통은 심볼로드·베이파크 경유로 종합공원·히노데미나미, 18계통은 다카스바시 경유로 다카스 해변공원까지 갑니다. 목적지 정류장에 서는 계통과 편을 공식 시간표에서 확인하세요.
+[와이즈마트 옆 G](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00021301)와 [서쪽 출구 ★](https://transfer-cloud.navitime.biz/keiseibus-group/courses?busstop=00021302)에서 의료센터를 거쳐 모토야와타역 남쪽 출구로 가는 浦安01과 교토쿠역행 浦安02를 탑니다. 일본어 원본에는 浦安01만 있어 시간표도 확인하세요.
 
-11계통의 '히노데미나미'행은 우라야스시 묘지공원(浦安市墓地公園)의 가장 가까운 곳까지 가는 연중 노선입니다. 오봉이나 오히간에 운행되는 무료 셔틀버스와는 별개이므로, 시기와 관계없이 성묘에 이용할 수 있습니다.
+↑ [지도로 돌아가기](#map) · [목적지별 승차장](#branch)
 
-## 오산포 버스와 1계통(도쿄베이 의료센터 방면) {#osanpo}
+## 우라야스역 하차 후 {#alight}
 
-### 오산포 버스 '우라야스역' 정류장
+‘浦安駅入口’에는 승차장 4곳과 하차장 3곳이 있습니다. 하차장 1은 A·B 맞은편, 2는 D 서쪽, 3은 D 맞은편입니다. 환승할 때는 알파벳 승차장으로 이동하세요.
 
-시의 커뮤니티 버스 '오산포 버스' 의료센터선은 도쿄베이·우라야스 이치카와 의료센터와 신우라야스역을 잇고, 도중에 우라야스역에 들릅니다. 정류장은 노선버스의 '우라야스역 입구'와 **다른 곳**입니다. 문화회관의 공식 안내에 따르면, 개찰구에서 고가 아래를 따라가다 횡단보도를 건너지 말고 왼쪽으로 돈 뒤, 스크램블 교차로를 '스키야(すき家)' 쪽으로 건넙니다. 가게를 지나 첫 번째 횡단보도를 건너지 말고 왼쪽으로 가면 신우라야스역행 정류장이 있습니다. 도쿄베이 의료센터행 정류장은 시의 정류장 지도에서 확인하세요. 요금은 일률 100엔입니다. 노선·요금 자세한 내용은 [우라야스시 공식 사이트의 오산포 버스 안내](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)에서 확인하세요.
+[우라야스역 하차 후](https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/047/421/kihonkeikaku.pdf#page=5) (PDF) · [마이하마역](/ko/travel-guide/maihama-station-bus-stops/#urayasu)
 
-### 우라야스역 동쪽 출구 정류장(1계통 기타자카에선)
+## 묘지공원 {#shuttle}
 
-1계통의 승차 안내는 **우라야스역 동쪽 출구**에 있으며, 공식 시간표의 승차장 표기는 **02**입니다. 신우라야스역행에는 기타자카에 2초메·미하마 중학교 경유 편과 도쿄베이 의료센터를 경유하는 편이 있습니다. 의료센터로 갈 때는 시간표에 '医療' 표시가 있는 편을 고르세요. '우라야스역 입구행' 편도 있으니 행선지도 확인하세요. 우라야스역 입구의 A·B·D·E와는 다른 정류장입니다.
+오봉과 봄·가을 히간 기간에는 시에서 무료 셔틀을 운행하기도 합니다. 승차장과 시간은 해당 기간의 시 공지를 확인하세요.
 
-## 버스에서 내려 역으로 가기 {#alight}
+## E 심야버스 {#night}
 
-우라야스역 입구행 버스는 승차장과 다른 하차장을 이용합니다. 시의 배치도에는 **하차장 1·2·3의 3곳**이 있으며, 1은 야나기도리 남쪽의 A·B 부근, 2는 야나기도리 남쪽의 D보다 서쪽, 3은 야나기도리 북쪽의 D 맞은편 부근입니다. 내린 장소에 따라 육교나 횡단보도를 이용하고 우라야스역 안내 표지를 따라가세요.
+[9번 시간표](https://transfer-cloud.navitime.biz/keiseibus-group/courses/timetables?busstop=00020739&course-sequence=0008200244-1)의 ‘★ロ’는 게이세이 로즈타운행 심야버스로 요금이 두 배입니다. 표시 없는 편이 마이하마역행입니다.
 
-마이하마역에서 우라야스역 입구로 돌아올 때는 **9계통 우라야스역 입구행**을 고르세요. 마이하마역 쪽 승차장은 [마이하마역 버스 승차장 가이드](/ko/travel-guide/maihama-station-bus-stops/)에 정리했습니다. 6계통도 시청을 경유해 우라야스역 입구로 갑니다. 37계통 미나미교토쿠역행은 우라야스역 입구를 지나지 않습니다.
+## E 승차장 이전 계획 {#future}
 
-## 묘지공원 무료 셔틀버스(오봉·오히간) {#shuttle}
+시는 E를 야나기 거리 남쪽으로 옮길 계획입니다. 2026년 12월 현재는 미야마에 거리에 있습니다.
 
-오봉이나 오히간 시기에 시가 우라야스역·신우라야스역과 묘지공원을 잇는 무료 임시 셔틀버스를 운행하는 경우가 있습니다. 2026년 오봉에는 우라야스역 승차장이 **사카젠 앞**(サカゼン前)이었고, 돌아올 때의 하차 장소는 다른 곳이었습니다. 승차장이나 시간은 운행할 때마다 바뀔 수 있으니 우라야스시 공식 사이트에서 최신 안내를 확인하세요.
+[E 승차장 이전 계획](https://www.city.urayasu.lg.jp/shisei/machi/torikumi/1047327/1047421.html)
 
-## 심야 버스 {#night}
-
-9계통에는 심야편이 있으며 E 승차장에서 출발합니다. 심야편은 마이하마역까지 가지 않고 도중의 **게이세이 로즈타운**이 종점이며, 요금은 일반 요금의 두 배입니다. 시간은 사업자의 시간표에서 확인하세요.
-
-## E 승차장 집약화 방향 {#future}
-
-우라야스시는 2025년 12월 '우라야스역 주변 지구 마을 만들기 소식 제5호'에서 우선 미야마에도리의 E 승차장을 **야나기도리 남쪽 블록의 시유지**로 집약하는 방향을 발표했습니다. 이전 시기나 구체적인 정비 내용은 시의 최신 안내에서 확인하세요.
-
-{{< note >}}승차장 배정은 시간표 개정으로 바뀔 수 있습니다. 이 글은 2026년 9월 시점의 정보입니다. 출발 전 게이세이 버스 지바 웨스트의 안내도에서 최신 배치를 확인하세요.{{< /note >}}
+↑ [지도로 돌아가기](#map) · [목적지별 승차장](#branch)
 
 ## 자주 묻는 질문 {#faq}
 
 ### 우라야스역의 버스 승차장은 몇 곳인가요?
 
-시의 배치도에 따르면 '우라야스역 입구(浦安駅入口)'의 승차장이 A·B·D·E 4곳, 하차장이 1·2·3 3곳으로 모두 7곳입니다. 게이세이의 공식 승차 안내도 A·B·D·E입니다. 이와 별도로 우라야스역 동쪽 출구의 1계통과 오산포 버스의 '우라야스역(浦安駅)' 정류장이 있습니다.
+‘浦安駅入口’에는 승차장 4곳과 하차장 3곳이 있습니다. 하차장 1은 A·B 맞은편, 2는 D 서쪽, 3은 D 맞은편입니다. 환승할 때는 알파벳 승차장으로 이동하세요.
 
 ### 우라야스역에서 마이하마역·도쿄 디즈니랜드로 가려면 어느 승차장인가요?
 
-호리에·후지미 경유 9계통은 E, 시청 경유 6계통은 A, 신우라야스역 북쪽 출구 경유 2계통은 B입니다. 4계통과 12계통은 D이며, 4계통에는 마이하마역 경유 도쿄 디즈니랜드행, 12계통에는 도쿄 디즈니씨·리조트 호텔 경유 마이하마역행이 있습니다. 9계통은 성인 {{< fact "local_bus.urayasu_maihama_fare" >}}·약 {{< fact "local_bus.urayasu_maihama_minutes" >}}분입니다. 행선지와 운행일은 공식 시간표에서 확인하세요.
+E → 9번 은 호리에·후지미를 지납니다. A의 6번, B의 2번, D의 4·12번에서도 ‘舞浜駅’행을 탈 수 있습니다. D → 4·12번. 도쿄 디즈니랜드는 ‘ランド’ 표시 4번을 타세요. 표시 없는 4번은 마이하마역까지만 갑니다. 도쿄 디즈니씨는 리조트 호텔 경유 ‘ホ’ 표시 12번입니다.
 
 ### '우라야스역 입구 E' 정류장은 어디에 있나요?
 
-미야마에도리 변, 야나기도리와의 교차로보다 남쪽에 있습니다. 5계통(신우라야스역행)과 9계통(마이하마역행·게이세이 로즈타운행)이 출발합니다. 출발 전 게이세이의 공식 승차장 지도에서 위치를 확인하세요.
+우라야스 뷰포트 호텔 쪽으로 건너 미야마에 거리를 따라 남쪽으로 가세요. 마이하마역은 9번, 신우라야스역은 5번입니다.
 
 ### 우라야스역에서 신우라야스역으로 가려면 어느 승차장인가요?
 
-B의 2계통은 신우라야스역 북쪽 출구, 3·11·18계통은 신우라야스역을 경유합니다. E의 5계통도 신우라야스역행입니다. 1계통은 우라야스역 동쪽 출구의 공식 안내 '02'에서 탑니다. 오산포 버스 의료센터선에도 신우라야스역행이 있으며, 승차장은 노선버스와 다른 곳입니다.
+남쪽 ‘新浦安駅’은 B에서 3·11·18번, E에서 5번, F에서 1번을 탑니다. 5번 ‘Ｎ’은 NTT 우라야스 앞이 종점입니다. 북쪽 ‘新浦安駅北口’는 B에서 2번입니다.
 
 ### 우라야스역에서 하네다 공항으로 가는 리무진 버스가 있나요?
 
-우라야스역 주변에는 리무진 버스 정류장이 없습니다. 공항으로는 신우라야스역발 리무진 버스를 이용하거나, 도자이선으로 니혼바시까지 가서 갈아타는 방법이 있습니다. 신우라야스역의 승차장은 공항버스 사업자의 최신 안내에서 확인하세요.
+우라야스역에는 공항 직행버스가 없습니다. 하네다·나리타 공항행은 신우라야스역 북쪽 출구 J에서 탑니다.
 
 ### 승차장 위치는 앞으로 바뀌나요?
 
-우라야스시는 우선 미야마에도리의 E 승차장을 야나기도리 남쪽 블록의 시유지로 집약하는 방향을 발표했습니다. 이전 시기나 운용 변경은 시와 사업자의 최신 안내에서 확인하세요.
+시는 E를 야나기 거리 남쪽으로 옮길 계획입니다. 2026년 12월 현재는 미야마에 거리에 있습니다.
 
 ## 공식 링크·문의처 {#links}
 
@@ -184,15 +162,14 @@ B의 2계통은 신우라야스역 북쪽 출구, 3·11·18계통은 신우라�
 - [우라야스시 우라야스역 입구 버스 정류장 집약화 사업](https://www.city.urayasu.lg.jp/shisei/machi/torikumi/1047327/1047421.html)
 - [우라야스시 오산포 버스(노선도·시간표 등)](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html)
 
-문의: 게이세이 버스 지바 웨스트 치도리 영업소(구 도쿄 베이시티 교통) 전화 [050-1809-3651](tel:05018093651)(영업소 접수 9:00–19:00).
+문의: 게이세이 버스 지바 웨스트 치도리 영업소(구 도쿄 베이시티 교통) 전화 <a href="tel:05018093651">050-1809-3651</a>(영업소 접수 9:00–19:00).
 
 오산포 버스의 노선·요금은 [우라야스시 공식 사이트의 오산포 버스 안내](https://www.city.urayasu.lg.jp/todokede/machi/bus/1046220.html), 게이요선이 멈췄을 때의 이동 방법은 [도쿄 디즈니·우라야스 가는 길 가이드](/ko/travel-guide/urayasu-maihama-access-guide/)도 함께 참고하세요.
 
 ## 3개 역 버스 승차장 가이드 {#station-nav}
 
-- [우라야스역 버스 승차장 가이드](/ko/travel-guide/urayasu-station-bus-stops/) — 이 페이지
-- [신우라야스역 버스 승차장 가이드](/ko/travel-guide/shin-urayasu-station-bus-stops/) — 남쪽 출구 A–G·H, 북쪽 출구·공항 J
-- [마이하마역 버스 승차장 가이드](/ko/travel-guide/maihama-station-bus-stops/) — 남쪽 출구 01–04번과 호텔 셔틀 C-3
-- [역별 버스 승차장 가이드(입구)](/ko/travel-guide/station-bus-stops/) — 역에서 역으로 가는 빠른 표
+- [신우라야스역 · 버스 승차장 지도](/ko/travel-guide/shin-urayasu-station-bus-stops/)
+- [마이하마역 · 버스 승차장 지도](/ko/travel-guide/maihama-station-bus-stops/)
+- [우라야스·신우라야스·마이하마역 버스 승차장 지도와 시간표](/ko/travel-guide/station-bus-stops/)
 
 ← [교통 가이드로 돌아가기: 도쿄 디즈니·우라야스 가는 길](/ko/travel-guide/urayasu-maihama-access-guide/)
