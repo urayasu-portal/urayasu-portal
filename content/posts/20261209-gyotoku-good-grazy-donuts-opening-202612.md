@@ -10,13 +10,13 @@ tags:
   - "ドーナツ"
   - "スイーツ"
   - "新店"
-description: "行徳駅前のGOOD GRAZY DONUTSは12月21日の開店を告知し、同日の投稿でプレオープンの来店客にお礼を伝えました。22日とする報道との違い、店が案内した営業時間、行徳駅からの行き方を紹介します。"
+description: "行徳駅前のドーナツ専門店「GOOD GRAZY DONUTS」が紹介する定番3種類と、取材時にミニサイズを5個、10個で買う場合の価格を紹介します。12月21日のプレオープンと22日の開店報道の違いも整理しました。"
 shopStatus: "open"
 shopDate: "2026-12"
 cover:
   catimg: "cat-open"
 draft: false
-lastmod: "2026-12-23T19:39:24+09:00"
+lastmod: "2026-12-26T10:01:33+09:00"
 ---
 <p>行徳駅前のドーナツ専門店「GOOD GRAZY DONUTS」は、12月21日（月）に来店客を迎えました。店は事前に21日オープンと告知し、当日の投稿ではプレオープンに訪れた人にお礼を伝えています。</p>
 
@@ -29,6 +29,12 @@ lastmod: "2026-12-23T19:39:24+09:00"
 <h2>一晩寝かせるオリジナルのグレーズドーナツ</h2>
 
 <p>店の紹介によると、オリジナルのグレーズドーナツは、生地を一晩かけて低温発酵させ、一つずつ手で形を整えてから揚げています。</p>
+
+<h2>定番の3種類と、取り分けやすいミニサイズ</h2>
+
+<p>店が紹介している定番は、グレーズド、アールグレイ、ストロベリースプリンクルの3種類です。お茶の香りを楽しむならアールグレイ、色とりどりのトッピングが目印なのはストロベリースプリンクルです。</p>
+
+<p>地域メディア「ベイちばinfo」の取材時には、ミニサイズが5個160円、10個290円で販売されていました。10個入りは、5個入りを二つ買うより30円安い計算です。販売状況や価格は店頭でお確かめください。</p>
 
 <h2>店舗情報</h2>
 
@@ -53,6 +59,8 @@ lastmod: "2026-12-23T19:39:24+09:00"
 
 <h2>参考情報</h2>
 <ul>
+<li><a href="https://www.instagram.com/p/DhWcAB2T0bd/" target="_blank" rel="noopener" data-nodal>GOOD GRAZY DONUTS｜定番3種類の紹介</a></li>
+<li><a href="https://www.baychiba.info/blog/news/93433/" target="_blank" rel="noopener" data-nodal>ベイちばinfo｜行徳のドーナツ専門店の取材記事</a></li>
 <li><a href="https://www.instagram.com/p/DhHylohzxuj/" target="_blank" rel="noopener" data-nodal>GOOD GRAZY DONUTS｜12月21日のオープン告知</a></li>
 <li><a href="https://www.instagram.com/p/DhKlOP-zAoq/" target="_blank" rel="noopener" data-nodal>GOOD GRAZY DONUTS｜開店前日の案内</a></li>
 <li><a href="https://www.instagram.com/p/DhNXqi4zpJO/" target="_blank" rel="noopener" data-nodal>GOOD GRAZY DONUTS｜プレオープンの報告とドーナツの紹介</a></li>
