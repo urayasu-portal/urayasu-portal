@@ -2,8 +2,8 @@
 title: "舞浜駅のバス乗り場マップ｜南口1〜5番の場所とホテル送迎C-3への行き方"
 translationKey: "bus-noriba-maihama"
 date: 2026-09-30T20:00:00+09:00
-lastmod: 2026-12-25
-factChecked: "2026-12-25"
+lastmod: "2026-12-27T19:48:57+09:00"
+factChecked: "2026-12-27"
 guideParent: "/life-guide/bus-noriba"
 newsTags: ["舞浜駅", "路線バス", "シャトルバス", "おさんぽバス"]
 categories:
@@ -16,10 +16,14 @@ tags:
   - 移動
   - 浦安市
 summary: true
-description: "舞浜駅南口を出ると、イクスピアリ寄りに2番と1番、駅舎沿いに3・4・5番が並びます。浦安駅入口へは2番の9系統、新浦安駅へは3番の14系統、おさんぽバスは5番です。"
-checkDate: "2026年12月25日"
+description: "舞浜駅南口の1〜5番乗り場を地図で案内。浦安駅入口へ向かう9系統は2番、新浦安駅へ向かう14系統は3番です。2027年1月23日から「浜土堤」に変わる停留所名と、帰りに舞浜駅方面に乗る位置の変更も紹介します。"
+checkDate: "2026年12月27日"
 images: ["/images/og-guides.png"]
 sources:
+  - name: "京成バス千葉ウエスト｜千鳥営業所のダイヤ改正と時刻表の案内"
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/"
+  - name: "京成バス千葉ウエスト｜改正概要と5・7系統の経路図（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf"
   - name: "京成電鉄バスグループ「バス路線図 ⑧浦安エリア」舞浜駅のりば図・系統表（PDF）"
     url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
   - name: "京成バスナビ「舞浜駅」01〜04番の時刻表"
@@ -92,6 +96,11 @@ faq:
   <figcaption><a href="/images/life-guide/maihama-station-bus-routes.webp" target="_blank" rel="noopener">地図と系統表を拡大</a>　｜　出典 <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」</a>より抜粋</figcaption>
 </figure>
 </details>
+
+<h2 id="change-20270123">【1月23日から】2番の9系統で「東海大浦安高校入口」を利用する方へ</h2>
+<p>途中の停留所「東海大浦安高校入口」は「浜土堤（はまどて）」に変わります。2番から9系統で浦安駅入口方面に乗るときは、新しい停留所名で降りる場所を確認してください。</p>
+<p>帰りに浜土堤から舞浜駅へ向かうときは、乗る場所も変わります。舞浜駅方面の停留所が市役所前の方向に約50m移ります。移動するのは途中の停留所です。舞浜駅南口2番から出る6系統の「東海大浦安高校前」という停留所名はそのままです。</p>
+<p><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf" target="_blank" rel="noopener" data-nodal>改正後の経路と停留所（PDF）</a>　／　<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/" target="_blank" rel="noopener" data-nodal>ダイヤ改正と時刻表の掲載案内</a></p>
 
 <h2 id="branch" style="scroll-margin-top:10rem">行き先から乗り場を探す</h2>
 
