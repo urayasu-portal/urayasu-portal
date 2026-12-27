@@ -2,8 +2,8 @@
 title: "浦安駅のバス乗り場マップ｜A・B・D・Eの場所と行き先別の系統一覧"
 translationKey: "bus-noriba-urayasu"
 date: 2026-09-14T19:00:00+09:00
-lastmod: 2026-12-25
-factChecked: "2026-12-25"
+lastmod: "2026-12-27T19:48:57+09:00"
+factChecked: "2026-12-27"
 guideParent: "/life-guide/bus-noriba"
 newsTags: ["浦安駅", "浦安駅入口バス停", "路線バス", "シャトルバス"]
 categories:
@@ -16,10 +16,14 @@ tags:
   - 移動
   - 浦安市
 summary: true
-description: "東西線浦安駅からやなぎ通りに出ると、駅側にBとA、向かい側にDがあります。舞浜駅行きの9系統は、宮前通りのEから乗ります。"
-checkDate: "2026年12月"
+description: "浦安駅入口のA・B・D・Eの位置と行き先を地図で紹介します。1月の改正後もE発の5系統新浦安駅行きは同じ経路で、逆向きだけが変わります。Aから市役所前方面へ向かう6系統は1月25日から平日朝に増便予定です。"
+checkDate: "2026年12月27日"
 images: ["/images/og-guides.png"]
 sources:
+  - name: "京成バス千葉ウエスト｜千鳥営業所のダイヤ改正と時刻表の案内"
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/"
+  - name: "京成バス千葉ウエスト｜改正概要と5・7系統の経路図（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf"
   - name: "京成電鉄バスグループ「バス路線図 ⑧浦安エリア」浦安駅のりば図・系統表（PDF）"
     url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
   - name: "京成バスナビ「浦安駅入口」のりば・時刻表"
@@ -91,6 +95,11 @@ aliases:
   <figcaption><a href="/images/life-guide/urayasu-station-bus-routes.webp" target="_blank" rel="noopener">地図と系統表を拡大</a>　｜　出典 <a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf" target="_blank" rel="noopener">京成電鉄バスグループ「バス路線図 ⑧浦安エリア」</a>より抜粋</figcaption>
 </figure>
 </details>
+
+<h2 id="change-20270123">【1月の改正】Eの5系統は新浦安駅行きの経路を維持</h2>
+<p>1月23日（土）から経路が変わる5系統は、新浦安駅を出て浦安駅入口に向かう便です。浦安駅入口のE乗り場から新浦安駅に向かう便は今の経路を通ります。乗り場の変更もありません。</p>
+<p>平日の改正は1月25日（月）から。A乗り場の6系統市役所線では、浦安駅入口を午前7時台・8時台に出る市役所前・東海大浦安高校前方面の便が増えます。6系統では「東海大浦安高校前」の停留所名を引き続き使います。</p>
+<p><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf" target="_blank" rel="noopener" data-nodal>改正後の経路と停留所（PDF）</a>　／　<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/" target="_blank" rel="noopener" data-nodal>ダイヤ改正と時刻表の掲載案内</a></p>
 
 <h2 id="branch" style="scroll-margin-top:10rem">行き先から乗り場を探す</h2>
 

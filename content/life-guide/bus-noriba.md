@@ -3,8 +3,8 @@ linkTitle: "駅別バス乗り場ガイド"
 title: "浦安市のバス乗り場マップ｜浦安駅・新浦安駅・舞浜駅の地図と行き先別早見表"
 translationKey: "bus-noriba-hub"
 date: 2026-09-30T20:00:00+09:00
-lastmod: 2026-12-25
-factChecked: "2026-12-25"
+lastmod: "2026-12-27T19:48:57+09:00"
+factChecked: "2026-12-27"
 newsTags: ["浦安駅", "新浦安駅", "舞浜駅", "路線バス", "シャトルバス", "おさんぽバス"]
 categories:
   - "お知らせ"
@@ -17,10 +17,14 @@ tags:
   - 移動
   - 浦安市
 summary: true
-description: "浦安駅から舞浜駅へはEの9系統、帰りは舞浜駅南口2番から。3駅の乗り場を地図で確認し、行き先別の早見表から公式時刻表を開けます。"
-checkDate: "2026年12月25日"
+description: "浦安駅・新浦安駅・舞浜駅のバス乗り場を地図と行き先別の早見表で案内。2027年1月のダイヤ改正では、5系統は浦安駅入口行きだけ経路が変わります。新浦安駅南口のA乗り場から東野を回る7系統との違いも紹介します。"
+checkDate: "2026年12月27日"
 images: ["/images/og-guides.png"]
 sources:
+  - name: "京成バス千葉ウエスト｜千鳥営業所のダイヤ改正と時刻表の案内"
+    url: "https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/"
+  - name: "京成バス千葉ウエスト｜改正概要と5・7系統の経路図（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf"
   - name: "京成電鉄バスグループ「バス路線図 ⑧浦安エリア」3駅の乗り場図・系統表（PDF）"
     url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/03/08.pdf"
   - name: "京成バスナビ「浦安駅入口」の乗り場・時刻表"
@@ -156,6 +160,11 @@ faq:
 
 <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;margin-top:8px;font-size:14px"><a href="#stations">↑ 駅を選び直す</a><a href="#between">駅間の早見表へ ↓</a></div>
 
+<h2 id="change-20270123">1月のダイヤ改正で、駅から駅への移動はどう変わる？</h2>
+<p>京成バス千葉ウエストの千鳥営業所は、2027年1月23日（土）に土曜、24日（日）に日曜・祝日、25日（月）に平日のダイヤを切り替えます。5系統堀江線の経路が変わるのは新浦安駅から浦安駅入口へ向かう便だけです。逆方向の経路と両駅の5系統の乗り場は変わりません。</p>
+<p>新浦安駅南口Aから出る新設7系統は、東野地区を回って新浦安駅へ戻ります。浦安駅へ向かうときは5系統などを選んでください。舞浜駅を利用する方は、9系統などの途中で「東海大浦安高校入口」が「浜土堤」に変わる点にご注意ください。</p>
+<p><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf" target="_blank" rel="noopener" data-nodal>改正後の経路と停留所（PDF）</a>　／　<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/" target="_blank" rel="noopener" data-nodal>ダイヤ改正と時刻表の掲載案内</a></p>
+
 <h2 id="between" style="scroll-margin-top:10rem">駅から駅へ｜乗り場と時刻表の早見表</h2>
 
 <p>表の「浦安駅」は<strong>浦安駅入口</strong>バス停です。出発駅名を押すと地図が、系統番号を押すと公式時刻表が開きます。</p>
@@ -174,7 +183,7 @@ faq:
 
 <p style="margin-top:14px">浦安駅入口と舞浜駅を結ぶ9系統は、大人{{< fact "local_bus.urayasu_maihama_fare" >}}で約{{< fact "local_bus.urayasu_maihama_minutes" >}}分です。ほかの区間の運賃や所要時間は<a href="https://transfer-cloud.navitime.biz/keiseibus-group/" target="_blank" rel="noopener">京成バスナビ</a>で調べられます。</p>
 
-<p>市内の路線バスは主に京成バス千葉ウエストが運行しています。新浦安駅には京成バス東京の路線もあります。千鳥営業所の1・5・24・38系統は<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/" target="_blank" rel="noopener">2026年12月26日から運行本数が変わります</a>。時刻表は乗車日を選んで確認してください。</p>
+<p>市内の路線バスは主に京成バス千葉ウエストが運行しています。新浦安駅には京成バス東京の路線もあります。千鳥営業所の1・5・24・38系統は<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%B8%80%E8%88%AC%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A%E3%81%AE%E9%81%8B%E8%A1%8C%E4%BE%BF%E6%95%B0%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB/" target="_blank" rel="noopener">2026年12月26日に運行本数が変わりました</a>。時刻表は乗車日を選んで確認してください。</p>
 
 <h2 id="common" style="scroll-margin-top:10rem">空港バスとホテル送迎はどこから乗る？</h2>
 
