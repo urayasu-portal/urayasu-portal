@@ -1,6 +1,7 @@
 ---
 title: "【浦安】当代島にkuni'z cafeが開店、助六は火・金曜の昼から"
 date: "2026-12-27T19:48:57+09:00"
+lastmod: "2026-12-28T18:53:27+09:00"
 slug: "kuniz-cafe-todaijima-open-20261215"
 categories:
   - "開店・閉店"
@@ -16,6 +17,8 @@ cover:
   alt: "浦安駅エリアの共通イメージ画像"
 checkDate: "2026-12"
 sources:
+  - name: "kuni'z cafe｜年末年始の営業（Instagram）"
+    url: "https://www.instagram.com/p/DheWTW7PXG7/"
   - name: "kuni'z cafe｜12月15日の開店報告（Instagram）"
     url: "https://www.instagram.com/p/Dg9vRU8xYum/"
   - name: "kuni'z cafe｜店舗案内と助六の販売曜日（Instagram）"
@@ -25,6 +28,10 @@ sources:
 shopStatus: "open"
 shopDate: "2026-12-15"
 draft: false
+notableDates:
+  - "2026-12-29"
+  - "2026-12-30"
+  - "2027-01-04"
 ---
 
 <p>浦安市当代島1丁目に12月15日（火）、<strong>kuni'z cafe（クニズカフェ）</strong>がオープンしました。お茶のほかに助六も扱う店で、助六を目当てに行くなら、曜日と時間の両方を選ぶ必要があります。</p>
@@ -43,4 +50,6 @@ draft: false
 
 {{< map q="kuni'z cafe 千葉県浦安市当代島1-4-7" >}}
 
-<p>通常の営業は10時〜18時で、ラストオーダーは17時30分。水曜が定休日です。現金のほか、クレジットカード、iD、QUICPay、交通系IC、QRコード決済を利用できます。年末年始の営業や助六の販売日は、出かける前に店の最新の案内をお確かめください。</p>
+<p>年内の営業は12月29日（火）までです。<a href="https://www.instagram.com/p/DheWTW7PXG7/" target="_blank" rel="noopener" data-nodal>店の年末年始のお知らせ</a>によると、12月30日（水）から2027年1月3日（日）までは休みで、1月4日（月）は10時から営業する予定です。助六など数量限定品の販売は当日の案内をご確認ください。</p>
+
+<p>通常の営業は10時〜18時で、ラストオーダーは17時30分。水曜が定休日です。現金のほか、クレジットカード、iD、QUICPay、交通系IC、QRコード決済を利用できます。</p>

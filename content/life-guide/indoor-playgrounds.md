@@ -1,7 +1,7 @@
 ---
 title: "浦安市の子ども向け屋内・公共の遊び場まとめ｜雨の日・暑い日にも使える親子のおでかけガイド"
 date: 2026-06-07T10:00:00+09:00
-lastmod: 2026-12-17T21:28:00+09:00
+lastmod: "2026-12-28T18:53:27+09:00"
 factChecked: "2026-09-01"
 categories:
   - "子育て・教育"
@@ -26,13 +26,16 @@ sources:
     url: "https://www.city.urayasu.lg.jp/shisei/kocho/iken/hoikuen/1049338.html"
   - name: "浦安駅前こども・青少年プラザ"
     url: "https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1049564.html"
+  - name: "浦安市｜移転中の子育て支援センターへの連絡先"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1049207.html"
+  - name: "浦安市｜子育て支援センター施設案内"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1005523.html"
+  - name: "NPO法人i-net｜年末年始の施設別休業日"
+    url: "https://npo-i.net/info/7020258"
 faq:
-  - q: "浦安市の児童センターは何歳まで利用できますか？"
-    a: "18歳未満（高校生年代まで）が利用できます。未就学のお子さんは保護者の付き添いが必要です。市内には東野児童センターと高洲児童センターの2館があります。"
-  - q: "子育て支援センターは予約が必要ですか？"
-    a: "通常の親子交流（自由遊び）は予約不要で利用できます。育児相談や一部の催しは予約が必要な場合があり、混雑時に入場を制限することもあるため、事前に各施設へご確認ください。"
-  - q: "つどいの広場と児童センターは何が違いますか？"
-    a: "つどいの広場は0〜3歳の小さなお子さんと保護者がゆったり過ごす場所、児童センターは0〜18歳が体を動かして遊べる場所です。お子さんの年齢と「何をしたいか」で選ぶのがおすすめです。"
+  - {"q": "浦安市の児童センターは何歳まで利用できますか？", "a": "18歳未満（高校生年代まで）が利用できます。未就学のお子さんは保護者の付き添いが必要です。市内には東野児童センターと高洲児童センターの2館があります。"}
+  - {"q": "子育て支援センターは予約が必要ですか？", "a": "猫実の本所は2027年1月14日まで休館中です。通常の親子交流（自由遊び）は予約不要で利用できます。育児相談や一部の催しは予約が必要な場合があり、混雑時に入場を制限することもあるため、事前に各施設へご確認ください。"}
+  - {"q": "つどいの広場と児童センターは何が違いますか？", "a": "つどいの広場は0〜3歳の小さなお子さんと保護者がゆったり過ごす場所、児童センターは0〜18歳が体を動かして遊べる場所です。お子さんの年齢と「何をしたいか」で選ぶのがおすすめです。"}
 images: ["/images/og-guides.png"]
 aliases:
   - /life-guide/guides/indoor-playgrounds/
@@ -40,6 +43,8 @@ aliases:
 ---
 
 <p>雨の日・猛暑日・花粉の季節でも、子どもを思いきり遊ばせたい。浦安市には、無料または低料金で使える屋内・公共の遊び場が複数あります。このページでは、浦安市内の児童センター・子育て支援センター・つどいの広場などを、施設タイプ・年齢別・エリア別に整理しました。施設ごとの「対象年齢」「できること」を見比べて、お子さんと今日の条件に合う場所を見つけるための入口としてお使いください。</p>
+
+<p><strong>年末年始の利用に注意</strong>　猫実の子育て支援センター本所は移転のため2027年1月14日まで休館中です。保育園に併設された地域子育て支援センター8か所は、各施設の開所日を確認してください。明海つどいの広場は12月29日～1月3日が休みです。</p>
 
 <div class="lg-art-keypoints">
   <div class="lg-art-keypoints-title"><i class="ti ti-checklist" aria-hidden="true"></i>この記事でわかること</div>
@@ -80,7 +85,7 @@ aliases:
 <p>浦安市内を3エリアに分けて主な施設を整理しました。東京メトロ東西線で行きやすい葛西・行徳の周辺施設は<a href="#around">ページ下部</a>でご紹介します。</p>
 
 <div class="lg-art-cards">
-  <div class="lg-art-card"><div class="lg-art-card-title">浦安駅周辺（元町）</div><p class="lg-art-card-desc">猫実・堀江・当代島・北栄・弁天</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>浦安駅前こども・青少年プラザ（北栄）</li><li>浦安市子育て支援センター（猫実）</li><li>堀江つどいの広場（堀江）</li><li>浦安駅前・弁天・愛和元町の地域子育て支援センター</li></ul></div>
+  <div class="lg-art-card"><div class="lg-art-card-title">浦安駅周辺（元町）</div><p class="lg-art-card-desc">猫実・堀江・当代島・北栄・弁天</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>浦安駅前こども・青少年プラザ（北栄）</li><li>浦安市子育て支援センター（猫実、1月14日まで休館）</li><li>堀江つどいの広場（堀江）</li><li>浦安駅前・弁天・愛和元町の地域子育て支援センター</li></ul></div>
   <div class="lg-art-card"><div class="lg-art-card-title">新浦安・高洲（新町）</div><p class="lg-art-card-desc">高洲・明海・入船</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>高洲児童センター（高洲）</li><li>明海つどいの広場（明海）</li><li>高洲・海園の街・入船北・ポピンズ新浦安の地域子育て支援センター</li></ul></div>
   <div class="lg-art-card"><div class="lg-art-card-title">東野・富士見（中町周辺）</div><p class="lg-art-card-desc">東野・富士見</p><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>東野児童センター（東野・総合福祉センター内）</li><li>しおかぜ保育園の地域子育て支援センター（富士見）</li></ul></div>
 </div>
@@ -140,8 +145,9 @@ aliases:
   <div class="lg-art-card">
     <div class="lg-art-card-title"><i class="ti ti-baby-bottle" aria-hidden="true"></i> 浦安市子育て支援センター（本所）</div>
     <p class="lg-art-card-desc">猫実・集合事務所3階｜無料</p>
+    <p>本所は12月23日から休館し、1月15日（金）に集合事務所3階で再開予定です。移転作業中は代表電話（047-351-1176）とファクスが不通です。市は問い合わせ先として、子ども子育て相談（047-306-3715）を案内しています。 <a href="https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1005523.html" target="_blank" rel="noopener" data-nodal>浦安市の移転中の問い合わせ案内</a></p>
     <p class="lg-art-card-desc">0歳〜未就学の親子のための交流の場。保育士・保健師に育児相談ができ、わらべ歌や絵本の読み聞かせ「ハッピータイム」（午前10時30分・午後3時）、小児科医師による相談日もあります。</p>
-    <ul class="lg-art-card-meta"><li><b>所在地</b><span>浦安市猫実1-12-38（集合事務所3階）</span></li><li><b>開所</b><span>月〜土 9:00〜17:00（日曜・祝日・年末年始 休所）</span></li><li><b>対象</b><span>0歳〜未就学＋保護者</span></li><li><b>電話</b><span>047-351-1176</span></li></ul>
+    <ul class="lg-art-card-meta"><li><b>再開後の所在地</b><span>浦安市猫実1-12-38（集合事務所3階）</span></li><li><b>通常の開所</b><span>月〜土 9:00〜17:00（日曜・祝日・年末年始 休所）</span></li><li><b>対象</b><span>0歳〜未就学＋保護者</span></li><li><b>電話</b><span>047-351-1176（移転作業中は不通）</span></li></ul>
     <div class="lg-art-badges"><span class="lg-art-badge is-teal">雨の日OK</span><span class="lg-art-badge">育児相談</span><span class="lg-art-badge">専門スタッフ常駐</span></div>
     <div style="margin-top:10px"><a class="lg-art-btn" href="https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1005523.html" target="_blank" rel="noopener"><i class="ti ti-external-link" aria-hidden="true"></i> 公式ページ</a></div>
   </div>
@@ -174,6 +180,7 @@ aliases:
     <div class="lg-art-card-title"><i class="ti ti-mood-kid" aria-hidden="true"></i> 堀江つどいの広場／明海つどいの広場</div>
     <p class="lg-art-card-desc">堀江・明海｜無料｜0〜3歳</p>
     <p class="lg-art-card-desc">0〜3歳の小さな子と保護者がゆったり過ごせる広場。少人数で、はじめての外遊びデビューや保護者同士の交流にも向いています。堀江つどいの広場（堀江三丁目）と明海つどいの広場（明海五丁目）の2か所です。</p>
+    <p>明海つどいの広場は、<a href="https://npo-i.net/info/7020258" target="_blank" rel="noopener" data-nodal>運営するNPO法人i-netの案内</a>によると12月29日から2027年1月3日まで休所します。</p>
     <ul class="lg-art-card-meta"><li><b>所在地</b><span>堀江三丁目／明海五丁目</span></li><li><b>対象</b><span>0〜3歳＋保護者</span></li><li><b>料金</b><span>無料</span></li></ul>
     <div class="lg-art-badges"><span class="lg-art-badge is-teal">雨の日OK</span><span class="lg-art-badge">乳幼児向け</span></div>
     <div style="margin-top:10px"><a class="lg-art-btn" href="https://www.city.urayasu.lg.jp/kodomo/kosodate/ikuji/1000812.html" target="_blank" rel="noopener"><i class="ti ti-external-link" aria-hidden="true"></i> 公式ページ</a></div>
@@ -247,7 +254,7 @@ aliases:
 
 <div class="lg-art-faq">
   <div class="lg-art-faq-item"><div class="lg-art-q">浦安市の児童センターは何歳まで利用できますか？</div><p class="lg-art-a">18歳未満（高校生年代まで）が利用できます。未就学のお子さんは保護者の付き添いが必要です。市内には東野児童センターと高洲児童センターの2館があります。</p></div>
-  <div class="lg-art-faq-item"><div class="lg-art-q">子育て支援センターは予約が必要ですか？</div><p class="lg-art-a">通常の親子交流（自由遊び）は予約不要で利用できます。育児相談や一部の催しは予約が必要な場合があり、混雑時に入場を制限することもあるため、事前に各施設へご確認いただくと安心です。</p></div>
+  <div class="lg-art-faq-item"><div class="lg-art-q">子育て支援センターは予約が必要ですか？</div><p class="lg-art-a">猫実の本所は1月14日まで休館中です。開所日の親子交流（自由遊び）は予約不要で利用できます。育児相談や一部の催しは予約が必要な場合があり、混雑時に入場を制限することもあるため、事前に各施設へご確認いただくと安心です。</p></div>
   <div class="lg-art-faq-item"><div class="lg-art-q">つどいの広場と児童センターは何が違いますか？</div><p class="lg-art-a">つどいの広場は0〜3歳の小さなお子さんと保護者がゆったり過ごす場所、児童センターは0〜18歳が体を動かして遊べる場所です。お子さんの年齢と「何をしたいか」で選ぶのがおすすめです。</p></div>
 </div>
 

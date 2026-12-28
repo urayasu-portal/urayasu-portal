@@ -1,7 +1,7 @@
 ---
 title: "浦安市の冬休み親子体験ガイド（2026〜2027年）｜年齢・日にち・予約で選ぶ"
 date: 2026-11-28T10:25:10+09:00
-lastmod: "2026-12-28T12:47:45+09:00"
+lastmod: "2026-12-28T18:53:27+09:00"
 slug: "urayasu-winter-family-guide-2026-2027"
 categories: ["子育て・教育"]
 tags: ["冬休み", "親子", "書初め", "読み聞かせ"]
@@ -14,7 +14,7 @@ draft: false
 
 **冬休み中に絵馬を飾るなら、年内は12月31日（木）まで、年明けは1月3日（日）〜5日（火）に。** 明海のニューコースト新浦安は元日と2日が全館休業です。3日は獅子舞が12時・14時30分・16時30分に館内を巡り、1階センターコートでミニステージもあります。 [年末年始の営業時間（PDF）](https://www.newcoast.jp/file/2026%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93.pdf)
 
-**1月5日（火）に予約なしで遊ぶなら**　高洲児童センターでのお正月遊びと、中央図書館の2歳以上の親子向け読み聞かせがあります。うらっこ広場はこの日はまだ休場です。
+**1月5日（火）に予約なしで遊ぶなら**　東野児童センターの工作、高洲児童センターのお正月遊び、中央図書館の2歳以上の親子向け読み聞かせがあります。うらっこ広場はこの日はまだ休場です。
 
 **1月に出かけるなら**　1月1日（金・祝）から5日（火）まで毎日、舞浜の東京ディズニーランドでお正月のパレードを予定しています。入園は有料です。公共施設の年始の催しを探せる公式予定表も記事の末尾にまとめました。
 
@@ -42,6 +42,10 @@ draft: false
 
 ## 1月の公共施設の体験を探すには
 
+### 1月5日（火）　東野児童センターで羽子板・貯金箱づくり
+
+小学生以上は羽子板、未就学児と保護者は貯金箱を作れます。東野児童センターの工作室で10時〜正午と13時〜16時30分。18歳未満の子どもと保護者が対象で、無料、申し込み不要です。1日1回、材料がなくなり次第終了します。利用カードと飲み物、ハンカチをお持ちください。<a href="https://www.city.urayasu.lg.jp/events/kodomo/touno/1036849.html" target="_blank" rel="noopener" data-nodal>東野児童センターの工作日程</a>
+
 ### 1月5日（火）　高洲児童センターでお正月遊び
 
 **10:00～12:00・13:00～16:00／予約不要／未就学児は保護者同伴**
@@ -58,7 +62,9 @@ draft: false
 
 1月の実施期間は5日（火）〜30日（土）。読み聞かせは中央図書館では火曜〜土曜、分館では木曜にあります。29日（金）は全館休館です。[浦安市の「えほんのじかん」1月の日程](https://www.city.urayasu.lg.jp/events/shogai/toshokan/1049616.html)（12月23日確認）
 
-うらっこ広場は12月29日（火）〜1月6日（水）が臨時休場で、1月5日も遊べません。[市立図書館のイベント](https://library.city.urayasu.chiba.jp/event/event/index.html)・[公民館のイベント・講座](https://www.urayasu.manabi365.net/event/)・[郷土博物館の催し](https://www.city.urayasu.lg.jp/events/shogai/kyodo/index.html)・[うらっこ広場の休場告知](https://kodomonohiroba.com/info/eventcal.html)（2026年11月28日確認）
+うらっこ広場は12月28日（月）の通常休場と29日（火）からの臨時休場が続き、1月6日（水）まで利用できません。<a href="https://npo-i.net/info/7020258" target="_blank" rel="noopener" data-nodal>運営団体の年末年始の休場日</a>。[市立図書館のイベント](https://library.city.urayasu.chiba.jp/event/event/index.html)・[公民館のイベント・講座](https://www.urayasu.manabi365.net/event/)・[郷土博物館の催し](https://www.city.urayasu.lg.jp/events/shogai/kyodo/index.html)・[うらっこ広場の休場告知](https://kodomonohiroba.com/info/eventcal.html)（2026年11月28日確認）
+
+日の出公民館は電気設備の故障による停電のため、12月26日13時から臨時休館中です。電話もつながりません。年始に出かける前に<a href="https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1005648.html" target="_blank" rel="noopener" data-nodal>浦安市の日の出公民館の案内</a>で開館状況を確認してください。
 
 ### 1月7日（木）　高洲のうらっこ広場で駄菓子屋と正月遊び
 
