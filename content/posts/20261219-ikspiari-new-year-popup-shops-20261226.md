@@ -10,23 +10,23 @@ tags:
   - "期間限定ショップ"
   - "まめや金澤萬久"
   - "年越しそば"
-description: "舞浜のイクスピアリ2階では、12月26日からの年末年始限定2店に続き、28日からカルビープラスが登場します。3店がそろうのは1月4日まで。カルビープラスは1月31日まで菓子を販売し、フードやドリンクの提供はありません。"
+description: "舞浜のイクスピアリは12月26日、まめや金澤萬久とTOBI・BITOの2店のオープンを案内しました。いずれも2階で1月4日までの期間限定出店。カルビープラスは12月28日から、3店舗がそろう期間も紹介します。"
 cover:
   image: "/images/posts/ikspiari-common.jpg"
   alt: "イクスピアリの共通イメージ"
 shopStatus: "popup"
 shopDate: "2026-12-26"
-lastmod: "2026-12-24T19:11:58+09:00"
+lastmod: "2026-12-28T12:47:45+09:00"
 draft: false
 ---
 
-<p>舞浜のイクスピアリ（浦安市舞浜1-4）に12月26日（土）から2027年1月4日（月）まで、年末年始の手土産を扱う2店が出店します。同じ2階トレイダーズ・パッセージに、12月28日（月）からは「カルビープラス」も加わります。</p>
+<p>イクスピアリ（浦安市舞浜1-4）は12月26日（土）、「まめや金澤萬久」と「TOBI・BITO SOUVENIR TOKYO POP-UP STORE」の2店がオープンしたと案内しました。どちらも2階トレイダーズ・パッセージで、出店は2027年1月4日（月）までの予定です。</p>
 
 <p>※アイキャッチ画像はAI生成によるイクスピアリの共通イメージです。</p>
 
 <h2>3店を一緒に回れるのは12月28日から1月4日まで</h2>
 
-<p>まめや金澤萬久とTOBI・BITOは1月4日で出店を終えます。カルビープラスはその後も1月31日（日）まで営業する予定です。</p>
+<p>同じ通りのエスカレーター前に出店する「カルビープラス」の期間は12月28日（月）から1月31日（日）までです。カルビーの案内では、営業時間は午前10時〜午後8時で、初日は午前11時開店、最終日は午後7時閉店です。</p>
 
 <p>カルビープラスの売り場には、限定のポテトチップスなどのお菓子が並びます。会場で調理するフードメニューやドリンクの販売はありません。</p>
 
@@ -40,7 +40,7 @@ draft: false
 
 <p>12月30日（水）と31日（木）には、TOBI・BITOの売り場で、館内4階の「凜や」がふのりを練り込んだへぎ蕎麦を数量限定で販売します。</p>
 
-<p>JR舞浜駅南口を出てすぐのイクスピアリでは、<a href="/posts/ikspiari-christmas-popup-shops-202612/">クリスマス時期に出店したルタオなどの販売日程</a>と一部が重なります。26日と27日はルタオと新しい2店を同じ日に回れます。</p>
+<p>イクスピアリはJR舞浜駅南口を出てすぐです。<a href="/posts/ikspiari-christmas-popup-shops-202612/">クリスマス時期の限定ショップ</a>のうち、ルタオと新しい2店の出店期間が重なったのは12月26日と27日でした。</p>
 
 {{< map q="イクスピアリ 浦安市舞浜1-4" >}}
 
@@ -51,4 +51,5 @@ draft: false
 <li><a href="https://www.ikspiari.com/gourmet/shops/pp10/index.html" target="_blank" rel="noopener" data-nodal>イクスピアリ｜TOBI・BITO SOUVENIR TOKYO POP-UP STORE</a></li>
 <li><a href="https://www.ikspiari.com/shop/shops/f002/index.html" target="_blank" rel="noopener" data-nodal>イクスピアリ｜まめや金澤萬久</a></li>
 <li><a href="https://www.ikspiari.com/gourmet/shops/p018/index.html" target="_blank" rel="noopener" data-nodal>イクスピアリ｜カルビープラス</a></li>
+<li><a href="https://www.calbee.co.jp/calbeestore/" target="_blank" rel="noopener" data-nodal>カルビー｜カルビープラスの期間限定出店と営業時間</a></li>
 </ul>
