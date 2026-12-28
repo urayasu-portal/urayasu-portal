@@ -3,7 +3,19 @@
   {{- $r := .row }}{{ $wdays := .wdays }}
   {{- $sd := time.AsTime $r.start }}
   {{- $spans := slice }}{{ range $r.spans }}{{ $spans = $spans | append (printf "%s/%s" .start .end) }}{{ end }}
-  <a class="ev-row" href="{{ $r.href }}" data-spans="{{ delimit $spans " " }}"{{ if $r.openEnd }} data-open="1"{{ end }}>
+  {{- /* URLの末尾を対応表のキーにする。未登録なら日付のみ選択可。 */ -}}
+  {{- $tag := dict }}
+  {{- with site.Data.event_filters }}
+    {{- $slug := path.Base (strings.TrimSuffix "/" $r.href) }}
+    {{- with index .articles $slug }}
+      {{- $choices := slice }}
+      {{- range .sessions }}
+        {{- $choices = $choices | append (dict "area" .area "topics" .topics "dates" .dates) }}
+      {{- end }}
+      {{- $tag = dict "areas" .areas "topics" .topics "sessions" $choices "note" .note }}
+    {{- end }}
+  {{- end }}
+  <a class="ev-row" href="{{ $r.href }}" data-spans="{{ delimit $spans " " }}"{{ with $tag }} data-choices="{{ . | jsonify }}"{{ end }}{{ if $r.openEnd }} data-open="1"{{ end }}>
     <span class="ev-date">
       {{ $sd.Format "1/2" }}<span class="ev-wd">({{ index $wdays (int (printf "%d" $sd.Weekday)) }})</span>
       {{- if $r.openEnd }}<span class="ev-tilde">〜</span>
@@ -12,7 +24,7 @@
         <span class="ev-tilde">〜</span>{{ $ed.Format (cond (eq $ed.Year $sd.Year) "1/2" "2006/1/2") }}<span class="ev-wd">({{ index $wdays (int (printf "%d" $ed.Weekday)) }})</span>
       {{- end }}
     </span>
-    <span class="ev-body">
+    <span class="ev-body">{{ with $tag.note }}<small class="ev-note">{{ . }}</small>{{ end }}
       <span class="ev-title">
         {{- if .now }}<span class="ev-now">開催中</span>{{ end -}}
         {{- if eq $r.kind "match" }}<span class="ev-kind">試合</span>{{ end -}}

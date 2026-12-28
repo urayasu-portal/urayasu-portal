@@ -1,0 +1,1779 @@
+{
+  "topics": [
+    "スポーツ",
+    "体験",
+    "地域活動",
+    "文化・鑑賞",
+    "親子",
+    "講座",
+    "買い物・グルメ",
+    "説明会・見学",
+    "個別相談"
+  ],
+  "areas": [
+    "入船",
+    "北栄",
+    "千鳥",
+    "堀江",
+    "富岡",
+    "市外",
+    "弁天",
+    "当代島",
+    "日の出",
+    "明海",
+    "東野",
+    "猫実",
+    "美浜",
+    "舞浜",
+    "高洲"
+  ],
+  "articles": {
+    "shinurayasu-irodori-festa-20261219": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "まちづくり活動プラザ",
+          "area": "入船",
+          "topics": [
+            "体験"
+          ],
+          "dates": [
+            "2026-12-19"
+          ],
+          "source": "https://www.prismnext.com/20261219-irofes/",
+          "note": "書道・ペーパークラフト・3Dプリンタ等。物販そのものには付けない。"
+        }
+      ]
+    },
+    "takasu-jidocenter-magic-show-20261219": {
+      "areas": [
+        "高洲"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "高洲児童センター",
+          "area": "高洲",
+          "topics": [
+            "文化・鑑賞"
+          ],
+          "dates": [
+            "2026-12-19"
+          ],
+          "source": "https://www.city.urayasu.lg.jp/events/kodomo/takasu/1040343.html",
+          "note": "マジックショー鑑賞。保護者同伴の条件を親子企画とはみなさない。"
+        }
+      ]
+    },
+    "higashino-baby-salon-december-2026": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-orange-days-film-screening-20261219": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "higashino-childrens-center-dodgeball-20261219": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "meikai-future-mobility-20261219": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "明海大学浦安キャンパス 展示・試乗",
+          "area": "明海",
+          "topics": [
+            "体験"
+          ],
+          "dates": [
+            "2026-12-19"
+          ],
+          "source": "https://www.meikai.ac.jp/news/20261028/",
+          "note": "予約不要。"
+        },
+        {
+          "venue": "明海大学浦安キャンパス 2102講義室",
+          "area": "明海",
+          "topics": [
+            "講座"
+          ],
+          "dates": [
+            "2026-12-19"
+          ],
+          "source": "https://www.city.urayasu.lg.jp/events/1026059/seisaku/1049729.html",
+          "note": "講演の事前申込は終了。開催日であり追加募集を示さない。"
+        }
+      ]
+    },
+    "urayasu-generative-ai-fab-seminar-202612": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "area": "猫実",
+          "dates": [
+            "2026-12-19"
+          ],
+          "topics": [
+            "講座"
+          ],
+          "venue": "浦安市立中央図書館ファブスペース"
+        }
+      ]
+    },
+    "urakko-hiroba-christmas-pet-bottle-tree-2026": {
+      "areas": [
+        "高洲"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "benten-shimekazari-2026": {
+      "areas": [
+        "弁天"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "弁天ふれあいの森公園",
+          "area": "弁天",
+          "topics": [
+            "体験"
+          ],
+          "dates": [
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "source": "https://www.city.urayasu.lg.jp/events/toshiseibi/midori/1049663.html"
+        }
+      ]
+    },
+    "mona-shinurayasu-dinosaur-land-20261219": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "area": "入船",
+          "topics": [
+            "親子",
+            "体験"
+          ]
+        }
+      ]
+    },
+    "urayasu-disability-art-exhibition-2026": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "1955-tokyo-bay-cola-christmas-2026": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [],
+      "note": "館内クイズは宿泊者限定"
+    },
+    "disney-christmas-2026-goods-menu": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "買い物・グルメ"
+      ],
+      "sessions": []
+    },
+    "disney-christmas-2026": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": [
+        {
+          "area": "舞浜",
+          "venue": "東京ディズニーランド",
+          "topics": [
+            "文化・鑑賞"
+          ]
+        },
+        {
+          "area": "舞浜",
+          "venue": "東京ディズニーシー",
+          "topics": [
+            "文化・鑑賞"
+          ]
+        }
+      ]
+    },
+    "ikspiari-christmas-dream-roulette-2026": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "買い物・グルメ"
+      ],
+      "sessions": []
+    },
+    "hilton-tokyo-bay-christmas-train-2026": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "maihama-view-hotel-winter-kids-park-2026": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "舞浜ビューホテル ウミエール",
+          "area": "舞浜",
+          "topics": [],
+          "dates": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
+            "2027-01-07",
+            "2027-01-08",
+            "2027-01-09",
+            "2027-01-10",
+            "2027-01-11",
+            "2027-01-12"
+          ],
+          "source": "https://www.viewhotels.co.jp/maihama/news/2026/kids-space.html",
+          "note": "宿泊者向けの営業期間。日付と地域の索引のみ。"
+        },
+        {
+          "venue": "舞浜ビューホテル クリスマスコンサート",
+          "area": "舞浜",
+          "topics": [
+            "文化・鑑賞"
+          ],
+          "dates": [
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "source": "https://prtimes.jp/main/html/rd/p/000000236.000013939.html"
+        },
+        {
+          "venue": "舞浜ビューホテル オーナメント制作",
+          "area": "舞浜",
+          "topics": [
+            "体験"
+          ],
+          "dates": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-25"
+          ],
+          "source": "https://prtimes.jp/main/html/rd/p/000000236.000013939.html"
+        }
+      ]
+    },
+    "shinurayasu-illumination-2026": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": [
+        {
+          "area": "入船",
+          "venue": "新浦安駅前広場",
+          "topics": [
+            "文化・鑑賞"
+          ]
+        }
+      ]
+    },
+    "maihama-eurasia-ranma-collab-2026": {
+      "areas": [
+        "千鳥"
+      ],
+      "topics": [
+        "買い物・グルメ"
+      ],
+      "sessions": [],
+      "note": "限定メニュー・グッズの企画。コラボ風呂は日程が異なります。"
+    },
+    "resort-line-magic-in-motion": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [
+        {
+          "area": "舞浜",
+          "venue": "リゾートゲートウェイ・ステーション改札内",
+          "topics": [
+            "体験"
+          ]
+        }
+      ]
+    },
+    "disney-resort-line-25th-anniversary-events": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [
+        {
+          "area": "舞浜",
+          "venue": "リゾートゲートウェイ・ステーション改札内",
+          "topics": [
+            "体験"
+          ]
+        }
+      ]
+    },
+    "little-mermaid-maihama-opening": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": [
+        {
+          "area": "舞浜",
+          "venue": "舞浜アンフィシアター",
+          "topics": [
+            "文化・鑑賞"
+          ]
+        }
+      ]
+    },
+    "sanbanze-seaside-decoration-2026": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-first-aid-courses-202612": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "urayasu-d-rocks-2026-27-round1-3-kickoff": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-yakatabune-late-2026": {
+      "areas": [
+        "当代島",
+        "猫実"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "area": "当代島",
+          "dates": [
+            "2027-02-27",
+            "2027-03-20"
+          ],
+          "venue": "相馬屋",
+          "topics": [
+            "体験"
+          ]
+        },
+        {
+          "area": "当代島",
+          "dates": [
+            "2027-02-27"
+          ],
+          "venue": "川口",
+          "topics": [
+            "体験"
+          ]
+        },
+        {
+          "area": "猫実",
+          "dates": [
+            "2026-12-20",
+            "2026-12-27"
+          ],
+          "venue": "吉野屋",
+          "topics": [
+            "体験"
+          ]
+        }
+      ],
+      "note": "船宿によって乗船場所が異なります。"
+    },
+    "urachan-salon-nozomi-christmas-2026": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-kofuku-hiroba-20261223": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "体験",
+        "講座"
+      ],
+      "sessions": []
+    },
+    "oriental-hotel-tokyo-bay-christmas-concert-stay-2026": {
+      "areas": [
+        "美浜"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "オリエンタルホテル東京ベイ チャペル",
+          "area": "美浜",
+          "topics": [
+            "文化・鑑賞"
+          ],
+          "dates": [
+            "2026-12-24",
+            "2026-12-25"
+          ],
+          "source": "https://www.oriental-hotel.co.jp/news/detail.php?id=670",
+          "note": "指定席付き宿泊プラン。"
+        }
+      ]
+    },
+    "akemi-tsudoi-baby-events-202612": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "明海つどいの広場",
+          "area": "明海",
+          "topics": [
+            "親子"
+          ],
+          "dates": [
+            "2026-12-14"
+          ]
+        },
+        {
+          "venue": "明海つどいの広場",
+          "area": "明海",
+          "topics": [
+            "親子",
+            "講座"
+          ],
+          "dates": [
+            "2026-12-24"
+          ]
+        },
+        {
+          "venue": "明海つどいの広場",
+          "area": "明海",
+          "topics": [
+            "親子",
+            "体験"
+          ],
+          "dates": [
+            "2026-12-25"
+          ]
+        }
+      ],
+      "note": "会場は明海つどいの広場です。"
+    },
+    "mic-by-mellow-holiday-event-2026": {
+      "areas": [
+        "北栄"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [],
+      "note": "クイズ大会は事前チケット制"
+    },
+    "grand-nikko-maihama-countdown-newyear-2026-2027": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "グランドニッコー東京ベイ 舞浜",
+          "area": "舞浜",
+          "topics": [],
+          "dates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
+            "2027-01-07"
+          ],
+          "source": "https://tokyobay.grandnikko.com/news/528/",
+          "note": "全体期間には日付と地域だけを保持。"
+        },
+        {
+          "venue": "グランドニッコー東京ベイ 舞浜 カウントダウンライブ・お囃子と獅子舞",
+          "area": "舞浜",
+          "topics": [
+            "文化・鑑賞"
+          ],
+          "dates": [
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "source": "https://tokyobay.grandnikko.com/news/528/"
+        }
+      ]
+    },
+    "mitsui-garden-prana-new-year-events-2026-2027": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "三井ガーデンホテルプラナ東京ベイ ミニコンサート・元日演奏",
+          "area": "明海",
+          "topics": [
+            "文化・鑑賞"
+          ],
+          "dates": [
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "source": "https://www.gardenhotels.co.jp/prana-tokyobay/",
+          "note": "宿泊者限定。餅つきの参加可否は分類しない。"
+        }
+      ]
+    },
+    "mayu-takeuchi-piano-recital-urayasu-202701": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-library-bookstart-20270108": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "中央図書館",
+          "area": "猫実",
+          "topics": [
+            "親子",
+            "講座"
+          ],
+          "dates": [
+            "2027-01-08"
+          ],
+          "source": "https://www.urayasu.manabi365.net/group_1073/system/event/9749.html"
+        }
+      ]
+    },
+    "higashino-wakuwaku-club-2027-third": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-family-support-meeting-202609": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-central-budokan-parent-child-exercise-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "tdr-winter-programs-january-march-2027": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": [
+        {
+          "area": "舞浜",
+          "venue": "東京ディズニーランド",
+          "topics": [
+            "文化・鑑賞"
+          ]
+        },
+        {
+          "area": "舞浜",
+          "venue": "東京ディズニーシー",
+          "topics": [
+            "文化・鑑賞"
+          ]
+        }
+      ]
+    },
+    "urayasu-venus-plaza-crystal-canvas-202701": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "体験",
+        "講座"
+      ],
+      "sessions": [
+        {
+          "area": "入船",
+          "venue": "ビーナスプラザ",
+          "topics": [
+            "体験",
+            "講座"
+          ]
+        }
+      ]
+    },
+    "urayasu-first-aid-courses-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "urayasu-d-rocks-national-stadium-invitation": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-d-rocks-national-stadium-2027": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-bunka-stage-staff-trial-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "浦安市文化会館",
+          "area": "猫実",
+          "topics": [
+            "体験",
+            "講座"
+          ],
+          "dates": [
+            "2027-01-23",
+            "2027-01-24"
+          ],
+          "source": "https://www.city.urayasu.lg.jp/events/shogai/shogai/1041242.html",
+          "note": "舞台技術の体験。観客向け演奏会ではない。"
+        }
+      ]
+    },
+    "urayasu-architect-career-day-20270126": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "説明会・見学"
+      ],
+      "sessions": []
+    },
+    "urayasu-pure-classic-concert-57-20270206": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞",
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-city-marathon-2027-entry": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-city-council-election-briefing-20270209": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "説明会・見学"
+      ],
+      "sessions": []
+    },
+    "magic-flute-urayasu-202703": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "J:COM浦安音楽ホール",
+          "area": "入船",
+          "topics": [
+            "文化・鑑賞"
+          ],
+          "dates": [
+            "2027-03-27",
+            "2027-03-28"
+          ],
+          "source": "https://www.urayasu-concerthall.jp/ev_calendar/?mc_id=10818"
+        }
+      ]
+    },
+    "nekozane-coffee-hankotoka-20261219": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-toy-hospital-hinode-20261219": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "地域活動"
+      ],
+      "sessions": []
+    },
+    "minamigyotoku-junior-kpop-trial-202612": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "sheraton-tokyo-bay-santa-greeting-202612": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "gyotoku-asaichi-20261219": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "買い物・グルメ",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-mama-brass-concert-20261219": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "shinurayasu-hinode-marche-20261219": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "買い物・グルメ"
+      ],
+      "sessions": []
+    },
+    "urayasu-recycled-bicycle-lottery-202612": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "買い物・グルメ"
+      ],
+      "sessions": [],
+      "note": "抽選は応募者対象。12月18日応募締切"
+    },
+    "socola-minamigyotoku-wreath-quiz-202612": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "aeon-shinurayasu-christmas-bingo-202612": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-d-rocks-honda-heat-lineup-20261220": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-wind-christmas-concert-202612": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-bunka-health-exercise-20261221": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "tokai-urayasu-band-38th-concert-202612": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "horie-blue-strings-erhu-20261225": {
+      "areas": [
+        "堀江"
+      ],
+      "topics": [
+        "文化・鑑賞",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "socola-minamigyotoku-music-rhythm-202612": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "socola-minamigyotoku-capsule-draw-20261227": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "買い物・グルメ"
+      ],
+      "sessions": []
+    },
+    "ibis-styles-tokyo-bay-new-year-2027": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "area": "日の出",
+          "dates": [
+            "2026-12-31"
+          ],
+          "topics": [
+            "買い物・グルメ"
+          ]
+        },
+        {
+          "area": "日の出",
+          "dates": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ],
+          "topics": [
+            "体験",
+            "買い物・グルメ"
+          ]
+        }
+      ],
+      "note": "年越しそばは宿泊者向け"
+    },
+    "atre-shinurayasu-eto-shishimai-202701": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "area": "入船",
+          "dates": [
+            "2027-01-02"
+          ],
+          "topics": [
+            "買い物・グルメ"
+          ]
+        },
+        {
+          "area": "入船",
+          "dates": [
+            "2027-01-03"
+          ],
+          "topics": [
+            "文化・鑑賞"
+          ]
+        }
+      ],
+      "note": "2日はレシート持参、獅子舞は3日"
+    },
+    "mona-shinurayasu-new-year-2027": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "area": "入船",
+          "dates": [
+            "2027-01-02"
+          ],
+          "topics": [
+            "文化・鑑賞"
+          ]
+        },
+        {
+          "area": "入船",
+          "dates": [
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04"
+          ],
+          "topics": [
+            "買い物・グルメ"
+          ]
+        }
+      ],
+      "note": "獅子舞は2日、抽選会は2〜4日"
+    },
+    "hinode-genkids-day-winter-2027": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-senior-lifestyle-workshop-20270106": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "higashino-fruit-candy-january-2027": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-welcome-baby-class-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "chuo-saturday-oyako-time-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "bardral-las-chulas-kanto-20270109": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-family-support-briefing-202701": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "説明会・見学"
+      ],
+      "sessions": []
+    },
+    "uralamer-snowdome-rhythm-202701": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "area": "日の出",
+          "dates": [
+            "2027-01-09"
+          ],
+          "topics": [
+            "体験"
+          ]
+        },
+        {
+          "area": "日の出",
+          "dates": [
+            "2027-01-13"
+          ],
+          "topics": [
+            "親子"
+          ]
+        }
+      ],
+      "note": "9日は小学生、13日は親子"
+    },
+    "benten-hanazumi-nature-craft-20270109": {
+      "areas": [
+        "弁天"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "higashino-train-play-202701": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-music-hall-cello-recital-20270110": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "bardral-segundo-kanto-futsal-20270110": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-museum-new-year-games-uifa-20270111": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "best-style-fitness-shinurayasu-20270111": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "スポーツ",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-little-1day-kick-run-202701": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "スポーツ",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-hatachi-2027-invitation": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "地域活動"
+      ],
+      "sessions": []
+    },
+    "nozomi-no-machi-kindergarten-meetup-202701": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "tomioka-tomipoka-winter-2027": {
+      "areas": [
+        "富岡"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-wood-house-earthquake-consultation-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "個別相談"
+      ],
+      "sessions": [],
+      "note": "木造住宅の所有者などが対象の個別相談です。"
+    },
+    "urayasu-meigaza-animation-20270117": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-senior-housing-consultation-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "個別相談"
+      ],
+      "sessions": [],
+      "note": "市役所の会場は猫実です。自宅からも参加できます。"
+    },
+    "urayasu-multilingual-disaster-support-202701": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "urayasu-donguri-music-play-20270125": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-library-murasaki-mystery-20270130": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "gyotoku-sanbanze-meeting-20270130": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "地域活動"
+      ],
+      "sessions": []
+    },
+    "urayasu-condo-renovation-seminar-53": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "piccola-brass-urayasu-20270213": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞",
+        "親子"
+      ],
+      "sessions": []
+    },
+    "urayasu-shimin-yakatabune-20270214": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [],
+      "note": "集合・解散は浦安橋下（猫実五丁目8番35号付近）の予定です。"
+    },
+    "shinura-yose-169-20270216": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-festa-with-group-kitchencar-202703": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "地域活動"
+      ],
+      "sessions": [],
+      "note": "出展募集記事。開催日と応募期限は別"
+    },
+    "urayasu-ongakumura-13-entry-2027": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": [],
+      "note": "出演者募集記事。開催日と応募期限は別"
+    },
+    "brighton-tokyo-bay-christmas-letter-202612": {
+      "areas": [
+        "美浜"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [],
+      "note": "投函場所はホテル22階です。"
+    },
+    "hotel-emion-santa-photo-20261224": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [],
+      "note": "会場はエミオンタワーです。"
+    },
+    "uralamer-kakizome-20261225": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "講座",
+        "体験"
+      ],
+      "sessions": [],
+      "note": "参加は小中学生です。"
+    },
+    "blue-strings-cafe-color-workshop-202612": {
+      "areas": [
+        "堀江"
+      ],
+      "topics": [
+        "体験",
+        "親子",
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "newcoast-native-flower-shogatsu-202612": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [
+        "体験",
+        "講座"
+      ],
+      "sessions": []
+    },
+    "hilton-tokyo-bay-countdown-park-20261231": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "体験",
+        "買い物・グルメ"
+      ],
+      "sessions": []
+    },
+    "takasu-jidocenter-shishimai-20270109": {
+      "areas": [
+        "高洲"
+      ],
+      "topics": [
+        "親子",
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-urakko-holiday-bus-20270111": {
+      "areas": [
+        "堀江",
+        "東野",
+        "高洲"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "堀江つどいの広場横",
+          "area": "堀江",
+          "topics": [
+            "親子"
+          ],
+          "dates": [
+            "2027-01-11"
+          ]
+        },
+        {
+          "venue": "総合福祉センター",
+          "area": "東野",
+          "topics": [
+            "親子"
+          ],
+          "dates": [
+            "2027-01-11"
+          ]
+        },
+        {
+          "venue": "うらっこ広場",
+          "area": "高洲",
+          "topics": [
+            "親子"
+          ],
+          "dates": [
+            "2027-01-11"
+          ]
+        }
+      ],
+      "note": "堀江と東野は乗車場所、高洲が目的地です。"
+    },
+    "maihama-eurasia-spa-anniversary-202701": {
+      "areas": [
+        "千鳥"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": [],
+      "note": "会場は千鳥です。"
+    },
+    "bardral-urayasu-final-season-202701": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "駒沢",
+          "area": "市外",
+          "topics": [
+            "スポーツ"
+          ],
+          "dates": [
+            "2027-01-16",
+            "2027-01-17"
+          ]
+        },
+        {
+          "venue": "小田原",
+          "area": "市外",
+          "topics": [
+            "スポーツ"
+          ],
+          "dates": [
+            "2027-01-23",
+            "2027-01-24"
+          ]
+        },
+        {
+          "venue": "町田",
+          "area": "市外",
+          "topics": [
+            "スポーツ"
+          ],
+          "dates": [
+            "2027-01-31"
+          ]
+        }
+      ],
+      "note": "会場は駒沢・小田原・町田です。"
+    },
+    "urayasu-horie-irifune-uniform-bank-2027": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "ビーナスプラザ",
+          "area": "入船",
+          "topics": [
+            "地域活動"
+          ],
+          "dates": [
+            "2027-01-23",
+            "2027-01-24"
+          ]
+        },
+        {
+          "venue": "入船中",
+          "area": "入船",
+          "topics": [
+            "地域活動"
+          ],
+          "dates": [
+            "2027-02-27"
+          ]
+        }
+      ],
+      "note": "1月はビーナスプラザ、2月は入船中です。"
+    },
+    "urayasu-osagari-volunteer-festival-20270124": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "地域活動",
+        "親子"
+      ],
+      "sessions": [],
+      "note": "東野パティオは譲渡会の会場です。"
+    },
+    "urayasu-fire-band-evacuation-concert-20270128": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "文化・鑑賞",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-quartet-showa-kayo-20270302": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-akane-fujiwara-opbf-defense-20261231": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "oriental-tokyo-bay-shishimai-202701": {
+      "areas": [
+        "美浜"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "sheraton-tokyo-bay-kakizome-2027": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "体験",
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "takasu-jidocenter-new-year-play-202701": {
+      "areas": [
+        "高洲"
+      ],
+      "topics": [
+        "体験",
+        "親子"
+      ],
+      "sessions": []
+    },
+    "newcoast-shinurayasu-january-crafts-2027": {
+      "areas": [
+        "明海"
+      ],
+      "topics": [
+        "体験"
+      ],
+      "sessions": []
+    },
+    "socola-minamigyotoku-baby-signs-20270115": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "親子",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "venus-plaza-dinosaur-pencil-holder-20270116": {
+      "areas": [
+        "入船"
+      ],
+      "topics": [
+        "体験",
+        "講座"
+      ],
+      "sessions": []
+    },
+    "urakko-fire-bread-20270117": {
+      "areas": [
+        "高洲"
+      ],
+      "topics": [
+        "親子",
+        "体験"
+      ],
+      "sessions": []
+    },
+    "urayasu-kofuku-hiroba-20270127": {
+      "areas": [
+        "東野"
+      ],
+      "topics": [
+        "地域活動"
+      ],
+      "sessions": []
+    },
+    "urayasu-brass-band-concert-31-20270207": {
+      "areas": [
+        "猫実"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-glass-suncatcher-202701": {
+      "areas": [
+        "千鳥",
+        "入船"
+      ],
+      "topics": [],
+      "sessions": [
+        {
+          "venue": "再資源化施設ガラス工房",
+          "area": "千鳥",
+          "topics": [
+            "体験",
+            "講座"
+          ],
+          "dates": [
+            "2027-01-13",
+            "2027-02-10",
+            "2027-03-10"
+          ]
+        },
+        {
+          "venue": "ビーナスプラザ",
+          "area": "入船",
+          "topics": [
+            "体験",
+            "講座"
+          ],
+          "dates": [
+            "2027-01-30",
+            "2027-02-27",
+            "2027-03-27"
+          ]
+        }
+      ]
+    },
+    "hinode-smartphone-class-20270201": {
+      "areas": [
+        "日の出"
+      ],
+      "topics": [
+        "講座"
+      ],
+      "sessions": []
+    },
+    "mihama-kokoro-recovery-concert-20270327": {
+      "areas": [
+        "美浜"
+      ],
+      "topics": [
+        "文化・鑑賞"
+      ],
+      "sessions": []
+    },
+    "urayasu-d-rocks-undameshi-seat-20270109": {
+      "areas": [
+        "市外"
+      ],
+      "topics": [
+        "スポーツ"
+      ],
+      "sessions": []
+    },
+    "urayasu-defio-futsal-20261227": {
+      "areas": [
+        "舞浜"
+      ],
+      "topics": [
+        "スポーツ",
+        "体験"
+      ],
+      "sessions": []
+    }
+  }
+}

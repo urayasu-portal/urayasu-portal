@@ -4759,3 +4759,18 @@ body.pillar-travel .post-single .post-content a.hg-sv-maplink:hover { background
 @media (max-width: 640px) {
   .post-content .tg-spot-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* /events/ の開催日・地域・種類 */
+.ev-criteria[hidden] { display:none; }
+.ev-note { display:block;color:var(--secondary);font-size:.8rem;font-weight:600; }
+.ev-criteria { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;min-width:0;border:1px solid var(--border);border-radius:12px;padding:.8rem;margin:16px 0 12px;background:var(--entry); }
+.ev-criteria legend { font-size:.9rem;font-weight:700;padding-inline:.36rem; }
+.ev-criteria label { min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.28rem;font-size:.82rem;font-weight:650; }
+.ev-criteria :is(input,select) { box-sizing:border-box;min-width:0;width:100%;min-height:44px;font:inherit;font-size:16px;font-weight:400;border:1px solid #8498a7;border-radius:7px;color:var(--primary);background-color:var(--theme);padding:5px 7px; }
+.ev-criteria :focus-visible { outline:3px solid #2880b8;outline-offset:2px; }
+.ev-criteria .ev-filter-reset { grid-column:1/-1;min-height:36px;justify-self:end;font-size:.83rem; }
+.ev-page .ev-filter-status { font-size:.93rem;font-weight:600;color:var(--primary); }
+@media (max-width:600px) {
+ .ev-criteria { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .ev-criteria label:first-of-type { grid-column:1/-1; }
+}
