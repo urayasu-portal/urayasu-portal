@@ -1,7 +1,7 @@
 ---
 title: "【浦安市】市議会は11月27日招集へ　子育て支援複合施設の工事契約も"
 date: "2026-11-21T18:31:00+09:00"
-lastmod: 2026-12-17T21:28:00+09:00
+lastmod: "2026-12-28T18:53:27+09:00"
 slug: "urayasu-city-council-november-2026-bills"
 categories:
   - "ニュース"
@@ -26,6 +26,10 @@ sources:
     url: "https://www.city.urayasu.lg.jp/shisei/johokoukai/1045840/1049918.html"
   - name: "議案第1号　令和8年度浦安市一般会計補正予算（第3号）"
     url: "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/049/918/r841.pdf"
+  - name: "浦安市｜令和8年度予算と補正予算"
+    url: "https://www.city.urayasu.lg.jp/shisei/zaisei/yosan/1046970.html"
+  - name: "浦安市｜12月補正予算のポイント（PDF）"
+    url: "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/970/r8-12.point.pdf"
 draft: false
 ---
 
@@ -38,6 +42,8 @@ draft: false
 
 <h2>一般会計に4億1,452万円を追加</h2>
 <p>議案第1号の一般会計補正予算（第3号）で、歳入、歳出にそれぞれ4億1,452万円を追加し、一般会計は総額874億7,552万円となりました。追加額は一般会計全体のものです。</p>
+
+<p>12月17日に原案可決された補正予算について、浦安市が28日に掲載した<a href="https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/046/970/r8-12.point.pdf" target="_blank" rel="noopener" data-nodal>予算資料（PDF）</a>には、「いちょう学級第3」の改修工事費4,752万円が繰越明許費として記載されています。年度内に使い終わらない見込みの経費を翌年度に繰り越して使えるようにするもので、この金額を一般会計の増額分にもう一度足すものではありません。</p>
 <p>条例関係では、<a href="/posts/urayasu-accommodation-tax-ordinance-2026/">市の宿泊税を1人1泊50円とする条例案</a>と、<a href="/posts/mihamakita-kodomoen-abolition-bill-202611/">休園中の美浜北認定こども園を廃止する条例改正案</a>も可決されました。</p>
 
 <h2>前の定例会から審査を続けていた2件も認定</h2>

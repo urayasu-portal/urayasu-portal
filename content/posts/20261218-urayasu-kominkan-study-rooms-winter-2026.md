@@ -1,6 +1,7 @@
 ---
 title: "【浦安市】冬休みの自習に公民館6館を開放、1月6日から時間変更"
 date: 2026-12-18T18:06:00+09:00
+lastmod: "2026-12-28T18:53:27+09:00"
 slug: "urayasu-kominkan-study-rooms-winter-2026"
 categories:
   - "子育て・教育"
@@ -9,7 +10,7 @@ tags:
   - "公民館"
   - "冬休み"
   - "自習室"
-description: "浦安市内の公民館6館で12月24日から1月28日まで、小中高生が空いている会議室を無料で使えます。1月5日までは午前9時30分から、6日以降は午後2時から。小学生はどちらの期間も午後4時30分までです。"
+description: "浦安市の公民館6館で1月28日まで予定されている小中高生向け自習室の無料開放について、日の出公民館は停電で臨時休館中です。開館日の利用開始時刻は1月5日まで9時30分、6日以降は14時です。空きの確認方法も紹介します。"
 notableDates:
   - "2026-12-24"
   - "2027-01-06"
@@ -20,10 +21,14 @@ sources:
     url: "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/040/207/runrrun.pdf"
   - name: "浦安市｜公民館情報"
     url: "https://www.city.urayasu.lg.jp/shogaigakushu/gakushu/1039789/1040207.html"
+  - name: "浦安市｜日の出公民館の臨時休館"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1005648.html"
 draft: false
 ---
 
 <p>冬休みに家の近くで勉強する場所を探している小中高生向けに、浦安市が公民館の会議室を無料で開放します。対象は中央、堀江、富岡、美浜、日の出、高洲の6館です。</p>
+
+{{< note >}}【2026年12月28日追記】日の出公民館は電気設備の故障による停電のため、12月26日13時から臨時休館中です。電話もつながりません。日の出での自習を希望する方は、<a href="https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1005648.html" target="_blank" rel="noopener" data-nodal>浦安市の日の出公民館の案内</a>で開館状況を確認してください。以下は各館の開館日の予定です。{{< /note >}}
 
 <h2>年明けは開放時間と空きの確認方法が変わります</h2>
 
@@ -33,7 +38,7 @@ draft: false
 
 <tr><td>12月24日～1月5日</td><td>9時30分～16時30分</td><td>朝9時ごろに浦安市公民館の公式Xで案内</td></tr>
 
-<tr><td>1月6日～28日</td><td>14～20時。小学生は16時30分まで</td><td>利用したい公民館へ直接問い合わせ</td></tr>
+<tr><td>1月6日～28日</td><td>14～20時。小学生は16時30分まで</td><td>開館している公民館へ直接問い合わせ</td></tr>
 
 </table>
 
