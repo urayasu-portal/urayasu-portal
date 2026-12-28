@@ -428,6 +428,14 @@
     render();
   };
 
+  // 戻る操作でブラウザーが復元した選択欄を、一覧の並びに反映する。
+  window.addEventListener('pageshow', function () {
+    setTimeout(function () {
+      var sort = document.getElementById('hcm-sort');
+      if (sort && sort.value !== state.sort) window.hcmSortChange(sort.value);
+    }, 0);
+  });
+
   window.hcmClearFilters = function () {
     state.area = '*';
     state.grp  = '*';
