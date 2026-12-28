@@ -1,0 +1,15 @@
+{
+  "counts": {},
+  "findings": {},
+  "pages": {
+    "en": 189,
+    "ja": 1321,
+    "ko": 101,
+    "zh": 103,
+    "zh-tw": 113
+  },
+  "skipped": {
+    "alias": 2247,
+    "noncanonical": 2622
+  }
+}
