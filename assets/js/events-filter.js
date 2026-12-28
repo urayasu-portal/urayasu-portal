@@ -6,7 +6,7 @@
    - 今月は今日から月末まで
    - ?when=today|weekend|month で状態を復元・共有できる。それ以外の値は「すべて」
    - JS が動かないときはボタンを出さず全件を表示したまま（ボタンは hidden で出力している）
-   - GA4 の event_filter はボタンを押したときだけ送る（URL からの復元では送らない）。gtag が無い環境（本番以外）では送らない
+   - GA4 の event_filter は利用者が条件を変更したときだけ送る（URL からの復元では送らない）。gtag が無い環境（本番以外）では送らない
    判定の関数は EvFilter として外に出している（scripts/validate/test/events-hugo.mjs がページなしで呼ぶ） */
 var EvFilter = (function () {
   'use strict';
@@ -182,12 +182,45 @@ var EvFilter = (function () {
   var NAMES = { today: '今日', weekend: '今週末', month: '今月' };
   var rows, list, buttons, status, empty;
 
-  function apply(when, byUser) {
-    var r = range(when, jstToday(new Date()));
+  // 1記事に複数の開催回がある場合、別の日の地域と種類を混ぜない。
+  function fits(meta, area, kind, span, today) {
+    if (!area && !kind) return true;
+    if (!meta) return false;
+    if (!meta.sessions.length) {
+      return (!area || meta.areas.includes(area)) && (!kind || meta.topics.includes(kind));
+    }
+    return meta.sessions.some(function (session) {
+      return (!area || session.area === area) &&
+        (!kind || (session.topics || []).includes(kind)) &&
+        (!session.dates || session.dates.some(function (d) {
+          return span ? d >= span[0] && d <= span[1] : d >= today;
+        }));
+    });
+  }
+
+  var panel, controls = {}, choices = new WeakMap();
+  function value(k) { return controls[k] ? controls[k].value : ''; }
+  function apply(when, action) {
+    var today = jstToday(new Date()), date = value('day'), area = value('area'), kind = value('kind');
+    var r = date ? [date, date] : range(when, today);
+    var filtered = !!(r || area || kind);
+    if (panel) panel.hidden = !rows.length;
     var n = 0;
     Array.prototype.forEach.call(rows, function (row) {
       var ok = matches(parseSpans(row.getAttribute('data-spans')), row.hasAttribute('data-open'), r);
+      ok = ok && (!date || date >= today) && fits(choices.get(row), area, kind, r, today);
       row.hidden = !ok;
+      /* 日付指定時のみ、複数日程の行を選択日で表示。元の枠は日付切替・解除用に残す。 */
+      var picked = row.querySelector('.ev-specific');
+      var baseDate = row.querySelector('.ev-date');
+      var badge = row.querySelector('.ev-now');
+      if (badge) badge.style.display = date && date !== today ? 'none' : '';
+      if (picked) picked.remove();
+      if (baseDate) {
+        var show = ok && date && row.dataset.spans.indexOf(' ') !== -1;
+        baseDate.style.display = show ? 'none' : '';
+        if (show) baseDate.after(node('span', 'ev-date ev-specific', label(date)));
+      }
       if (ok) n++;
     });
     /* 表示する行が無い見出し（開催中・○年○月）は、その一覧ごと隠す */
@@ -195,23 +228,29 @@ var EvFilter = (function () {
       var any = !!g.querySelector('.ev-row:not([hidden])');
       g.hidden = !any;
       var h = g.previousElementSibling;
-      if (h && h.classList.contains('ev-month')) h.hidden = !any;
+      if (h && h.classList.contains('ev-month')) h.hidden = !any || !!date;
     });
     Array.prototype.forEach.call(buttons, function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-when') === when ? 'true' : 'false');
+      b.setAttribute('aria-pressed', !date && b.getAttribute('data-when') === when ? 'true' : 'false');
     });
-    if (r) {
-      status.textContent = NAMES[when] + '（' + label(r[0]) + (r[1] !== r[0] ? '〜' + label(r[1]) : '') + '）に開催：' + n + '件';
-    }
-    status.hidden = !r || rows.length === 0;
-    empty.hidden = !rows.length || !(r && n === 0);
-    if (!byUser) return;
+    var period = date ? date.replace(/-/g, '/') : r ? NAMES[when] + '（' + label(r[0]) +
+      (r[1] !== r[0] ? '〜' + label(r[1]) : '') + '）' : '';
+    var context = [period, area, kind].filter(Boolean).join('・');
+    status.textContent = (context || 'すべて') + '　' + n + '件';
+    status.hidden = !rows.length;
+    empty.hidden = !rows.length || !filtered || n !== 0;
+    if (!action) return;
     var q = new URLSearchParams(location.search);
     if (when === 'all') q.delete('when'); else q.set('when', when);
+    Object.keys(controls).forEach(function (key) {
+      if (value(key)) q.set(key, value(key)); else q.delete(key);
+    });
     var qs = q.toString();
     history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
     if (typeof gtag === 'function') {
-      gtag('event', 'event_filter', { filter_type: 'when', filter_value: when, result_count: n });
+      gtag('event', 'event_filter', {
+        filter_type: action, filter_value: action === 'when' ? when : (value(action) || 'all'), result_count: n
+      });
     }
   }
 
@@ -223,8 +262,31 @@ var EvFilter = (function () {
     buttons = box.querySelectorAll('.ev-filter-btn');
     status = document.querySelector('.ev-filter-status');
     empty = document.querySelector('.ev-filter-empty');
-    var when = new URLSearchParams(location.search).get('when');
-    if (WHENS.indexOf(when) < 0) when = 'all';
+    var when;
+    panel = document.querySelector('.ev-criteria');
+    if (panel) {
+      rows.forEach(function (row) {
+        if (row.dataset.choices) choices.set(row, JSON.parse(row.dataset.choices));
+      });
+      ['day','area','kind'].forEach(function (k) {
+        var field = controls[k] = document.getElementById('ev-' + k);
+        field.addEventListener('change', function () {
+          if (k === 'day') when = 'all';
+          apply(when, k);
+        });
+      });
+    }
+    function restore() {
+      var params = new URLSearchParams(location.search);
+      when = params.get('when');
+      Object.keys(controls).forEach(function (key) {
+        var field = controls[key];
+        field.value = params.get(key) || '';
+        if (!field.value) field.value = '';
+      });
+      if (value('day') || WHENS.indexOf(when) < 0) when = 'all';
+      apply(when, false);
+    }
     box.hidden = false;
     var day = box.dataset.asOf, timer;
     function sync() {
@@ -237,13 +299,23 @@ var EvFilter = (function () {
       clearTimeout(timer);
       timer = setTimeout(sync, Date.parse(addDays(today, 1) + 'T00:00:00+09:00') - now.getTime() + 50);
     }
-    apply(when, false);
+    restore();
     sync();
-    window.addEventListener('pageshow', sync);
+    window.addEventListener('pageshow', function () { sync(); restore(); });
+    window.addEventListener('popstate', restore);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) sync(); });
     document.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('.ev-filter-btn, .ev-filter-reset') : null;
-      if (b) { when = b.getAttribute('data-when'); apply(when, true); }
+      if (b) {
+        when = b.getAttribute('data-when');
+        var clear = b.classList.contains('ev-filter-reset');
+        if (panel) {
+          controls.day.value = '';
+          if (clear) { controls.area.value = ''; controls.kind.value = ''; }
+        }
+        apply(when, clear ? 'reset' : 'when');
+        if (clear && !list.contains(document.activeElement)) buttons[0].focus();
+      }
     });
   }
 

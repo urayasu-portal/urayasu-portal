@@ -70,8 +70,17 @@
     <button type="button" class="ev-filter-btn" data-when="weekend" aria-pressed="false">今週末</button>
     <button type="button" class="ev-filter-btn" data-when="month" aria-pressed="false">今月</button>
   </div>
+  {{- with site.Data.event_filters }}
+  <fieldset class="ev-criteria" hidden>
+    <legend>開催日・地域・種類で探す</legend>
+    <label>開催日<input type="date" id="ev-day"></label>
+    <label>地域<select id="ev-area"><option value="">すべて</option>{{ range .areas }}<option>{{ . }}</option>{{ end }}</select></label>
+    <label>種類<select id="ev-kind"><option value="">すべて</option>{{ range .topics }}<option>{{ . }}</option>{{ end }}</select></label>
+    <button type="button" class="ev-filter-reset" data-when="all">条件をすべて解除</button>
+  </fieldset>
+  {{- end }}
   <p class="ev-filter-status" aria-live="polite" hidden></p>
-  <p class="ev-empty ev-filter-empty" hidden>この期間に開催するイベントは、いまのところ掲載していません。<button type="button" class="ev-filter-reset" data-when="all">すべてのイベントを見る</button></p>
+  <p class="ev-empty ev-filter-empty" hidden>この条件に該当するイベントはありません。<button type="button" class="ev-filter-reset" data-when="all">すべてのイベントを見る</button></p>
   <div class="ev-list">
   {{- if $ongoing }}
   <h2 class="ev-month">開催中</h2>
@@ -130,4 +139,3 @@
 <script id="ev-items" type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" .Title "itemListElement" $items | jsonify | safeJS }}</script>
 {{- end }}
 {{- end }}
-
