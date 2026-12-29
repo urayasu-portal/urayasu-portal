@@ -1,7 +1,7 @@
 ---
 title: "浦安市の図書館・公共施設一覧ガイド｜図書館・公民館・文化施設・行政窓口を目的別に探せる便利帳"
 date: 2026-06-13T15:00:00+09:00
-lastmod: "2026-12-28T18:53:27+09:00"
+lastmod: "2026-12-29T20:33:16+09:00"
 factChecked: "2026-10-17"
 categories:
   - "お知らせ"
@@ -27,6 +27,8 @@ sources:
     url: "https://www.city.urayasu.lg.jp/shisetsu/bunka/toshokan/1005597.html"
   - name: "浦安市立図書館｜臨時休館・予約資料の扱いと年始の利用"
     url: "https://library.city.urayasu.chiba.jp/news/news/index.html"
+  - name: "浦安市｜年末年始の施設別休館期間"
+    url: "https://www.city.urayasu.lg.jp/shisetsu/shikanren/shiyakusho/1017076.html"
 faq:
   - q: "浦安市で自習できる図書館はどこですか？"
     a: "中央図書館の学習室・閲覧席などを中心に確認しましょう。利用条件（学習室の有無・飲食可否など）は公式案内をご確認ください。各分館でも閲覧スペースを設けている館があります。"
@@ -44,7 +46,7 @@ aliases:
 
 <p>浦安市内の図書館、公民館、文化施設、行政サービスセンター、スポーツ施設を「やりたいこと」から探せるようにまとめました。本を借りたい、会議室を使いたい、証明書を取りたい、子どもと屋内で過ごしたい——そんなときの入口として使える保存版ガイドです。暮らし全体の入口は<a href="/life-guide/single-couple-life/">単身・ふたり暮らしガイド</a>にまとめています。</p>
 
-<p><strong>12月28日現在の臨時休館</strong>　日の出公民館は電気設備の故障による停電のため、12月26日13時から臨時休館中です。電話もつながりません。併設の図書館日の出分館も休館中です。再開日が決まるまでは、<a href="https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1005648.html" target="_blank" rel="noopener" data-nodal>浦安市の日の出公民館の案内</a>をご確認ください。</p>
+<p><strong>日の出公民館・図書館日の出分館は2027年1月17日まで休館</strong>　電気設備の故障による停電で、12月26日午後1時から休館しています。公民館の電話もつながりません。復旧工事後の開館については、<a href="https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1005648.html" target="_blank" rel="noopener" data-nodal>日の出公民館の案内</a>と<a href="https://www.city.urayasu.lg.jp/shisetsu/shikanren/shiyakusho/1017076.html" target="_blank" rel="noopener" data-nodal>浦安市の施設別休館一覧</a>をご確認ください。</p>
 <p>日の出分館の屋外ブックポストには図書を返却できます。同館で確保済みの予約資料は中央図書館が一時保管しています。貸し出しを希望する方は、中央図書館（047-352-4646）へ事前にご相談ください。中央図書館も12月28日～1月4日は年末年始の休館です。 <a href="https://library.city.urayasu.chiba.jp/news/news/index.html" target="_blank" rel="noopener" data-nodal>予約資料の受け取りに関する図書館の案内</a></p>
 
 <div class="lg-art-keypoints">
@@ -91,7 +93,7 @@ aliases:
   <div class="lg-art-card"><div class="lg-art-card-title">浦安駅周辺</div><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>浦安駅前行政サービスセンター</li><li>当代島公民館（改修工事のため休館中・2028年1月再開予定）</li><li>当代島・猫実方面の施設</li></ul></div>
   <div class="lg-art-card"><div class="lg-art-card-title">新浦安駅周辺</div><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>新浦安駅前行政サービスセンター</li><li>Wave101</li><li>J:COM浦安音楽ホール</li><li>総合体育館</li></ul></div>
   <div class="lg-art-card"><div class="lg-art-card-title">中町エリア</div><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>富岡公民館（図書館分館あり）</li><li>美浜公民館（図書館分館あり）</li><li>中央武道館</li></ul></div>
-  <div class="lg-art-card"><div class="lg-art-card-title">新町エリア</div><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>高洲公民館（図書館分館あり）</li><li>日の出公民館（図書館分館とともに臨時休館中）</li><li>健康センター</li></ul></div>
+  <div class="lg-art-card"><div class="lg-art-card-title">新町エリア</div><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>高洲公民館（図書館分館あり）</li><li>日の出公民館（図書館分館とともに1月17日まで休館）</li><li>健康センター</li></ul></div>
   <div class="lg-art-card"><div class="lg-art-card-title">舞浜・運動公園周辺</div><ul style="margin:4px 0 0;padding-left:1.2em;font-size:12px;color:var(--up-text-2);line-height:1.8"><li>舞浜駅前行政サービスセンター</li><li>運動公園（総合体育館・球技場など）</li></ul></div>
 </div>
 
@@ -114,7 +116,7 @@ aliases:
 <table class="lg-art-table">
 <thead><tr><th>種別</th><th>施設・サービス</th><th>主な使い方</th></tr></thead>
 <tbody>
-<tr><td>分館</td><td>高洲・当代島（休館中）・富岡・猫実・日の出（臨時休館中）・堀江・美浜</td><td>本の貸出・返却、地域の図書利用</td></tr>
+<tr><td>分館</td><td>高洲・当代島（休館中）・富岡・猫実・日の出（1月17日まで休館）・堀江・美浜</td><td>本の貸出・返却、地域の図書利用</td></tr>
 <tr><td>関連サービス</td><td>BOOKCAFE Dan、ファブスペース</td><td>2027年1月5日以降、ファブスペースの3Dプリンタなど6機種は16時30分から点検。工具は17時まで。レーザーカッターは正午～13時と15～16時も休止</td></tr>
 <tr><td>受取・返却</td><td>駅前行政サービスセンターなど</td><td>予約資料の受け取り、本などの返却</td></tr>
 </tbody>
@@ -137,7 +139,7 @@ aliases:
 <tr><td>富岡公民館</td><td>中町</td><td>講座、会議、地域活動</td><td>図書館分館、貸室</td></tr>
 <tr><td>美浜公民館</td><td>中町</td><td>講座、会議、地域活動</td><td>図書館分館、貸室</td></tr>
 <tr><td>高洲公民館</td><td>新町</td><td>講座、会議、地域活動</td><td>図書館分館、貸室・予約方法</td></tr>
-<tr><td>日の出公民館</td><td>新町</td><td>講座、会議、地域活動</td><td>停電で臨時休館。分館・貸室とも再開案内を確認</td></tr>
+<tr><td>日の出公民館</td><td>新町</td><td>講座、会議、地域活動</td><td>復旧工事で1月17日まで休館。分館・貸室とも再開案内を確認</td></tr>
 </tbody>
 </table>
 </div>
