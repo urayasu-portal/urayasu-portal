@@ -1,7 +1,7 @@
 ---
 title: "ニューコースト新浦安ガイド｜新浦安駅からの行き方・営業時間・今後のイベント"
 date: 2026-11-24T20:58:30+09:00
-lastmod: "2026-12-28T12:47:45+09:00"
+lastmod: "2026-12-30T19:44:59+09:00"
 slug: "newcoast-shinurayasu-guide"
 categories: ["ニュース"]
 tags: ["新浦安", "ニューコースト新浦安", "商業施設"]
@@ -10,6 +10,8 @@ cover:
   image: "/images/posts/newcoast-shinurayasu-cover.webp"
 checkDate: "2026-12"
 sources:
+  - name: "ニューコースト新浦安｜3階DWPの1月9日・24日の臨時休業"
+    url: "https://www.newcoast.jp/information/20261230104/"
   - name: "ニューコースト新浦安｜干支ものづくり体験"
     url: "https://www.newcoast.jp/event/20261226277/"
   - name: "ニューコースト新浦安｜1月のクリエイターズファクトリー"
@@ -35,6 +37,8 @@ sources:
 notableDates:
   - "2027-01-01"
   - "2027-01-03"
+  - "2027-01-09"
+  - "2027-01-24"
   - "2027-02-16"
 draft: false
 ---
@@ -104,6 +108,10 @@ draft: false
 12月19日確認。[店舗別の年末年始営業時間（PDF）](https://www.newcoast.jp/file/2026%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93.pdf)／[通常の営業時間・休館日](https://www.newcoast.jp/access/)
 
 市役所・公共施設、他の商業施設や交通の年末年始情報は[浦安ぽーたるの年末年始まとめ](/posts/urayasu-nenmatsu-nenshi-2026-2027/)へ。
+
+## 1月9日・24日｜3階のDWPは臨時休業
+
+<p>3階の「DWP Performing Arts Academy」は、1月9日（土）と24日（日）に臨時休業します。<a href="https://www.newcoast.jp/information/20261230104/" target="_blank" rel="noopener" data-nodal>12月30日付の休業案内</a>の対象はこの教室です。24日（日）は1階センターコートで雑貨作りの体験が予定されています。</p>
 
 ## 1月7日（木）までの絵馬飾りと、3日（日）の獅子舞
 

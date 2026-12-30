@@ -1,6 +1,7 @@
 ---
 title: "【浦安市】交通安全・多文化共生など4計画案、1月21日まで意見募集"
 date: "2026-12-22T21:02:38+09:00"
+lastmod: "2026-12-30T19:45:00+09:00"
 slug: "urayasu-public-comment-four-plans-202701"
 categories:
   - "お知らせ"
@@ -40,6 +41,12 @@ draft: false
 <tr><th>障がい者福祉計画</th><td>障がいの有無にかかわらず地域で自分らしく暮らすための施策。<a href="https://www.city.urayasu.lg.jp/shisei/kocho/public/boshu/1041032.html" target="_blank" rel="noopener" data-nodal>募集ページ</a></td></tr>
 </tbody>
 </table>
+
+<h2>高齢者・介護の計画案は動画でも概要を確認できます</h2>
+
+<p><a href="https://www.city.urayasu.lg.jp/shisei/kocho/public/boshu/1041534.html" target="_blank" rel="noopener" data-nodal>高齢者保健福祉計画と第10期介護保険事業計画の募集ページ</a>を開き、「資料」欄をご覧ください。素案のPDFの下に、概要説明動画（YouTube）へのリンクがあります。</p>
+
+<p>まず動画で全体像をつかみ、意見を出したい箇所を素案のPDFで読み直すことができます。提出方法と宛先は、同じページの「提出方法」欄で確認できます。</p>
 
 <h2>提出方法・宛先は計画ごとに確認</h2>
 

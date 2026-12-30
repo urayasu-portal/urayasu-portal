@@ -2,8 +2,8 @@
 title: "新浦安駅のバス乗り場マップ｜南口A〜H・北口J〜Lの場所と空港バスの乗り方"
 translationKey: "bus-noriba-shinurayasu"
 date: 2026-09-30T20:00:00+09:00
-lastmod: "2026-12-27T19:48:57+09:00"
-factChecked: "2026-12-27"
+lastmod: "2026-12-30T19:44:54+09:00"
+factChecked: "2026-12-30"
 guideParent: "/life-guide/bus-noriba"
 newsTags: ["新浦安駅", "路線バス", "シャトルバス", "おさんぽバス"]
 categories:
@@ -17,9 +17,15 @@ tags:
   - 浦安市
 summary: true
 description: "新浦安駅から東野方面の新しい7系統は、2027年1月23日から南口A発。現在の5系統の乗り場や、羽田・成田空港行きの北口Jを地図で案内します。新浦安駅から浦安駅入口へ向かう5系統の経路変更も確認できます。"
-checkDate: "2026年12月27日"
+checkDate: "2026年12月30日"
 images: ["/images/og-guides.png"]
 sources:
+  - name: "京成バス千葉ウエスト｜7系統・土曜の改正時刻表（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/12/d3faee826531c728f8ea8bbea708a7d2.pdf"
+  - name: "京成バス千葉ウエスト｜7系統・日祝日の改正時刻表（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/12/6390c687eb6390741748f9d14d7782b8.pdf"
+  - name: "京成バス千葉ウエスト｜7系統・平日の改正時刻表（PDF）"
+    url: "https://www.keiseibus.co.jp/wp-content/uploads/2026/12/deb87a80e996933753855a68ac55bbf3.pdf"
   - name: "京成バス千葉ウエスト｜千鳥営業所のダイヤ改正と時刻表の案内"
     url: "https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/"
   - name: "京成バス千葉ウエスト｜改正概要と5・7系統の経路図（PDF）"
@@ -98,7 +104,17 @@ faq:
 <h2 id="change-20270123">【1月23日から】東野プール・浦安中央病院へは南口Aから7系統</h2>
 <p>南口Aから7系統「東野線」が新たに出ます。東野一丁目、東野プール、浜土堤、浦安中央病院前を通り、東野中央、東野二丁目を経て新浦安駅へ戻る路線です。北口Jと乗り場を間違えないようご注意ください。</p>
 <p>5系統の浦安駅入口行きは、NTT浦安前から堀江中学校前までの経路が変わります。5系統の新浦安駅の乗り場は変わりません。「東海大浦安高校前」は5・7・24系統では「浦安中央病院前」に、「東海大浦安高校入口」は「浜土堤」に変わります。</p>
-<p><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf" target="_blank" rel="noopener" data-nodal>改正後の経路と停留所（PDF）</a>　／　<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/" target="_blank" rel="noopener" data-nodal>ダイヤ改正と時刻表の掲載案内</a></p>
+<h2>南口Aから東野方面へ出る7系統の始発</h2>
+
+<table>
+<tr><th>改正日の区分</th><th>新浦安駅発</th><th>時刻表（PDF）</th></tr>
+<tr><td>1月23日からの土曜</td><td>6:40</td><td><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/d3faee826531c728f8ea8bbea708a7d2.pdf" target="_blank" rel="noopener" data-nodal>土曜</a></td></tr>
+<tr><td>1月24日からの日曜・祝日</td><td>8:01</td><td><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/6390c687eb6390741748f9d14d7782b8.pdf" target="_blank" rel="noopener" data-nodal>日曜・祝日</a></td></tr>
+<tr><td>1月25日からの平日</td><td>6:30</td><td><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/deb87a80e996933753855a68ac55bbf3.pdf" target="_blank" rel="noopener" data-nodal>平日</a></td></tr>
+</table>
+
+<p>時刻表の「新浦安駅」は出発と到着で2行に分かれています。南口Aで乗るときは、東野一丁目へ向かう出発側の時刻を見てください。</p>
+<p><a href="https://www.keiseibus.co.jp/wp-content/uploads/2026/12/f85c3ff999ddba97774e031b4e4c25ff.pdf" target="_blank" rel="noopener" data-nodal>改正後の経路と停留所（PDF）</a>　／　<a href="https://www.keiseibus.co.jp/%E3%80%90%E4%BA%AC%E6%88%90%E3%83%90%E3%82%B9%E5%8D%83%E8%91%89%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%BB%E5%8D%83%E9%B3%A5%E5%96%B6%E6%A5%AD%E6%89%80%E3%80%91%E4%B8%80%E9%83%A8%E8%B7%AF%E7%B7%9A/" target="_blank" rel="noopener" data-nodal>改正内容と系統別時刻表</a></p>
 
 <h2 id="branch" style="scroll-margin-top:10rem">行き先から乗り場を探す</h2>
 
