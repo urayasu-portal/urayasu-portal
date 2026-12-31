@@ -1,7 +1,7 @@
 ---
 title: "ニューコースト新浦安ガイド｜新浦安駅からの行き方・営業時間・今後のイベント"
 date: 2026-11-24T20:58:30+09:00
-lastmod: "2026-12-30T19:44:59+09:00"
+lastmod: "2026-12-31T19:11:57+09:00"
 slug: "newcoast-shinurayasu-guide"
 categories: ["ニュース"]
 tags: ["新浦安", "ニューコースト新浦安", "商業施設"]
@@ -10,6 +10,8 @@ cover:
   image: "/images/posts/newcoast-shinurayasu-cover.webp"
 checkDate: "2026-12"
 sources:
+  - name: "ニューコースト新浦安｜2階「占いのアリーナ」閉店のお知らせ"
+    url: "https://www.newcoast.jp/shop_news/202612311048241/"
   - name: "ニューコースト新浦安｜3階DWPの1月9日・24日の臨時休業"
     url: "https://www.newcoast.jp/information/20261230104/"
   - name: "ニューコースト新浦安｜干支ものづくり体験"
@@ -155,6 +157,8 @@ draft: false
 
 ## 最近変わったお店・これから営業時間が変わるお店
 
+<p><strong>2階「占いのアリーナ」は2027年1月31日（日）で閉店予定です。</strong> <a href="https://www.newcoast.jp/shop_news/202612311048241/" target="_blank" rel="noopener" data-nodal>施設の閉店案内</a>によると、閉店後の問い合わせ先は050-3668-0154です。</p>
+
 3階のカーブスについて、施設が案内した臨時休業の対象日は12月7日（月）です。[施設の臨時休業案内](https://www.newcoast.jp/information/20261106109/)
 
 **3階に麻辣湯天宝がオープン。** 7月19日（日）に開店した麻辣湯の専門店です。好きな具材を選び、辛さを6段階から指定できます。施設のショップガイドにも掲載中です。[施設の店舗案内](https://www.newcoast.jp/shop/tenpo/)／[浦安ぽーたるの既報・開店時の様子と注文方法](/posts/malatang-tenpo-newcoast-shinurayasu-open/)
@@ -163,4 +167,4 @@ draft: false
 
 **1階のPETEMOのトリミングの時間延長は、12月27日（日）までの案内でした。** 12月5日から27日までの土日に限り、通常19時までのところ19時30分までとされたものです。用品売り場と子犬・子猫の販売は対象外でした。[施設の対象日・サービス案内](https://www.newcoast.jp/information/20261102107/)
 
-店舗情報は2026年11月24日確認。[施設からのお知らせ一覧](https://www.newcoast.jp/information/)
+店舗情報の初回確認は2026年11月24日。「占いのアリーナ」の閉店予定は12月31日に確認。[施設からのお知らせ一覧](https://www.newcoast.jp/information/)

@@ -1,6 +1,7 @@
 ---
 title: "【浦安市】祝日うらっこバス、1月11日は堀江・東野から　元日午前0時予約開始"
 date: "2026-12-20T18:06:51+09:00"
+lastmod: "2026-12-31T19:11:57+09:00"
 slug: "urayasu-urakko-holiday-bus-20270111"
 categories:
   - "子育て・教育"
@@ -36,6 +37,12 @@ draft: false
 </table>
 <p>集合は乗車の5分前です。例えば午後便で東野の総合福祉センターから乗る場合は午後1時5分に集合します。交通事情で到着が前後することがあります。</p>
 
+<h2>ハイハイレースは午前便が着く35分前に始まります</h2>
+
+<p>1月11日の<a href="https://kodomonohiroba.com/info/111-24.html" target="_blank" rel="noopener" data-nodal>屋外ハイハイレース</a>は10時から11時までで、午前便の到着予定は10時35分です。対象は市内在住のハイハイ期の赤ちゃんで、受付は当日先着32人。<strong>バスを予約してもレースの参加枠は確保できません。</strong>開始時刻から参加したい場合は、別の移動手段を検討してください。</p>
+
+<p>午後便なら、13時30分の到着後に<a href="https://kodomonohiroba.com/info/1911.html" target="_blank" rel="noopener" data-nodal>お正月こびと探し</a>ができます。16時までの出入り自由の遊びです。帰りのバスは16時10分発で、集合は16時5分。遊び終えたら乗り場へ向かいましょう。</p>
+
 <h2>予約は広場のホームページから</h2>
 <p><a href="https://kodomonohiroba.com/info/111-23.html" target="_blank" rel="noopener" data-nodal>祝日うらっこバスの案内</a>にある申込フォームから予約します。取り消しは予約システムで、当日は電話（047-350-1010）で連絡してください。</p>
 <p>11日は広場の臨時開場日で、開場時間は午前9時～午後5時です。バスを利用すると、広場に着いてから帰りの出発までの時間は午前が約2時間、午後が約2時間40分です。ほかの日に出かける場合は<a href="/posts/urayasu-nenmatsu-nenshi-2026-2027/">年末年始の施設の休み</a>もご確認ください。</p>
@@ -44,4 +51,6 @@ draft: false
 <ul>
 <li><a href="https://kodomonohiroba.com/info/111-23.html" target="_blank" rel="noopener" data-nodal>うらっこ広場｜1月11日の時刻表と予約方法</a></li>
 <li><a href="https://kodomonohiroba.com/info/2701.html" target="_blank" rel="noopener" data-nodal>うらっこ広場｜1月の開場時間と臨時開場日</a></li>
+<li><a href="https://kodomonohiroba.com/info/111-24.html" target="_blank" rel="noopener" data-nodal>うらっこ広場｜1月11日のハイハイレース</a></li>
+<li><a href="https://kodomonohiroba.com/info/1911.html" target="_blank" rel="noopener" data-nodal>うらっこ広場｜お正月こびと探し</a></li>
 </ul>
