@@ -1,7 +1,7 @@
 ---
 title: "【浦安】大蓮寺の除夜の鐘は何時から？浦安三社の初詣と歩き方"
 date: "2026-12-25T19:06:00+09:00"
-lastmod: "2026-12-29T20:33:15+09:00"
+lastmod: "2026-12-31T19:11:57+09:00"
 slug: "urayasu-dairenji-joyanokane-hatsumode-2027"
 categories:
   - "イベント"
@@ -19,6 +19,10 @@ cover:
   alt: "浦安駅エリアの共通イメージ画像"
 checkDate: "2026-12"
 sources:
+  - name: "清瀧神社｜2027年初詣・御朱印の頒布について"
+    url: "https://seiryuujinja.com/urayasu-hatsumoude-2027-guide/"
+  - name: "浦安新聞｜清瀧神社の御朱印と永田紗戀さん"
+    url: "https://www.baychiba.info/blog/news/93409/"
   - name: "清瀧神社｜令和9年のご参拝・新春ご祈祷・授与所と交通案内"
     url: "https://seiryuujinja.com/news/reiwa9nen-shinnen-sanpai-goannai/"
   - name: "大蓮寺｜年中行事・除夜の鐘"
@@ -50,6 +54,10 @@ sources:
 <h2>清瀧神社の授与所は元日午前0時から、昇殿祈祷は3日から</h2>
 
 <p>清瀧神社でお札やお守りを受けられるのは、元日は午前0時から午後6時ごろ、1月2日・3日は午前9時から午後6時ごろです。混雑により時間が変わることがあります。</p>
+
+<p><strong>御朱印は、正月期間中は書き置きの紙での頒布だけになる場合があります。</strong> <a href="https://seiryuujinja.com/urayasu-hatsumoude-2027-guide/" target="_blank" rel="noopener" data-nodal>清瀧神社の初詣案内</a>によると、混雑の緩和や社務の都合によるものです。御朱印帳への直書きを希望する方は、当日の対応を授与所でお確かめください。</p>
+
+<p><a href="https://www.baychiba.info/blog/news/93409/" target="_blank" rel="noopener" data-nodal>浦安新聞</a>によると、令和9年の御朱印を手がけたのは、浦安出身の書道家・永田紗戀さんです。</p>
 
 <p>元日と2日は社頭でのお参りと授与品の頒布のみです。社殿に上がって受けるご祈祷は3日（日）からで、前日までの予約が必要です。個人の方は<a href="https://seiryuujinja.com/news/reiwa9nen-shinnen-sanpai-goannai/" target="_blank" rel="noopener" data-nodal>清瀧神社の新年の案内</a>からウェブで予約できます。社務所の窓口や電話（047-351-5417、午前9時〜午後4時30分）でも受け付けています。</p>
 
