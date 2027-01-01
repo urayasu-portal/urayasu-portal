@@ -12,8 +12,10 @@ tags:
   - "予約資料"
 description: "浦安市の日の出公民館と図書館日の出分館は、停電の復旧工事のため1月17日まで休館します。図書の返却には屋外のブックポストが使えます。確保済みの予約資料を借りたい場合の相談先と、中央図書館の休館期間をまとめました。"
 notableDate: "2027-01-17"
-checkDate: "2026-12"
+checkDate: "2027-01"
 sources:
+  - name: "浦安市｜くらしの「よりみち相談会」"
+    url: "https://www.city.urayasu.lg.jp/events/kenko/shakai/1049476.html"
   - name: "浦安市｜日の出公民館の復旧工事と休館"
     url: "https://www.city.urayasu.lg.jp/shisetsu/bunka/kouminkan/1005648.html"
   - name: "浦安市｜年末年始の公共施設などのお休み"
@@ -21,9 +23,16 @@ sources:
   - name: "浦安市立図書館｜日の出分館の予約資料と年末年始の休館"
     url: "https://library.city.urayasu.chiba.jp/news/news/index.html"
 draft: false
+lastmod: "2027-01-01T18:27:49+09:00"
 ---
 
 <p>浦安市の日の出公民館と、同じ建物にある図書館日の出分館は、2027年1月17日まで休館します。休館中も、本を返すだけなら分館の屋外ブックポストが使えます。</p>
+
+<h2>1月14日の「よりみち相談会」は来館前に市へ確認を</h2>
+
+<p>市の<a href="https://www.city.urayasu.lg.jp/events/kenko/shakai/1049476.html" target="_blank" rel="noopener" data-nodal>くらしの「よりみち相談会」の日程</a>には、1月14日（木）10時〜正午の会場として日の出公民館2階が載っています。この日は休館期間に重なり、1月1日現在、中止や会場変更は確認できていません。</p>
+
+<p>停電中は公民館の電話もつながりません。相談を希望する方は、出かける前に<strong>浦安市総合相談窓口（047-712-6856）</strong>へ開催の有無と会場をお問い合わせください。</p>
 
 <h2>日の出分館で予約した本を借りたいときは</h2>
 

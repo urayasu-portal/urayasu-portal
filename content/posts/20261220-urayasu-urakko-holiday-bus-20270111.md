@@ -1,7 +1,7 @@
 ---
 title: "【浦安市】祝日うらっこバス、1月11日は堀江・東野から　元日午前0時予約開始"
 date: "2026-12-20T18:06:51+09:00"
-lastmod: "2026-12-31T19:11:57+09:00"
+lastmod: "2027-01-01T18:27:49+09:00"
 slug: "urayasu-urakko-holiday-bus-20270111"
 categories:
   - "子育て・教育"
@@ -11,7 +11,7 @@ tags:
   - "高洲"
   - "うらっこ広場"
   - "送迎バス"
-description: "浦安市高洲のうらっこ広場へ向かう2027年1月11日の祝日バスは、元日午前0時から先着順で予約を受け付けます。堀江と東野から午前・午後各20人。小学生は一人でも利用でき、保護者が同乗する場合は人数に含めます。"
+description: "浦安市高洲のうらっこ広場へ向かう1月11日の祝日バスは、堀江と東野から午前・午後各20人が乗車できます。予約は元日から先着順。小学生は一人でも利用でき、付き添いの保護者も人数に含めます。各便の時刻と予約先を紹介します。"
 eventDate: "2027-01-11"
 eventKind: "event"
 hideEventBox: true
@@ -43,8 +43,8 @@ draft: false
 
 <p>午後便なら、13時30分の到着後に<a href="https://kodomonohiroba.com/info/1911.html" target="_blank" rel="noopener" data-nodal>お正月こびと探し</a>ができます。16時までの出入り自由の遊びです。帰りのバスは16時10分発で、集合は16時5分。遊び終えたら乗り場へ向かいましょう。</p>
 
-<h2>予約は広場のホームページから</h2>
-<p><a href="https://kodomonohiroba.com/info/111-23.html" target="_blank" rel="noopener" data-nodal>祝日うらっこバスの案内</a>にある申込フォームから予約します。取り消しは予約システムで、当日は電話（047-350-1010）で連絡してください。</p>
+<h2>予約は午前便と午後便で別々に</h2>
+<p><a href="https://select-type.com/ev/?ev=ug-RSZim5qU&amp;eventPageID=&amp;tl=3632" target="_blank" rel="noopener" data-nodal>午前便の予約</a>と<a href="https://select-type.com/ev/?ev=VpUv__kpwpM&amp;eventPageID=&amp;tl=3632" target="_blank" rel="noopener" data-nodal>午後便の予約</a>から希望の便を選んでください。1月1日18時ごろには両方とも「受付中」と表示されていました。空きは各フォームでご確認ください。取り消しは予約システムで、当日は電話（047-350-1010）で連絡してください。</p>
 <p>11日は広場の臨時開場日で、開場時間は午前9時～午後5時です。バスを利用すると、広場に着いてから帰りの出発までの時間は午前が約2時間、午後が約2時間40分です。ほかの日に出かける場合は<a href="/posts/urayasu-nenmatsu-nenshi-2026-2027/">年末年始の施設の休み</a>もご確認ください。</p>
 
 <h2>参考情報</h2>

@@ -20,15 +20,18 @@ eventKind: "event"
 hideEventBox: true
 eventLocation: "MONA新浦安"
 notableDate: "2026-12-21"
-checkDate: "2026-12"
+checkDate: "2027-01"
 sources:
+  - name: "MONA新浦安｜カプリシャスのHAPPYおみくじ"
+    url: "https://www.e-mona.jp/shop/item_news.jsp?id=3846&inc=0&shopid=146"
   - name: "MONA新浦安・新春大抽選会"
     url: "https://www.e-mona.jp/event/item_eventnews.jsp?id=137"
   - name: "MONA新浦安・獅子舞練り歩き"
     url: "https://www.e-mona.jp/event/item_eventnews.jsp?id=138"
+lastmod: "2027-01-01T18:27:49+09:00"
 ---
 
-<p>MONA新浦安で2027年1月2日（土）、獅子舞が新年の館内を練り歩きます。同日から4日（月）までは「新春大抽選会」も開催。年内は12月21日（月）の買い物から抽選の対象になるので、紙のレシートを取っておきましょう。</p>
+<p>MONA新浦安で2027年1月2日（土）、獅子舞が新年の館内を練り歩きます。同日から4日（月）までは「新春大抽選会」も開催。2026年12月21日（月）からの買い物が対象なので、紙のレシートを取っておきましょう。</p>
 <p>※アイキャッチ画像はAI生成によるモナ新浦安の共通イメージです。</p>
 <h2>獅子舞は2日に3回、観覧無料</h2>
 <p>獅子舞の開始は午前11時、午後1時、午後3時です。無料で見られ、お菓子の配布もあります。お菓子は数に限りがあります。</p>
@@ -39,3 +42,6 @@ sources:
 <p>抽選会場はA館1階のスパイラルコートです。同館の<a href="/posts/mona-shinurayasu-dinosaur-land-20261219/">12月19・20日の水晶さがし</a>に出かけた日の買い物は、レシート対象期間の前に当たります。</p>
 {{< map q="MONA新浦安 A館 浦安市入船" >}}
 <p>一部の店舗は対象外です。<a href="https://www.e-mona.jp/event/item_eventnews.jsp?id=137" target="_blank" rel="noopener">抽選会の対象外店舗一覧</a>と<a href="https://www.e-mona.jp/event/item_eventnews.jsp?id=138" target="_blank" rel="noopener">獅子舞の案内</a>をご確認ください。</p>
+
+<h2>カプリシャスのおみくじは次回の買い物に使えるクーポン</h2>
+<p>館内のレシート抽選とは別に、<a href="https://www.e-mona.jp/shop/item_news.jsp?id=3846&amp;inc=0&amp;shopid=146" target="_blank" rel="noopener" data-nodal>カプリシャスの「HAPPYおみくじ」</a>もあります。期間中に同店で買い物をした方が対象で、大吉は3,000円、中吉は1,000円、小吉は500円のクーポンが当たります。使えるのは次回の買い物です。おみくじの実施期間とクーポンの利用期限は店舗でご確認ください。</p>
