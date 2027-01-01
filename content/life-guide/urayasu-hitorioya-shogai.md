@@ -3,7 +3,7 @@ title: "【浦安市】ひとり親・障がいのある子どもへの支援ガ
 slug: "urayasu-hitorioya-shogai"
 guideParent: "/life-guide/urayasu-kosodate-shien-matome"
 date: 2026-06-27T08:00:00+09:00
-lastmod: 2026-10-01
+lastmod: "2027-01-01T18:27:49+09:00"
 newsTags: ["子育て", "子ども"]
 factChecked: "2026-10-02"
 checkDate: "2026年6月"
@@ -11,6 +11,8 @@ categories: ["生活ガイド"]
 tags: ["子育て", "ひとり親", "障がい児", "療育", "浦安市"]
 hideEventBox: true
 sources:
+  - name: "浦安市｜こども発達センターに医療的ケア児等コーディネーターを配置しました"
+    url: "https://www.city.urayasu.lg.jp/kodomo/kosodate/joho/1049931.html"
   - name: "児童扶養手当（浦安市公式）"
     url: "https://www.city.urayasu.lg.jp/kodomo/kosodate/teate/1000822.html"
   - name: "ひとり親家庭等医療費等助成（浦安市公式）"
@@ -68,6 +70,10 @@ sources:
 <p>発達の遅れや育てにくさが気になるとき、発達相談・個別療育・通所支援などを専門スタッフが行う施設です（総合福祉センター内）。</p>
 <p><strong>対象：</strong>発達に心配のある市内のお子さんとその家族</p>
 {{< gov-link url="https://www.city.urayasu.lg.jp/shisetsu/kosodate/kosodate/1005525.html" >}}こども発達センター（浦安市公式）{{< /gov-link >}}
+
+<h3>日常的な医療的ケアが必要な子どもの相談</h3>
+<p>医療や福祉、子育てのサービスをどう組み合わせたらよいか迷ったら、こども発達センターの<strong>医療的ケア児等コーディネーター</strong>に相談できます。必要な情報を提供し、関係機関との連絡や支援の調整を行う窓口です。</p>
+<p>電話は<strong>047-355-1124</strong>。祝日・年末年始を除く月曜〜金曜の9時〜17時に受け付けます。所在地は東野1-1-1、総合福祉センター1階です。<a href="https://www.city.urayasu.lg.jp/kodomo/kosodate/joho/1049931.html" target="_blank" rel="noopener" data-nodal>浦安市の相談窓口案内</a>（この項目は2027年1月1日確認）</p>
 
 <h3>障害児通所支援（児童発達支援・放課後等デイサービス）</h3>
 <p>障がいのある子どもが、児童発達支援（未就学）や放課後等デイサービス（就学児）などの事業所に通って支援を受けるための給付です。利用には申請・受給者証が必要です。</p>

@@ -16,12 +16,13 @@ eventKind: "event"
 eventLocation: "J:COM浦安音楽ホール コンサートホール"
 hideEventBox: true
 draft: false
+lastmod: "2027-01-01T18:27:49+09:00"
 ---
 <p>コンサートを聴いているときに火災が起きたら、客席からどう避難するのでしょうか。2027年1月28日（木）、J:COM浦安音楽ホールで、浦安市消防音楽隊の演奏を聴きながら避難の手順を体験できます。</p>
 
 <h2>客席から実際に階段を使って避難</h2>
 <p>会場は館内のコンサートホール。午前10時15分に開場し、10時45分に開演します。演奏の途中で火災が起こったと想定し、ホールのスタッフと一緒に避難します。消防職員による講評もあります。</p>
-<p>参加できるのは、階段を使って避難できる方です。当日は歩きやすい靴と服装でお出かけください。</p>
+<p>対象は<strong>小学生以上で、階段を使って避難できる方</strong>です。未就学児は入場できません。歩きやすい靴と服装で、ハンカチを持参してください。</p>
 <p>演奏予定の曲には「カービィ★マーチ」「アンパンマンのマーチ」などがあります。曲目は変更になる場合があります。</p>
 
 <h2>入場は無料、申し込みは電話か窓口で</h2>
@@ -38,4 +39,5 @@ draft: false
 <li><a href="https://www.urayasu-concerthall.jp/ev_calendar/?mc_id=10845" target="_blank" rel="noopener" data-nodal>J:COM浦安音楽ホール｜避難訓練コンサートの対象・予定曲</a></li>
 <li><a href="https://www.urayasu-concerthall.jp/news/2027%E5%B9%B41%E6%9C%8828%E6%97%A5%EF%BC%88%E6%9C%A8%EF%BC%89%E9%81%BF%E9%9B%A3%E8%A8%93%E7%B7%B4%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%80%80%E7%94%B3%E8%BE%BC%E5%8F%97%E4%BB%98%E9%96%8B/" target="_blank" rel="noopener" data-nodal>J:COM浦安音楽ホール｜申込方法と受付開始日時</a></li>
 <li><a href="https://www.urayasu-concerthall.jp/access/" target="_blank" rel="noopener" data-nodal>J:COM浦安音楽ホール｜新浦安駅からのアクセス</a></li>
+<li><a href="https://www.city.urayasu.lg.jp/events/shogai/shogai/1034326.html" target="_blank" rel="noopener" data-nodal>浦安市｜避難訓練コンサートの対象と持ち物</a></li>
 </ul>
