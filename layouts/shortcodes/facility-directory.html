@@ -1,0 +1,15 @@
+{{- $lang := .Page.Language.Lang }}
+{{- $facs := partial "facility-data.html" $lang }}
+{{- $back := index (dict "ja" "生活・買い物マップに戻る" "en" "Back to the shopping map" "zh" "返回购物地图" "zh-tw" "返回購物地圖" "ko" "쇼핑 지도로 돌아가기") $lang }}
+<p><a href="{{ "travel-guide/urayasu-map/" | relLangURL }}">{{ $back }}</a></p>
+<div id="fm-directory" data-pagefind-ignore="all">
+  <ul style="overflow-wrap:anywhere">
+  {{- range $facs }}
+        {{- $name := cond (eq $lang "ja") .n .ne }}
+    {{- $mapLabel := index (dict "ja" "地図" "en" "Map" "zh" "地图" "zh-tw" "地圖" "ko" "지도") $lang | default "Map" }}
+    <li>{{ if .u }}<a class="fm-official" href="{{ .u }}" data-nodal>{{ $name }}</a>{{ else }}{{ $name }}{{ end }}
+    <a class="fm-directions" aria-label="{{ $name }} {{ $mapLabel }}" href="https://www.google.com/maps/search/?api=1&amp;query={{ .lat }}%2C{{ .lng }}" data-nodal>{{ $mapLabel }}</a>{{ with .a }}<br>{{ . }}{{ end }}</li>
+  {{- end }}
+  </ul>
+</div>
+<p><a href="{{ "travel-guide/urayasu-map/" | relLangURL }}">{{ $back }}</a></p>

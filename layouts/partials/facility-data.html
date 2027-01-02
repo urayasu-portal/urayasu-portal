@@ -1,0 +1,15 @@
+{{- $lang := . -}}
+{{- $facs := slice }}
+{{- range hugo.Data.facilities.facilities }}
+  {{- if and .lat .lng (ne .status "closed") (ne .status "planned") }}
+    {{- $hh := .hours | default "" }}
+    {{- if eq $lang "en" }}{{ $hh = .hours_en | default $hh }}{{ else if eq $lang "zh" }}{{ $hh = .hours_zh | default $hh }}{{ else if eq $lang "ko" }}{{ $hh = .hours_ko | default $hh }}{{ else if eq $lang "zh-tw" }}{{ $hh = .hours_zhtw | default $hh }}{{ end }}
+    {{- $facs = $facs | append (dict
+        "t" .type "n" .name "ne" (.name_en | default .name) "h" $hh
+        "a" (.address | default "") "u" (.official_url | default "") "lat" .lat "lng" .lng
+        "h24" (.is_24h | default false) "ae" (.open_early | default false) "al" (.open_late | default false)
+        "atm" (eq (.atm_intl | default "") "1") "baby" (.baby_goods | default false)
+        "tax" (.tax_free | default false) "tak" (.takkyubin | default false)) }}
+  {{- end }}
+{{- end }}
+{{- return $facs -}}
